@@ -20,6 +20,7 @@
     }
   ],
   "vars": {
-    "APP_URL": "https://stretchmate.valegboth.win"
+    "APP_URL": "https://stretchmate.valegboth.win",
+    "TURNSTILE_SITE_KEY": "REPLACE_WITH_TURNSTILE_SITE_KEY"
   }
 }

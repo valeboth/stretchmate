@@ -1,14 +1,21 @@
 @import 'tailwindcss';
 
+@theme {
+  --color-brand: #0e7c66;
+  --color-brand-light: #3cc4a4;
+  --color-ink: #13302a;
+  --color-paper: #f4f1ea;
+}
+
 :root {
   color-scheme: light dark;
-  background-color: #f4f1ea;
-  color: #13302a;
+  background-color: var(--color-paper);
+  color: var(--color-ink);
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    background-color: #13302a;
-    color: #f4f1ea;
+    background-color: var(--color-ink);
+    color: var(--color-paper);
   }
 }

@@ -1,16 +1,20 @@
-import { describe, expect, it } from 'vitest';
-import { app } from '../src/index';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { setup } from './harness';
+
+afterEach(() => {
+  vi.unstubAllGlobals();
+});
 
 describe('api', () => {
-  it('responds to /api/health', async () => {
-    const res = await app.request('/api/health');
+  it('responds to /api/health without a session', async () => {
+    const res = await setup().call('GET', '/api/health');
     expect(res.status).toBe(200);
-    expect(await res.json()).toEqual({ ok: true });
+    expect(res.json).toEqual({ ok: true });
   });
 
-  it('returns JSON 404 for unknown api routes', async () => {
-    const res = await app.request('/api/nope');
-    expect(res.status).toBe(404);
-    expect(await res.json()).toEqual({ error: 'not_found' });
+  it('requires a session before revealing whether a route exists', async () => {
+    const res = await setup().call('GET', '/api/nope');
+    expect(res.status).toBe(401);
+    expect(res.json).toEqual({ error: 'unauthorized' });
   });
 });
