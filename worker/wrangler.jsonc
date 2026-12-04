@@ -21,6 +21,6 @@
   ],
   "vars": {
     "APP_URL": "https://stretchmate.valegboth.win",
-    "TURNSTILE_SITE_KEY": "REPLACE_WITH_TURNSTILE_SITE_KEY"
+    "TURNSTILE_SITE_KEY": "0x4AAAAAAGf8iR44drsPSQtg"
   }
 }
