@@ -1,0 +1,8 @@
+{
+  "name": "@stretchmate/content",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./stretches.json": "./stretches.json"
+  }
+}
