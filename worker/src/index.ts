@@ -1,11 +1,32 @@
 import { Hono } from 'hono';
-import type { Env } from './env';
+import { loadSession } from './auth/sessions';
+import type { AppEnv, Env } from './env';
+import { authRoutes } from './routes/auth';
+import { meRoutes } from './routes/me';
+import { telegramRoutes } from './routes/telegram';
 
-export const app = new Hono<{ Bindings: Env }>().basePath('/api');
+export const app = new Hono<AppEnv>().basePath('/api');
+
+const PUBLIC_PREFIXES = ['/api/auth/', '/api/telegram/webhook', '/api/health'];
+
+app.use('*', async (c, next) => {
+  if (PUBLIC_PREFIXES.some((p) => c.req.path.startsWith(p))) return next();
+  const user = await loadSession(c, c.env.DB);
+  if (!user) return c.json({ error: 'unauthorized' }, 401);
+  c.set('user', user);
+  return next();
+});
 
 app.get('/health', (c) => c.json({ ok: true }));
+app.route('/auth', authRoutes);
+app.route('/me', meRoutes);
+app.route('/telegram', telegramRoutes);
 
 app.notFound((c) => c.json({ error: 'not_found' }, 404));
+app.onError((err, c) => {
+  console.error(err);
+  return c.json({ error: 'internal_error' }, 500);
+});
 
 export default {
   fetch: app.fetch,
