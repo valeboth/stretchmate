@@ -15,7 +15,7 @@
     {
       "binding": "DB",
       "database_name": "stretchmate",
-      "database_id": "REPLACE_WITH_D1_DATABASE_ID",
+      "database_id": "ad78e99a-f29c-44aa-8cfd-879a3fd4bfcb",
       "migrations_dir": "migrations"
     }
   ],
