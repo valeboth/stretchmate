@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+:root {
+  color-scheme: light dark;
+  background-color: #f4f1ea;
+  color: #13302a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    background-color: #13302a;
+    color: #f4f1ea;
+  }
+}

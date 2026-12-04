@@ -35,15 +35,16 @@ Specificația completă e în `docs/ARCHITECTURE.md`. Citește-o integral înain
 ## Comenzi
 
 ```bash
-pnpm install
-pnpm dev            # web + worker local (wrangler dev)
+pnpm install        # pnpm 12 (vezi packageManager în package.json), Node >= 24
+pnpm dev            # Vite (5173, proxy /api → 8787) + wrangler dev (8787, migrații D1 locale)
 pnpm test           # Vitest în toate pachetele
+pnpm typecheck      # tsc --noEmit în toate pachetele
 pnpm validate       # validarea conținutului
-pnpm build
-pnpm deploy         # wrangler deploy (în mod normal îl face GitHub Actions)
+pnpm build          # validate + build web + wrangler deploy --dry-run
+pnpm deploy         # build + wrangler deploy (în mod normal îl face GitHub Actions)
 ```
 
-Adaugă sau corectează comenzile de mai sus în faza 1, ca să corespundă cu `package.json`.
+CI (`.github/workflows/deploy.yml`): `gitleaks` + typecheck/test/build pe fiecare PR și push; la push pe `main` aplică migrațiile D1 remote și face `wrangler deploy`.
 
 ## Repo public
 

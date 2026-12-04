@@ -1,0 +1,17 @@
+{
+  "name": "stretchmate",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.26.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "pnpm --parallel --filter @stretchmate/web --filter @stretchmate/worker dev",
+    "test": "pnpm -r --if-present test",
+    "typecheck": "pnpm -r --if-present typecheck",
+    "validate": "pnpm --filter @stretchmate/scripts validate",
+    "build": "pnpm validate && pnpm --filter @stretchmate/web build && pnpm --filter @stretchmate/worker build",
+    "deploy": "pnpm build && pnpm --filter @stretchmate/worker run deploy"
+  }
+}
