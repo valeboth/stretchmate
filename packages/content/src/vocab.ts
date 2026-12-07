@@ -4,6 +4,9 @@ export type Mode = (typeof MODES)[number];
 export const MINUTES = [3, 7, 15] as const;
 export type Minutes = (typeof MINUTES)[number];
 
+export const INTENSITIES = ['calm', 'standard', 'dynamic'] as const;
+export type Intensity = (typeof INTENSITIES)[number];
+
 export const KINDS = ['dynamic', 'static'] as const;
 export type Kind = (typeof KINDS)[number];
 

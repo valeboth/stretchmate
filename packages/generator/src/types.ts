@@ -2,6 +2,7 @@ import type {
   ActivityId,
   DurationSec,
   Equipment,
+  Intensity,
   GymExercise,
   Minutes,
   MobilityResults,
@@ -43,6 +44,7 @@ export type GenerateParams = {
   equipment: readonly Equipment[];
   input?: TargetInput;
   avoidAreas: readonly SensitiveArea[];
+  intensity?: Intensity;
   history: History;
   latestTest: MobilityResults | null;
   seed: number;

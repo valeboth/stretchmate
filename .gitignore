@@ -39,3 +39,6 @@ Thumbs.db
 # Original logo sources (the used files live in apps/web/public)
 /logo/
 /logo.zip
+
+# Reference screenshots (third-party app, not for the public repo)
+/pozestretch/

@@ -22,7 +22,7 @@ export function generateSession(params: GenerateParams): GeneratedSession {
   }
 
   const remaining = { ...targetWeights };
-  const pool = filterPool(params.catalog.stretches, params.mode, params.equipment, params.avoidAreas);
+  const pool = filterPool(params.catalog.stretches, params.mode, params.equipment, params.avoidAreas, params.intensity);
   const recent = new Set(params.history.recentSessions.flat());
   const rng = createRng(params.seed);
   const picked: Picked[] = [];

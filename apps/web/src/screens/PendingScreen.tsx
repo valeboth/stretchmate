@@ -31,10 +31,10 @@ export function PendingScreen({ credentials, onLoggedIn, onBack }: Props) {
       <Logo />
       <div className="flex flex-col gap-2 text-center">
         <h1 className="text-xl font-semibold">{ro.pending.title}</h1>
-        <p className="opacity-80">{ro.pending.body}</p>
+        <p className="text-muted">{ro.pending.body}</p>
       </div>
       {status && (
-        <p role="status" className="text-center text-sm opacity-80">
+        <p role="status" className="text-center text-sm text-muted">
           {status}
         </p>
       )}

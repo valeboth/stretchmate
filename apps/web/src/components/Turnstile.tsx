@@ -9,6 +9,7 @@ type TurnstileApi = {
       'expired-callback': () => void;
       'error-callback': () => void;
       language?: string;
+      theme?: 'light' | 'dark' | 'auto';
     },
   ) => string;
   remove: (widgetId: string) => void;
@@ -52,6 +53,7 @@ export function Turnstile({ siteKey, onToken }: { siteKey: string; onToken: (tok
         widgetId = turnstile.render(container.current, {
           sitekey: siteKey,
           language: 'ro',
+          theme: 'dark',
           callback: (token) => onTokenRef.current(token),
           'expired-callback': () => onTokenRef.current(null),
           'error-callback': () => onTokenRef.current(null),

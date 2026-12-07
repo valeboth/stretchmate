@@ -1,4 +1,4 @@
-import { DURATIONS, type DurationSec, type Equipment, type Mode, type SensitiveArea, type Stretch } from '@stretchmate/content';
+import { DURATIONS, type DurationSec, type Equipment, type Intensity, type Mode, type SensitiveArea, type Stretch } from '@stretchmate/content';
 import { createRng } from './random';
 import { cost, decay, filterPool, forZonesOf, pickBest, rankedZones } from './selection';
 import type { Catalog, SessionItem, ZoneWeights } from './types';
@@ -9,6 +9,7 @@ export type SwapParams = {
   mode: Mode;
   equipment: readonly Equipment[];
   avoidAreas: readonly SensitiveArea[];
+  intensity?: Intensity;
   targetWeights: ZoneWeights;
   items: readonly SessionItem[];
   swappedOut: readonly string[];
@@ -25,7 +26,7 @@ export function swapItem(params: SwapParams): SessionItem | null {
 
   const excluded = new Set([...params.items.map((i) => i.exerciseId), ...params.swappedOut]);
   const oldCost = cost(current.durationSec, current.bilateral);
-  const pool = filterPool(params.catalog.stretches, params.mode, params.equipment, params.avoidAreas).filter(
+  const pool = filterPool(params.catalog.stretches, params.mode, params.equipment, params.avoidAreas, params.intensity).filter(
     (s) => !excluded.has(s.id) && canFit(s, oldCost),
   );
 

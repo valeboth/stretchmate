@@ -1,4 +1,4 @@
-import type { Equipment, Mode, SensitiveArea, Stretch, ZoneId } from '@stretchmate/content';
+import type { Equipment, Intensity, Kind, Mode, SensitiveArea, Stretch, ZoneId } from '@stretchmate/content';
 import type { Rng } from './random';
 import type { ZoneWeights } from './types';
 
@@ -12,20 +12,29 @@ export function cost(durationSec: number, bilateral: boolean): number {
   return bilateral ? durationSec * 2 : durationSec;
 }
 
+function requiredKind(mode: Mode, intensity: Intensity | undefined): Kind | undefined {
+  if (mode === 'before') return 'dynamic';
+  if (mode === 'after') return 'static';
+  if (mode === 'daily' && intensity === 'calm') return 'static';
+  if (mode === 'daily' && intensity === 'dynamic') return 'dynamic';
+  return undefined;
+}
+
 export function filterPool(
   stretches: readonly Stretch[],
   mode: Mode,
   equipment: readonly Equipment[],
   avoidAreas: readonly SensitiveArea[],
+  intensity?: Intensity,
 ): Stretch[] {
+  const kind = requiredKind(mode, intensity);
   return stretches.filter(
     (s) =>
       s.modes.includes(mode) &&
       s.equipment.every((e) => equipment.includes(e)) &&
       !s.stresses.some((a) => avoidAreas.includes(a)) &&
       (mode !== 'desk' || s.position !== 'floor') &&
-      (mode !== 'before' || s.kind === 'dynamic') &&
-      (mode !== 'after' || s.kind === 'static'),
+      (kind === undefined || s.kind === kind),
   );
 }
 
