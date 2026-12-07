@@ -115,7 +115,7 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
       </header>
 
       <div className="flex flex-col gap-2">
-        <h1 className="text-3xl font-semibold leading-tight">{ex.name.ro}</h1>
+        <h1 className="text-3xl font-semibold leading-tight">{ex.name.en}</h1>
         <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
           <ZoneTags names={zoneLabels(item.forZones)} />
           <span className="text-sm text-muted">· {formatItemDuration(item)}</span>

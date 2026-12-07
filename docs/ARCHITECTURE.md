@@ -20,7 +20,7 @@ Deciziile de mai jos sunt fixe și nu se negociază în implementare:
 3. **Timerul pornește doar manual.** Fiecare exercițiu (și fiecare parte, la cele bilaterale) așteaptă ca utilizatorul să apese play.
 4. **Un singur sunet: gongul de final.** Sună la sfârșitul fiecărui timer, inclusiv după prima parte a unui exercițiu bilateral. Pe Android se adaugă vibrație. Fără voce, fără bipuri de numărătoare.
 5. **Doar online.** Fără mod offline, fără sincronizare locală. PWA-ul există doar pentru iconița de pe ecranul principal.
-6. **Interfața e în română.** Exercițiile de stretching au nume în română și engleză; căutarea exercițiilor de sală merge în engleză, ca în dataset-ul sursă.
+6. **Interfața e în română.** Exercițiile de stretching au nume în română și engleză, dar aplicația afișează numele în engleză (ca în Gowod), iar pașii și indicațiile în română; căutarea exercițiilor de sală merge în engleză, ca în dataset-ul sursă.
 7. **Nu e aplicație medicală.** Un disclaimer scurt apare la prima utilizare și în setări: oprește-te dacă simți durere, aplicația nu înlocuiește un fizioterapeut.
 8. **Temă închisă, mereu.** Interfața are fundal închis (inspirată de Gowod), cu verdele StretchMate ca accent; nu urmează tema sistemului.
 
