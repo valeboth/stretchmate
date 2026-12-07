@@ -1,4 +1,4 @@
-import type { ActivityId, Equipment, SensitiveArea, ZoneId } from '@stretchmate/content';
+import type { ActivityId, Equipment, Intensity, SensitiveArea, ZoneId } from '@stretchmate/content';
 
 export const ro = {
   appName: 'StretchMate',
@@ -44,15 +44,33 @@ export const ro = {
   home: {
     greeting: (name: string) => `Salut, ${name}!`,
     modes: {
-      daily: { title: 'Daily', subtitle: 'Rutina zilnică pentru tot corpul' },
-      before: { title: 'Before', subtitle: 'Mobilitate înainte de antrenament' },
-      after: { title: 'After', subtitle: 'Stretching după antrenament' },
-      desk: { title: 'Desk break', subtitle: '3 minute, în picioare sau pe scaun' },
+      daily: { title: 'Daily', subtitle: 'Acasă, în fiecare zi' },
+      before: { title: 'Before', subtitle: 'Înainte de antrenament' },
+      after: { title: 'After', subtitle: 'După antrenament' },
+      desk: { title: 'Desk break', subtitle: 'Pauză de birou · 3 min' },
     },
     soon: 'În curând',
     logout: 'Ieși din cont',
   },
+  steps: {
+    next: 'Continuă',
+    adaptedTo: 'Sesiune adaptată la:',
+    intensityTitle: 'Intensitatea sesiunii',
+    timeTitle: 'Timpul disponibil',
+    equipmentTitle: 'Echipamentul disponibil',
+    targetsTitle: 'Ce ai lucrat sau urmează să lucrezi?',
+  },
+  intensity: {
+    calm: { title: 'Calm', description: 'Doar întinderi statice, ținute; ritm liniștit.' },
+    standard: { title: 'Standard', description: 'Echilibru între mișcare și întinderi ținute.' },
+    dynamic: { title: 'Dinamic', description: 'Doar mobilitate în mișcare, pentru energie.' },
+  } satisfies Record<Intensity, { title: string; description: string }>,
+  profile: {
+    title: 'Profil',
+    tabHome: 'Antrenament',
+  },
   setup: {
+    noEquipment: 'Fără echipament',
     timeTitle: 'Cât timp ai?',
     minutes: (m: number) => `${m} min`,
     equipmentTitle: 'Ce echipament ai la îndemână?',
@@ -68,7 +86,7 @@ export const ro = {
     searchPlaceholder: 'ex. lat pulldown, rdl, squat',
     noResults: 'Niciun rezultat.',
     remove: (name: string) => `Scoate ${name}`,
-    summary: (zones: string) => `Zone vizate: ${zones}`,
+    summaryLabel: 'Zone vizate:',
     noTargets: 'Alege cel puțin o zonă, un exercițiu sau o activitate.',
   },
   activities: {

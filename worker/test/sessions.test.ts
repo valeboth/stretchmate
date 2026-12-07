@@ -28,6 +28,7 @@ const create = (h: Awaited<ReturnType<typeof loggedIn>>, body: Record<string, un
   h.call('POST', '/api/sessions', {
     mode: 'daily',
     minutes: 7,
+    intensity: 'standard',
     equipment: [],
     localDate: '2026-12-07',
     tz: 'Europe/Bucharest',
@@ -79,6 +80,20 @@ describe('POST /api/sessions', () => {
         expect(byId.get(item.exerciseId)!.stresses).not.toContain('neck');
       }
     }
+  });
+
+  it('requires an intensity for daily, stores it and respects it', async () => {
+    const h = await loggedIn();
+    expect((await create(h, { intensity: undefined })).status).toBe(400);
+    expect((await create(h, { intensity: 'extreme' })).status).toBe(400);
+    const res = await create(h, { intensity: 'calm', minutes: 15 });
+    expect(res.status).toBe(201);
+    expect(res.json!.intensity).toBe('calm');
+    for (const item of res.json!.items as Item[]) expect(byId.get(item.exerciseId)!.kind).toBe('static');
+    expect(h.db.prepare('SELECT intensity FROM workout_sessions').get()).toEqual({ intensity: 'calm' });
+
+    const desk = await create(h, { mode: 'desk', intensity: 'calm' });
+    expect(desk.json!.intensity).toBeNull();
   });
 
   it('rejects before/after without targets and invalid input', async () => {

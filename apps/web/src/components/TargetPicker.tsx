@@ -1,11 +1,11 @@
-import { ACTIVITY_IDS, gymExercises, type ActivityId, type Mode, type ZoneId } from '@stretchmate/content';
+import { ACTIVITY_IDS, gymExercises, type Mode, type ZoneId } from '@stretchmate/content';
 import { computeTargetWeights } from '@stretchmate/generator';
 import { useState } from 'react';
 import { ro } from '../i18n/ro';
-import type { Targets } from '../lib/session';
+import { zoneLabels, type Targets } from '../lib/session';
 import { BodyMap } from './BodyMap';
 import { GymSearch } from './GymSearch';
-import { Chip } from './ui';
+import { OptionRow, Segmented } from './ui';
 
 type Tab = 'body' | 'gym' | 'activity';
 
@@ -39,21 +39,12 @@ export function TargetPicker({
   const zones = targetZones(mode, targets);
 
   return (
-    <section className="flex flex-col gap-3">
-      <h2 className="font-semibold">{ro.targets.title}</h2>
-      <div className="grid grid-cols-3 gap-1 rounded-lg bg-ink/5 p-1 dark:bg-paper/10" role="tablist">
-        {(['body', 'gym', 'activity'] as const).map((t) => (
-          <button
-            key={t}
-            role="tab"
-            aria-selected={tab === t}
-            onClick={() => setTab(t)}
-            className={`min-h-11 rounded-md px-1 text-sm font-semibold ${tab === t ? 'bg-white text-ink shadow-sm dark:bg-ink dark:text-paper' : 'opacity-70'}`}
-          >
-            {ro.targets.tabs[t]}
-          </button>
-        ))}
-      </div>
+    <section className="flex flex-col gap-4">
+      <Segmented
+        value={tab}
+        onChange={setTab}
+        options={(['body', 'gym', 'activity'] as const).map((t) => ({ value: t, label: ro.targets.tabs[t] }))}
+      />
 
       {tab === 'body' && (
         <BodyMap
@@ -70,21 +61,27 @@ export function TargetPicker({
         />
       )}
       {tab === 'activity' && (
-        <div className="grid grid-cols-3 gap-2">
-          {ACTIVITY_IDS.map((a: ActivityId) => (
-            <Chip
+        <div className="flex flex-col gap-3">
+          {ACTIVITY_IDS.map((a) => (
+            <OptionRow
               key={a}
               selected={targets.activities.includes(a)}
               onClick={() => onChange({ ...targets, activities: toggle(targets.activities, a) })}
-            >
-              {ro.activities[a]}
-            </Chip>
+              title={ro.activities[a]}
+            />
           ))}
         </div>
       )}
 
-      <p className="rounded-lg bg-ink/5 px-3 py-2 text-sm dark:bg-paper/10" aria-live="polite">
-        {zones.length > 0 ? ro.targets.summary(zones.map((z) => ro.zones[z]).join(', ')) : ro.targets.noTargets}
+      <p className="rounded-2xl bg-surface px-4 py-3 text-sm" aria-live="polite">
+        {zones.length > 0 ? (
+          <>
+            <span className="text-muted">{ro.targets.summaryLabel} </span>
+            {zoneLabels(zones).join(' • ')}
+          </>
+        ) : (
+          <span className="text-muted">{ro.targets.noTargets}</span>
+        )}
       </p>
     </section>
   );

@@ -57,7 +57,7 @@ export function GymSearch({ selected, onAdd, onRemove }: Props) {
                   type="button"
                   onClick={() => onRemove(id)}
                   aria-label={ro.targets.remove(name)}
-                  className="flex min-h-11 items-center gap-2 rounded-full bg-brand px-4 text-sm font-medium text-white"
+                  className="flex min-h-11 items-center gap-2 rounded-full border border-brand-light bg-brand/25 px-4 text-sm font-medium text-brand-light"
                 >
                   {name} <span aria-hidden>×</span>
                 </button>
@@ -66,7 +66,7 @@ export function GymSearch({ selected, onAdd, onRemove }: Props) {
           })}
         </ul>
       )}
-      <label htmlFor={inputId} className="text-sm font-medium">
+      <label htmlFor={inputId} className="text-sm font-medium text-muted">
         {ro.targets.searchLabel}
       </label>
       <input
@@ -79,11 +79,11 @@ export function GymSearch({ selected, onAdd, onRemove }: Props) {
         role="combobox"
         aria-expanded={results.length > 0}
         aria-controls={listId}
-        className="min-h-11 rounded-lg border border-ink/20 bg-white px-3 text-base text-ink outline-none focus:border-brand focus:ring-2 focus:ring-brand/30 dark:border-paper/20 dark:bg-ink/60 dark:text-paper"
+        className="min-h-12 rounded-2xl border border-line bg-surface px-4 text-base text-text outline-none placeholder:text-muted focus:border-brand-light focus:ring-2 focus:ring-brand-light/30"
       />
       {query.trim().length >= 2 && (
-        <ul id={listId} role="listbox" className="flex flex-col overflow-hidden rounded-lg bg-white shadow-sm dark:bg-paper/10">
-          {results.length === 0 && <li className="px-4 py-3 text-sm opacity-60">{ro.targets.noResults}</li>}
+        <ul id={listId} role="listbox" className="flex flex-col overflow-hidden rounded-2xl bg-surface">
+          {results.length === 0 && <li className="px-4 py-3 text-sm text-muted">{ro.targets.noResults}</li>}
           {results.map((e) => (
             <li key={e.id} role="option" aria-selected={false}>
               <button
@@ -92,10 +92,10 @@ export function GymSearch({ selected, onAdd, onRemove }: Props) {
                   onAdd(e.id);
                   setQuery('');
                 }}
-                className="flex min-h-11 w-full flex-col items-start px-4 py-2 text-left hover:bg-ink/5 dark:hover:bg-paper/10"
+                className="flex min-h-12 w-full flex-col items-start border-b border-line/50 px-4 py-2 text-left last:border-0 hover:bg-surface-2"
               >
                 <span>{e.name}</span>
-                {e.aliases.length > 0 && <span className="text-xs opacity-60">{e.aliases.join(', ')}</span>}
+                {e.aliases.length > 0 && <span className="text-xs text-muted">{e.aliases.join(', ')}</span>}
               </button>
             </li>
           ))}

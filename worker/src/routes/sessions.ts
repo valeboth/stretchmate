@@ -2,10 +2,12 @@ import {
   ACTIVITY_IDS,
   DESK_EQUIPMENT,
   EQUIPMENT,
+  INTENSITIES,
   ZONE_IDS,
   gymExercises,
   stretches,
   type Equipment,
+  type Intensity,
   type Mode,
   type SensitiveArea,
   type ZoneId,
@@ -45,6 +47,7 @@ const createSchema = z.object({
       activities: z.array(z.enum(ACTIVITY_IDS)).max(ACTIVITY_IDS.length),
     })
     .optional(),
+  intensity: z.enum(INTENSITIES).optional(),
   localDate: z.iso.date(),
   tz: z.string().min(1).max(64),
 });
@@ -55,6 +58,7 @@ type SessionRow = {
   id: string;
   mode: Mode;
   minutes: number;
+  intensity: Intensity | null;
   equipment: string;
   input: string;
   target_weights: string;
@@ -131,6 +135,8 @@ sessionRoutes.post('/', async (c) => {
     (e) => mode !== 'desk' || DESK_EQUIPMENT.includes(e),
   );
   const input = mode === 'before' || mode === 'after' ? body.data.input : undefined;
+  const intensity = mode === 'daily' ? body.data.intensity : undefined;
+  if (mode === 'daily' && !intensity) return c.json({ error: 'invalid_input' }, 400);
 
   await abandonStale(db, user.id);
   const [exposures, recent, test, avoidAreas] = await Promise.all([
@@ -163,6 +169,7 @@ sessionRoutes.post('/', async (c) => {
     minutes,
     equipment,
     input,
+    intensity,
     avoidAreas,
     history: {
       today: localDate,
@@ -182,14 +189,15 @@ sessionRoutes.post('/', async (c) => {
   await db.batch([
     db
       .prepare(
-        `INSERT INTO workout_sessions (id, user_id, mode, minutes, equipment, input, target_weights, local_date, created_at)
-         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+        `INSERT INTO workout_sessions (id, user_id, mode, minutes, intensity, equipment, input, target_weights, local_date, created_at)
+         VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
       )
       .bind(
         id,
         user.id,
         mode,
         minutes,
+        intensity ?? null,
         JSON.stringify(equipment),
         JSON.stringify(input ?? { zones: [], gymExerciseIds: [], activities: [] }),
         JSON.stringify(generated.targetWeights),
@@ -208,6 +216,7 @@ sessionRoutes.post('/', async (c) => {
       id,
       mode,
       minutes,
+      intensity: intensity ?? null,
       totalSec: generated.totalSec,
       warnings: generated.warnings,
       items: generated.items.map((item, position) => ({ position, ...item })),
@@ -232,6 +241,7 @@ sessionRoutes.post('/:id/swap', async (c) => {
     mode: session.mode,
     equipment: JSON.parse(session.equipment) as Equipment[],
     avoidAreas: await loadAvoidAreas(c.env.DB, user.id),
+    intensity: session.intensity ?? undefined,
     targetWeights,
     items: items.map((i) => toItem(i, targetWeights)),
     swappedOut: items.flatMap((i) => (i.swapped_from ? [i.swapped_from] : [])),

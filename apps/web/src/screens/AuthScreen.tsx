@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { Turnstile } from '../components/Turnstile';
-import { Button, ErrorText, Field, Logo, Screen } from '../components/ui';
+import { Button, ErrorText, Field, Logo, Screen, Segmented } from '../components/ui';
 import { ro } from '../i18n/ro';
 import { api, type Credentials } from '../lib/api';
 
@@ -78,19 +78,14 @@ export function AuthScreen({ onLoggedIn, onPending }: Props) {
   return (
     <Screen>
       <Logo />
-      <div className="grid grid-cols-2 rounded-lg bg-ink/5 p-1 dark:bg-paper/10" role="tablist">
-        {(['login', 'signup'] as const).map((m) => (
-          <button
-            key={m}
-            role="tab"
-            aria-selected={mode === m}
-            onClick={() => switchMode(m)}
-            className={`min-h-11 rounded-md text-sm font-semibold ${mode === m ? 'bg-white text-ink shadow-sm dark:bg-ink dark:text-paper' : 'opacity-70'}`}
-          >
-            {m === 'login' ? ro.auth.loginTab : ro.auth.signupTab}
-          </button>
-        ))}
-      </div>
+      <Segmented
+        value={mode}
+        onChange={switchMode}
+        options={[
+          { value: 'login', label: ro.auth.loginTab },
+          { value: 'signup', label: ro.auth.signupTab },
+        ]}
+      />
       <form onSubmit={submit} className="flex flex-col gap-4">
         {mode === 'signup' && (
           <Field

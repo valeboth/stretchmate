@@ -1,5 +1,6 @@
 import type { Mode, SensitiveArea } from '@stretchmate/content';
 import { useCallback, useEffect, useState } from 'react';
+import { TabLayout, type Tab } from './components/TabBar';
 import { Screen } from './components/ui';
 import { ro } from './i18n/ro';
 import { api, type Credentials, type Me } from './lib/api';
@@ -8,6 +9,7 @@ import { localDateAndTz, type NewSession, type Session, type SessionItem } from 
 import { AuthScreen } from './screens/AuthScreen';
 import { FinalScreen } from './screens/FinalScreen';
 import { HomeScreen } from './screens/HomeScreen';
+import { ProfileScreen } from './screens/ProfileScreen';
 import { PendingScreen } from './screens/PendingScreen';
 import { PresentationScreen } from './screens/PresentationScreen';
 import { ResetScreen } from './screens/ResetScreen';
@@ -34,6 +36,7 @@ export function App() {
   const [view, setView] = useState<View>(initialView);
   const [me, setMe] = useState<Me | null>(null);
   const [session, setSession] = useState<Session | null>(null);
+  const [tab, setTab] = useState<Tab>('home');
 
   const loadMe = useCallback(async () => {
     const res = await api<Me>('/me');
@@ -87,7 +90,7 @@ export function App() {
     case 'loading':
       return (
         <Screen>
-          <p className="text-center opacity-70">{ro.common.loading}</p>
+          <p className="text-center text-muted">{ro.common.loading}</p>
         </Screen>
       );
     case 'auth':
@@ -117,15 +120,21 @@ export function App() {
       );
     case 'home':
       return me ? (
-        <HomeScreen
-          me={me}
-          onStart={(mode) => setView({ name: 'setup', mode })}
-          onLogout={async () => {
-            await api('/auth/logout', { method: 'POST' });
-            setMe(null);
-            setView({ name: 'auth' });
-          }}
-        />
+        <TabLayout tab={tab} onTab={setTab}>
+          {tab === 'home' ? (
+            <HomeScreen me={me} onStart={(mode) => setView({ name: 'setup', mode })} />
+          ) : (
+            <ProfileScreen
+              me={me}
+              onLogout={async () => {
+                await api('/auth/logout', { method: 'POST' });
+                setMe(null);
+                setTab('home');
+                setView({ name: 'auth' });
+              }}
+            />
+          )}
+        </TabLayout>
       ) : null;
     case 'setup':
       return (

@@ -1,4 +1,12 @@
-import { stretches, type ActivityId, type Equipment, type Mode, type Stretch, type ZoneId } from '@stretchmate/content';
+import {
+  stretches,
+  type ActivityId,
+  type Equipment,
+  type Intensity,
+  type Mode,
+  type Stretch,
+  type ZoneId,
+} from '@stretchmate/content';
 import { ro } from '../i18n/ro';
 
 export type SessionItem = {
@@ -20,7 +28,7 @@ export type Session = {
 
 export type Targets = { zones: ZoneId[]; gymExerciseIds: string[]; activities: ActivityId[] };
 
-export type NewSession = { mode: Mode; minutes: number; equipment: Equipment[]; input?: Targets };
+export type NewSession = { mode: Mode; minutes: number; equipment: Equipment[]; intensity?: Intensity; input?: Targets };
 
 const byId = new Map(stretches.map((s) => [s.id, s]));
 
@@ -51,6 +59,10 @@ export function formatItemDuration(item: Pick<SessionItem, 'durationSec' | 'bila
 }
 
 export const zoneNames = (zones: readonly ZoneId[]) => zones.map((z) => ro.zones[z]).join(', ');
+
+const capitalize = (text: string) => text.charAt(0).toUpperCase() + text.slice(1);
+
+export const zoneLabels = (zones: readonly ZoneId[]) => zones.map((z) => capitalize(ro.zones[z]));
 
 export function localDateAndTz(): { localDate: string; tz: string } {
   const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;

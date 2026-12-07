@@ -3,19 +3,29 @@
 @theme {
   --color-brand: #0e7c66;
   --color-brand-light: #3cc4a4;
-  --color-ink: #13302a;
-  --color-paper: #f4f1ea;
+  --color-bg: #12161c;
+  --color-surface: #1b2028;
+  --color-surface-2: #262c36;
+  --color-line: #343b47;
+  --color-text: #f4f1ea;
+  --color-muted: #9aa3ad;
+  --color-danger: #f2797b;
 }
 
 :root {
-  color-scheme: light dark;
-  background-color: var(--color-paper);
-  color: var(--color-ink);
+  color-scheme: dark;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  -webkit-tap-highlight-color: transparent;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    background-color: var(--color-ink);
-    color: var(--color-paper);
-  }
+body {
+  background-color: var(--color-bg);
+}
+
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }

@@ -13,7 +13,7 @@ Specificația completă e în `docs/ARCHITECTURE.md`. Citește-o integral înain
 
 ## Decizii fixe (nu se schimbă fără să mă întrebi)
 
-1. Setup-ul pornește mereu gol: nu memorăm și nu preselectăm modul, timpul, echipamentul sau zonele.
+1. Setup-ul pornește mereu gol: nu memorăm și nu preselectăm modul, intensitatea, timpul, echipamentul sau zonele.
 2. 3 / 7 / 15 minute = timp de lucru efectiv; exercițiile bilaterale contează dublu.
 3. Timerul pornește doar la apăsarea Start, pentru fiecare exercițiu și pentru fiecare parte.
 4. Singurul sunet e gongul de la finalul fiecărui timer; vibrație doar unde `navigator.vibrate` există.

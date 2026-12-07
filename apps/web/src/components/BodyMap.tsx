@@ -1,6 +1,7 @@
 import type { ZoneId } from '@stretchmate/content';
 import { useState, type KeyboardEvent } from 'react';
 import { ro } from '../i18n/ro';
+import { Segmented } from './ui';
 
 type Rect = [x: number, y: number, w: number, h: number, r?: number];
 type Side = 'front' | 'back';
@@ -59,21 +60,18 @@ export function BodyMap({ selected, onToggle }: Props) {
 
   return (
     <div className="flex flex-col items-center gap-3">
-      <div className="grid w-full grid-cols-2 rounded-lg bg-ink/5 p-1 dark:bg-paper/10" role="tablist">
-        {(['front', 'back'] as const).map((s) => (
-          <button
-            key={s}
-            role="tab"
-            aria-selected={side === s}
-            onClick={() => setSide(s)}
-            className={`min-h-11 rounded-md text-sm font-semibold ${side === s ? 'bg-white text-ink shadow-sm dark:bg-ink dark:text-paper' : 'opacity-70'}`}
-          >
-            {s === 'front' ? ro.bodyMap.front : ro.bodyMap.back}
-          </button>
-        ))}
+      <div className="w-full">
+        <Segmented
+          value={side}
+          onChange={setSide}
+          options={[
+            { value: 'front', label: ro.bodyMap.front },
+            { value: 'back', label: ro.bodyMap.back },
+          ]}
+        />
       </div>
       <svg viewBox="0 0 200 400" className="h-auto w-full max-w-xs touch-manipulation select-none" role="group" aria-label={side === 'front' ? ro.bodyMap.front : ro.bodyMap.back}>
-        <path d={NEUTRAL[side]} className="fill-ink/10 dark:fill-paper/15" />
+        <path d={NEUTRAL[side]} className="fill-surface stroke-line" strokeWidth={1.5} />
         {(Object.entries(ZONE_SHAPES[side]) as [ZoneId, string][]).map(([zone, d]) => {
           const isSelected = selected.includes(zone);
           return (
@@ -87,8 +85,9 @@ export function BodyMap({ selected, onToggle }: Props) {
               aria-label={ro.zones[zone]}
               onClick={() => onToggle(zone)}
               onKeyDown={onKey(zone)}
-              className={`cursor-pointer stroke-paper stroke-2 outline-none transition-colors focus-visible:stroke-brand dark:stroke-ink ${
-                isSelected ? 'fill-brand dark:fill-brand-light' : 'fill-ink/25 hover:fill-ink/35 dark:fill-paper/30'
+              strokeWidth={1.5}
+              className={`cursor-pointer outline-none transition-colors focus-visible:stroke-text ${
+                isSelected ? 'fill-brand-light/80 stroke-brand-light' : 'fill-surface-2 stroke-muted/60 hover:fill-line'
               }`}
             />
           );

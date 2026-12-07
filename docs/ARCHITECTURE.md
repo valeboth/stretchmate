@@ -15,13 +15,14 @@ Aplicația are patru moduri de sesiune:
 
 Deciziile de mai jos sunt fixe și nu se negociază în implementare:
 
-1. **Selecție de la zero la fiecare sesiune.** Modul, timpul, echipamentul și zonele se aleg de fiecare dată. Aplicația nu ține minte și nu preselectează nimic din sesiunea anterioară.
+1. **Selecție de la zero la fiecare sesiune.** Modul, intensitatea, timpul, echipamentul și zonele se aleg de fiecare dată. Aplicația nu ține minte și nu preselectează nimic din sesiunea anterioară.
 2. **Timpul ales înseamnă timp de lucru efectiv.** 3, 7 sau 15 minute reprezintă suma duratelor exercițiilor; un exercițiu pe două părți contează dublu. Pauzele dintre carduri nu intră în calcul.
 3. **Timerul pornește doar manual.** Fiecare exercițiu (și fiecare parte, la cele bilaterale) așteaptă ca utilizatorul să apese play.
 4. **Un singur sunet: gongul de final.** Sună la sfârșitul fiecărui timer, inclusiv după prima parte a unui exercițiu bilateral. Pe Android se adaugă vibrație. Fără voce, fără bipuri de numărătoare.
 5. **Doar online.** Fără mod offline, fără sincronizare locală. PWA-ul există doar pentru iconița de pe ecranul principal.
 6. **Interfața e în română.** Exercițiile de stretching au nume în română și engleză; căutarea exercițiilor de sală merge în engleză, ca în dataset-ul sursă.
 7. **Nu e aplicație medicală.** Un disclaimer scurt apare la prima utilizare și în setări: oprește-te dacă simți durere, aplicația nu înlocuiește un fizioterapeut.
+8. **Temă închisă, mereu.** Interfața are fundal închis (inspirată de Gowod), cu verdele StretchMate ca accent; nu urmează tema sistemului.
 
 ## Stack tehnic și structura repo-ului
 
@@ -237,6 +238,7 @@ CREATE TABLE workout_sessions (
   target_weights TEXT NOT NULL,        -- JSON: { hips: 3.5, calves: 2, ... } calculat
   status TEXT NOT NULL DEFAULT 'in_progress'
     CHECK (status IN ('in_progress','completed','abandoned')),
+  -- 0002: intensity TEXT NULL, 'calm' | 'standard' | 'dynamic', doar la daily
   local_date TEXT NOT NULL,            -- YYYY-MM-DD în fusul utilizatorului
   created_at TEXT NOT NULL,
   completed_at TEXT
@@ -307,6 +309,7 @@ Un exercițiu intră în pool doar dacă toate condițiile sunt adevărate:
 2. Tot echipamentul lui e în selecția utilizatorului.
 3. Niciun element din `stresses` nu e în `avoidAreas`.
 4. Pentru `desk`: `position` e `standing` sau `chair`.
+5. Tipul: `before` doar `dynamic`, `after` doar `static`; la `daily`, intensitatea `calm` cere `static`, `dynamic` cere `dynamic`, iar `standard` le acceptă pe amândouă. Desk nu are intensitate.
 
 ### Pasul 3: ponderile pe zone
 
@@ -388,13 +391,22 @@ O sesiune trece prin cinci ecrane: Home → Setup → Prezentare → Card/Timer 
 
 ### Setup
 
-1. **Timp:** 3, 7 sau 15 minute. Desk break are mereu 3 minute și sare peste acest pas.
-2. **Echipament:** chip-uri multi-select, toate debifate la început, plus „Nimic” care le debifează pe celelalte. La desk apar doar perete și scaun.
-3. **Ținte (doar before și after):** trei tab-uri, combinabile:
+Setup-ul e un flux cu câte un pas pe ecran (ca în Gowod): sus, un banner cu modul și rândul „Sesiune adaptată la:” cu iconița fiecărui pas; jos, butonul „Continuă” (la ultimul pas „Generează”), activ doar după ce pasul curent are o alegere. Nimic nu e preselectat.
+
+| Mod | Pași |
+| --- | --- |
+| Daily | Intensitate → Timp → Echipament |
+| Before / After | Timp → Echipament → Ținte |
+| Desk break | Echipament (mereu 3 minute) |
+
+1. **Intensitate (doar daily):** trei opțiuni, Calm (doar statice), Standard (amândouă), Dinamic (doar dinamice), fiecare cu o scurtă descriere.
+2. **Timp:** 3, 7 sau 15 minute, ca rânduri mari.
+3. **Echipament:** grilă de iconițe multi-select, toate debifate la început, plus „Fără echipament” care le debifează pe celelalte. La desk apar doar perete și scaun.
+4. **Ținte (doar before și after):** trei tab-uri, combinabile:
    1. *Manechin:* silueta față/spate; apeși pe o zonă și se colorează, mai apeși o dată și se deselectează.
    2. *Exerciții de sală:* câmp de căutare cu autocomplete; fiecare exercițiu ales apare ca chip ce poate fi scos.
-   3. *Activitate:* trei butoane, Alergare, Bicicletă, Înot.
-4. Sub tab-uri apare un rezumat al zonelor rezultate, de exemplu „dorsali, spate sus, brațe”. Butonul „Generează” e activ doar când există cel puțin o țintă.
+   3. *Activitate:* trei opțiuni, Alergare, Bicicletă, Înot.
+5. Sub tab-uri apare un rezumat al zonelor rezultate, de exemplu „Dorsali • Spate sus • Brațe”. „Generează” e activ doar când există cel puțin o țintă.
 
 ### Card și timer
 
@@ -487,7 +499,7 @@ Toate rutele sunt sub `/api`, primesc și întorc JSON și sunt validate cu Zod.
 | POST | `/api/auth/reset` | public + token | Setează parola nouă, șterge sesiunile |
 | GET | `/api/me` | sesiune | Nume, setări, streak curent și maxim, dacă testul e scadent |
 | PUT | `/api/settings` | sesiune | Zone de evitat, acceptarea disclaimer-ului |
-| POST | `/api/sessions` | sesiune | Primește `mode`, `minutes`, `equipment`, `input`, `localDate`, `tz`; rulează generatorul; salvează și întoarce sesiunea |
+| POST | `/api/sessions` | sesiune | Primește `mode`, `minutes`, `intensity` (obligatoriu la daily), `equipment`, `input`, `localDate`, `tz`; rulează generatorul; salvează și întoarce sesiunea |
 | POST | `/api/sessions/:id/swap` | sesiune | Primește `position`; întoarce item-ul nou sau 409 dacă nu există alternative |
 | POST | `/api/sessions/:id/complete` | sesiune | Primește pozițiile completate; scrie `zone_exposures`; întoarce streak-ul nou |
 | POST | `/api/sessions/:id/abandon` | sesiune | Marchează sesiunea abandonată |
@@ -598,7 +610,7 @@ Claude Code lucrează fază cu fază, în ordinea de mai jos, cu un commit (sau 
    - Gata când: un video curatoriat se deschide pe card la porțiunea aleasă, iar un ID de video inexistent pus intenționat produce alerta pe Telegram la rularea manuală a cron-ului.
 8. **Teste de mobilitate și zone de evitat.** Ecranul Teste, bannerul de 28 de zile, comutatoarele din Setări, întrebarea de la 14 zile, legătura cu generatorul.
    - Gata când: un scor de 1 la deep squat crește vizibil frecvența gambelor și șoldului în daily, iar genunchiul bifat elimină toate exercițiile cu `knee` în `stresses`.
-9. **Finisare.** Manifest PWA și iconițe, temă dark/light după sistem, disclaimer, accesibilitate de bază (contrast, ținte de tap, etichete).
+9. **Finisare.** Manifest PWA și iconițe, disclaimer, accesibilitate de bază (contrast, ținte de tap, etichete).
    - Gata când: aplicația se instalează pe ecranul principal pe ambele telefoane și trece o săptămână de folosire reală fără erori blocante.
 
 În paralel cu fazele 3–5, Valerian revizuiește restul de \~60 de exerciții generate pe loturi, câte o zonă pe rând. Simularea de acoperire din faza 2 se rulează din nou pe setul complet.

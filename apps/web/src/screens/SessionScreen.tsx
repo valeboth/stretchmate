@@ -1,8 +1,8 @@
 import { useState } from 'react';
-import { Button, Dialog } from '../components/ui';
+import { Button, Dialog, ZoneTags } from '../components/ui';
 import { ro } from '../i18n/ro';
 import { playGong, unlockAudio } from '../lib/gong';
-import { exercise, formatClock, formatItemDuration, zoneNames, type Session, type SessionItem } from '../lib/session';
+import { exercise, formatClock, formatItemDuration, zoneLabels, type Session, type SessionItem } from '../lib/session';
 import { useTimer } from '../lib/useTimer';
 import { vibrate } from '../lib/vibrate';
 import { acquireWakeLock, releaseWakeLock } from '../lib/wakeLock';
@@ -98,43 +98,66 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
   const active = timer.state === 'running' || timer.state === 'paused';
   const sideLabel = item.bilateral ? (side === 'left' ? ro.card.leftSide : ro.card.rightSide) : null;
 
+  const progress = 1 - timer.remainingMs / (item.durationSec * 1000);
+
   return (
-    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col gap-5 px-4 py-6">
-      <header className="flex items-center justify-between text-sm">
-        <span className="font-semibold opacity-70">{ro.card.progress(index + 1, total)}</span>
-        <button onClick={onAbandon} className="min-h-11 px-2 font-medium text-red-700 dark:text-red-300">
-          {ro.card.abandon}
+    <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col gap-5 px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-4">
+      <header className="flex items-center justify-between gap-3">
+        <div className="flex flex-1 gap-1" aria-label={ro.card.progress(index + 1, total)}>
+          {Array.from({ length: total }, (_, i) => (
+            <span key={i} className={`h-1 flex-1 rounded-full ${i < index ? 'bg-brand-light' : i === index ? 'bg-text' : 'bg-surface-2'}`} />
+          ))}
+        </div>
+        <span className="text-sm font-semibold text-muted">{ro.card.progress(index + 1, total)}</span>
+        <button onClick={onAbandon} aria-label={ro.card.abandon} className="flex size-11 items-center justify-center rounded-full text-xl text-muted hover:bg-surface">
+          <span aria-hidden>✕</span>
         </button>
       </header>
 
       <div className="flex flex-col gap-2">
-        <h1 className="text-2xl font-semibold">{ex.name.ro}</h1>
-        <div className="flex flex-wrap gap-2 text-sm">
-          <span className="rounded-full bg-brand/10 px-3 py-1 text-brand dark:bg-brand-light/15 dark:text-brand-light">
-            {ro.card.forZones(zoneNames(item.forZones))}
-          </span>
-          <span className="rounded-full bg-ink/5 px-3 py-1 dark:bg-paper/10">{formatItemDuration(item)}</span>
+        <h1 className="text-3xl font-semibold leading-tight">{ex.name.ro}</h1>
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+          <ZoneTags names={zoneLabels(item.forZones)} />
+          <span className="text-sm text-muted">· {formatItemDuration(item)}</span>
         </div>
       </div>
 
       {sideLabel && (
-        <p className="text-lg font-semibold text-brand dark:text-brand-light" aria-live="polite">
+        <p className="w-fit rounded-full bg-brand/25 px-4 py-1.5 text-sm font-semibold text-brand-light" aria-live="polite">
           {side === 'right' && !active ? ro.card.nowRightSide : sideLabel}
         </p>
       )}
 
       {active ? (
-        <section className="flex flex-1 flex-col items-center justify-center gap-8">
-          <p className="text-8xl font-semibold tabular-nums" role="timer" aria-live="off">
-            {formatClock(timer.remainingMs / 1000)}
-          </p>
+        <section className="flex flex-1 flex-col items-center justify-center gap-10">
+          <div className="relative flex size-64 items-center justify-center">
+            <svg viewBox="0 0 100 100" className="absolute inset-0 -rotate-90" aria-hidden>
+              <circle cx="50" cy="50" r="46" fill="none" strokeWidth="4" className="stroke-surface-2" />
+              <circle
+                cx="50"
+                cy="50"
+                r="46"
+                fill="none"
+                strokeWidth="4"
+                strokeLinecap="round"
+                pathLength={1}
+                strokeDasharray={1}
+                strokeDashoffset={1 - Math.min(1, Math.max(0, progress))}
+                className="stroke-brand-light"
+              />
+            </svg>
+            <p className="text-7xl font-semibold tabular-nums" role="timer" aria-live="off">
+              {formatClock(timer.remainingMs / 1000)}
+            </p>
+          </div>
           {timer.state === 'running' ? (
             <Button
+              variant="secondary"
               onClick={() => {
                 timer.pause();
                 releaseWakeLock();
               }}
-              className="w-40"
+              className="w-44"
             >
               {ro.card.pause}
             </Button>
@@ -144,7 +167,7 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
                 acquireWakeLock();
                 timer.resume();
               }}
-              className="w-40"
+              className="w-44"
             >
               {ro.card.resume}
             </Button>
@@ -152,29 +175,36 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
         </section>
       ) : (
         <>
-          <section className="flex flex-col gap-2">
-            <h2 className="text-sm font-semibold uppercase tracking-wide opacity-60">{ro.card.steps}</h2>
-            <ol className="flex list-decimal flex-col gap-1 pl-5">
-              {ex.steps.map((step) => (
-                <li key={step}>{step}</li>
+          <section className="flex flex-col gap-3 rounded-3xl bg-surface p-5">
+            <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">{ro.card.steps}</h2>
+            <ol className="flex flex-col gap-3">
+              {ex.steps.map((step, i) => (
+                <li key={step} className="flex gap-3">
+                  <span className="flex size-6 shrink-0 items-center justify-center rounded-full bg-surface-2 text-xs font-semibold text-muted">
+                    {i + 1}
+                  </span>
+                  <span className="leading-relaxed">{step}</span>
+                </li>
               ))}
             </ol>
           </section>
           {ex.cues.length > 0 && (
-            <section className="flex flex-col gap-2">
-              <h2 className="text-sm font-semibold uppercase tracking-wide opacity-60">{ro.card.cues}</h2>
-              <ul className="flex list-disc flex-col gap-1 pl-5">
+            <section className="flex flex-col gap-2 rounded-3xl bg-surface p-5">
+              <h2 className="text-xs font-semibold uppercase tracking-widest text-muted">{ro.card.cues}</h2>
+              <ul className="flex flex-col gap-1.5">
                 {ex.cues.map((cue) => (
-                  <li key={cue}>{cue}</li>
+                  <li key={cue} className="leading-relaxed text-text/90">
+                    {cue}
+                  </li>
                 ))}
               </ul>
             </section>
           )}
-          <div className="mt-auto flex flex-col gap-2">
+          <div className="mt-auto flex flex-col gap-2 pt-2">
             <Button onClick={start}>{ro.card.start}</Button>
             {!started &&
               (swapState === 'exhausted' ? (
-                <p className="text-center text-sm opacity-60">{ro.presentation.noAlternatives}</p>
+                <p className="text-center text-sm text-muted">{ro.presentation.noAlternatives}</p>
               ) : (
                 <Button variant="ghost" onClick={swap} disabled={swapState === 'busy'}>
                   {ro.card.swap}

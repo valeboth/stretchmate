@@ -36,8 +36,8 @@ export function FinalScreen({ session, completedPositions, onHome }: Props) {
   return (
     <Screen>
       <h1 className="text-center text-2xl font-semibold">{ro.final.title}</h1>
-      <p className="text-center opacity-80">{ro.final.summary(done.length, formatMinutes(workedSec))}</p>
-      {status.name === 'saving' && <p className="text-center text-sm opacity-60">{ro.final.saving}</p>}
+      <p className="text-center text-muted">{ro.final.summary(done.length, formatMinutes(workedSec))}</p>
+      {status.name === 'saving' && <p className="text-center text-sm text-muted">{ro.final.saving}</p>}
       {status.name === 'saved' && status.streak > 0 && (
         <p className="text-center text-xl font-semibold">{ro.final.streak(status.streak)}</p>
       )}
