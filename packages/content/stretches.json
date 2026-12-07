@@ -3423,5 +3423,7942 @@
       "Respiră adânc în spate, între omoplați."
     ],
     "video": null
+  },
+  {
+    "id": "0-to-90",
+    "name": {
+      "ro": "0 To 90",
+      "en": "0 To 90"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Stai pe sol cu un genunchi îndoit în față la 90° și celălalt întins lateral.",
+      "Ridică genunchiul piciorului întins și rotește-l până ajunge îndoit la 90° în spate.",
+      "Revino și repetă, apoi schimbă partea la jumătatea timpului."
+    ],
+    "cues": [
+      "Trunchiul rămâne drept, sprijină-te în mâini dacă ai nevoie."
+    ],
+    "video": null
+  },
+  {
+    "id": "90-to-90-hip-external-rotations",
+    "name": {
+      "ro": "90 To 90 Hip External Rotations",
+      "en": "90 To 90 Hip External Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "glutes",
+        "hips"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Așază-te în poziția 90/90, cu ambii genunchi îndoiți la 90°.",
+      "Cu spatele drept, apleacă-te încet peste gamba din față și revino.",
+      "Repetă ritmic, fără să rotunjești spatele."
+    ],
+    "cues": [
+      "Mișcarea pornește din șold, nu din coloană."
+    ],
+    "video": null
+  },
+  {
+    "id": "90-to-90-hip-internal-rotations",
+    "name": {
+      "ro": "90 To 90 Hip Internal Rotations",
+      "en": "90 To 90 Hip Internal Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția 90/90, sprijină-te în mâini în spate.",
+      "Ridică de pe sol genunchiul piciorului din spate, rotind din șold.",
+      "Coboară controlat și repetă."
+    ],
+    "cues": [
+      "Bazinul rămâne cât mai stabil."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-butterfly",
+    "name": {
+      "ro": "Active Butterfly",
+      "en": "Active Butterfly"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, lipește tălpile și ține de glezne.",
+      "Coboară și ridică ritmic genunchii, ca niște aripi.",
+      "Păstrează spatele drept."
+    ],
+    "cues": [
+      "Mișcare relaxată, fără să forțezi genunchii."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-frog",
+    "name": {
+      "ro": "Active Frog",
+      "en": "Active Frog"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "În patru labe, depărtează genunchii larg, cu gleznele în linie cu genunchii.",
+      "Împinge șoldurile înapoi spre călcâie, apoi revino înainte.",
+      "Repetă lent, în ritmul respirației."
+    ],
+    "cues": [
+      "Spatele rămâne neutru."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-frog-rotation",
+    "name": {
+      "ro": "Alternating Frog Rotation",
+      "en": "Alternating Frog Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția de broască, sprijinit pe antebrațe, coboară un genunchi spre interior.",
+      "Revino și coboară celălalt genunchi.",
+      "Alternează lent, controlând mișcarea din șold."
+    ],
+    "cues": [
+      "Nu arunca piciorul, mișcarea e controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-deep-squat",
+    "name": {
+      "ro": "Active Deep Squat",
+      "en": "Active Deep Squat"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Coboară într-o genuflexiune adâncă, cu tălpile pe sol.",
+      "Împinge genunchii în afară cu coatele și mută greutatea dintr-o parte în alta.",
+      "Ridică-te pe jumătate și coboară din nou, ritmic."
+    ],
+    "cues": [
+      "Călcâiele rămân pe sol; sprijină-te de ceva dacă ai nevoie."
+    ],
+    "video": null
+  },
+  {
+    "id": "squat-to-stand",
+    "name": {
+      "ro": "Squat To Stand",
+      "en": "Squat To Stand"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, apleacă-te și prinde vârfurile degetelor de la picioare.",
+      "Coboară șoldurile într-o genuflexiune, cu pieptul sus.",
+      "Întinde din nou picioarele, ținând de degete, și repetă."
+    ],
+    "cues": [
+      "Mișcare lentă, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "squat-opener",
+    "name": {
+      "ro": "Squat Opener",
+      "en": "Squat Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Coboară într-o genuflexiune adâncă, cu tălpile puțin rotite în afară.",
+      "Împreunează palmele și împinge cu coatele genunchii în afară.",
+      "Ține pieptul sus și respiră lent."
+    ],
+    "cues": [
+      "Pune un suport sub călcâie dacă nu ajung pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "resting-cossack-squat",
+    "name": {
+      "ro": "Resting Cossack Squat",
+      "en": "Resting Cossack Squat"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai cu picioarele mult depărtate.",
+      "Coboară pe un picior îndoit, cu celălalt întins și vârful în sus.",
+      "Ține poziția, cu pieptul sus."
+    ],
+    "cues": [
+      "Călcâiul piciorului îndoit rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "cossack-squat",
+    "name": {
+      "ro": "Cossack Squat",
+      "en": "Cossack Squat"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "quads"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Stai cu picioarele mult depărtate.",
+      "Coboară pe un picior îndoit, cu celălalt întins.",
+      "Treci prin centru pe partea cealaltă și alternează."
+    ],
+    "cues": [
+      "Coboară doar cât poți cu spatele drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "sumo-squat-greetings",
+    "name": {
+      "ro": "Sumo Squat Greetings",
+      "en": "Sumo Squat Greetings"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele larg depărtate, vârfurile în afară.",
+      "Coboară în genuflexiune largă și împinge genunchii în afară cu coatele.",
+      "Ridică-te și repetă ritmic."
+    ],
+    "cues": [
+      "Genunchii merg pe direcția degetelor."
+    ],
+    "video": null
+  },
+  {
+    "id": "kang-squat",
+    "name": {
+      "ro": "Kang Squat",
+      "en": "Kang Squat"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Mâinile la ceafă, aplecă-te din șold cu spatele drept.",
+      "Din aplecare, coboară șoldurile într-o genuflexiune.",
+      "Ridică șoldurile înapoi în aplecare, apoi revino în picioare."
+    ],
+    "cues": [
+      "Spatele rămâne drept pe tot parcursul."
+    ],
+    "video": null
+  },
+  {
+    "id": "bottom-squat-rotation",
+    "name": {
+      "ro": "Bottom Squat Rotation",
+      "en": "Bottom Squat Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "chest",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din genuflexiune adâncă, pune o mână pe sol în fața ta.",
+      "Rotește trunchiul și ridică celălalt braț spre tavan.",
+      "Revino și schimbă partea."
+    ],
+    "cues": [
+      "Privirea urmărește mâna care urcă."
+    ],
+    "video": null
+  },
+  {
+    "id": "bottom-squat-transfer",
+    "name": {
+      "ro": "Bottom Squat Transfer",
+      "en": "Bottom Squat Transfer"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din genuflexiune adâncă, mută greutatea încet pe un picior.",
+      "Lasă genunchiul să treacă peste vârf, cu călcâiul pe sol.",
+      "Treci pe celălalt picior și alternează."
+    ],
+    "cues": [
+      "Mișcare lentă, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "half-squat-locked-rotations",
+    "name": {
+      "ro": "Half Squat Locked Rotations",
+      "en": "Half Squat Locked Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Coboară în semi-genuflexiune, cu brațele încrucișate pe piept.",
+      "Rotește pieptul dintr-o parte în alta.",
+      "Bazinul și genunchii rămân pe loc."
+    ],
+    "cues": [
+      "Rotația vine din spatele de sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "hip-circles",
+    "name": {
+      "ro": "Hip Circles",
+      "en": "Hip Circles"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, ridică un genunchi îndoit lateral.",
+      "Desenează cercuri mari cu genunchiul, din șold.",
+      "Schimbă direcția la jumătatea timpului."
+    ],
+    "cues": [
+      "Spatele rămâne nemișcat."
+    ],
+    "video": null
+  },
+  {
+    "id": "hip-hurdles",
+    "name": {
+      "ro": "Hip Hurdles",
+      "en": "Hip Hurdles"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai pe un picior, cu o mână pe un sprijin.",
+      "Ridică genunchiul celălalt și treci-l lateral peste un obstacol imaginar.",
+      "Revino pe același drum și repetă."
+    ],
+    "cues": [
+      "Trunchiul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "hip-internal-rotation",
+    "name": {
+      "ro": "Hip Internal Rotation",
+      "en": "Hip Internal Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, cu genunchii îndoiți și tălpile depărtate pe sol.",
+      "Lasă un genunchi să cadă spre interior, spre sol.",
+      "Revino și repetă ritmic."
+    ],
+    "cues": [
+      "Mișcare relaxată, fără forțare."
+    ],
+    "video": null
+  },
+  {
+    "id": "hip-opener",
+    "name": {
+      "ro": "Hip Opener",
+      "en": "Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol, mută piciorul din față puțin lateral.",
+      "Coboară șoldurile înainte și în jos.",
+      "Sprijină mâinile pe sol în interiorul piciorului."
+    ],
+    "cues": [
+      "Genunchiul din față rămâne deasupra gleznei."
+    ],
+    "video": null
+  },
+  {
+    "id": "hip-rotations",
+    "name": {
+      "ro": "Hip Rotations",
+      "en": "Hip Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, cu tălpile pe sol, mai larg decât șoldurile.",
+      "Lasă ambii genunchi să cadă într-o parte, apoi în cealaltă.",
+      "Alternează ritmic, ca un ștergător de parbriz."
+    ],
+    "cues": [
+      "Sprijină-te în mâini în spate."
+    ],
+    "video": null
+  },
+  {
+    "id": "high-shin-pull",
+    "name": {
+      "ro": "High Shin Pull",
+      "en": "High Shin Pull"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai pe un picior; ține-te de un sprijin dacă ai nevoie.",
+      "Prinde gamba celuilalt picior și trage-o spre piept, ca un leagăn.",
+      "Ține poziția cu spatele drept."
+    ],
+    "cues": [
+      "Genunchiul de sprijin e ușor relaxat."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-high-shin-pull",
+    "name": {
+      "ro": "Alternating High Shin Pull",
+      "en": "Alternating High Shin Pull"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "hip",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, ridică o gambă și trage-o spre piept.",
+      "Ține o secundă, coboară și schimbă piciorul.",
+      "Alternează; poți face câte un pas între repetări."
+    ],
+    "cues": [
+      "Trunchiul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-high-knee",
+    "name": {
+      "ro": "Alternating High Knee",
+      "en": "Alternating High Knee"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips",
+        "quads"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Mergi pe loc ridicând genunchii la nivelul șoldului.",
+      "Balansează brațele opus picioarelor.",
+      "Păstrează un ritm constant."
+    ],
+    "cues": [
+      "Aterizează moale pe vârfuri."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-lateral-leg-swing",
+    "name": {
+      "ro": "Alternating Lateral Leg Swing",
+      "en": "Alternating Lateral Leg Swing"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu fața la un sprijin, ținându-te cu mâinile.",
+      "Balansează un picior lateral, prin fața celuilalt.",
+      "Mărește treptat amplitudinea."
+    ],
+    "cues": [
+      "Trunchiul nu se leagănă."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-clamshell",
+    "name": {
+      "ro": "The Clamshell",
+      "en": "The Clamshell"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe o parte, cu genunchii îndoiți și picioarele una peste alta.",
+      "Ridică genunchiul de sus, cu tălpile lipite.",
+      "Coboară controlat și repetă."
+    ],
+    "cues": [
+      "Bazinul nu se rotește înapoi."
+    ],
+    "video": null
+  },
+  {
+    "id": "glute-activation",
+    "name": {
+      "ro": "Glute Activation",
+      "en": "Glute Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, ridică un picior îndoit cu talpa spre tavan.",
+      "Coboară genunchiul aproape de sol și ridică-l din nou.",
+      "Strânge fesierul la fiecare ridicare."
+    ],
+    "cues": [
+      "Zona lombară nu se arcuiește."
+    ],
+    "video": null
+  },
+  {
+    "id": "glute-bridge-on-heels",
+    "name": {
+      "ro": "Glute Bridge On Heels",
+      "en": "Glute Bridge On Heels"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate, cu genunchii îndoiți și sprijinit pe călcâie, vârfurile în sus.",
+      "Ridică bazinul apăsând în călcâie.",
+      "Coboară controlat și repetă."
+    ],
+    "cues": [
+      "Simți lucrul pe spatele coapsei."
+    ],
+    "video": null
+  },
+  {
+    "id": "side-plank-hip-dip",
+    "name": {
+      "ro": "Side Plank Hip Dip",
+      "en": "Side Plank Hip Dip"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Plank lateral pe antebraț, cu picioarele una peste alta.",
+      "Coboară șoldul spre sol și ridică-l înapoi.",
+      "Repetă controlat."
+    ],
+    "cues": [
+      "Cotul e sub umăr."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-pigeon",
+    "name": {
+      "ro": "Active Pigeon",
+      "en": "Active Pigeon"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția porumbelului, sprijinit în mâini.",
+      "Apleacă-te înainte peste piciorul din față, apoi ridică-te.",
+      "Repetă ritmic, cu respirația."
+    ],
+    "cues": [
+      "Bazinul rămâne orientat în față."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-pigeon",
+    "name": {
+      "ro": "Banded Pigeon",
+      "en": "Banded Pigeon"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix jos și trece-o pe după coapsa piciorului din față.",
+      "Intră în poziția porumbelului, cu banda trăgând șoldul înapoi.",
+      "Apleacă-te ușor înainte și ține."
+    ],
+    "cues": [
+      "Banda trage spre spate, nu lateral."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-hip-opener",
+    "name": {
+      "ro": "Banded Hip Opener",
+      "en": "Banded Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și trece-o pe sus pe coapsa piciorului din față.",
+      "Din fandare cu genunchiul din spate pe sol, coboară șoldurile înainte.",
+      "Lasă banda să tragă ușor coapsa înapoi."
+    ],
+    "cues": [
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "t-hip-opener",
+    "name": {
+      "ro": "T Hip Opener",
+      "en": "T Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "chest",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din fandare joasă, pune mâna opusă piciorului din față pe sol.",
+      "Rotește trunchiul și ridică celălalt braț spre tavan.",
+      "Ține poziția, cu pieptul deschis."
+    ],
+    "cues": [
+      "Genunchiul din față rămâne deasupra gleznei."
+    ],
+    "video": null
+  },
+  {
+    "id": "reverse-t-hip-opener",
+    "name": {
+      "ro": "Reverse T Hip Opener",
+      "en": "Reverse T Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "chest",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din fandare joasă, pune pe sol mâna de aceeași parte cu piciorul din față.",
+      "Rotește trunchiul spre interior și ridică celălalt braț.",
+      "Ține poziția și respiră lent."
+    ],
+    "cues": [
+      "Mișcarea pornește din pieptul de sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "full-t-hip-opener",
+    "name": {
+      "ro": "Full T Hip Opener",
+      "en": "Full T Hip Opener"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "chest",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din fandare joasă, cu ambele mâini pe sol.",
+      "Rotește trunchiul și ridică un braț spre tavan, apoi revino.",
+      "Repetă ritmic pe aceeași parte."
+    ],
+    "cues": [
+      "Privirea urmărește mâna care urcă."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-t-hip-opener",
+    "name": {
+      "ro": "Banded T Hip Opener",
+      "en": "Banded T Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "chest",
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip",
+      "wrist"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și trece-o pe după coapsa piciorului din față.",
+      "Din fandare joasă, rotește trunchiul și ridică brațul spre tavan.",
+      "Ține poziția, cu banda trăgând ușor șoldul."
+    ],
+    "cues": [
+      "Pieptul rămâne deschis."
+    ],
+    "video": null
+  },
+  {
+    "id": "half-spinal-twist",
+    "name": {
+      "ro": "Half Spinal Twist",
+      "en": "Half Spinal Twist"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "lower_back",
+        "hips"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, cu un picior întins și celălalt trecut peste el, talpa pe sol.",
+      "Îmbrățișează genunchiul și rotește trunchiul spre el.",
+      "Crește înălțimea pe inspirație și rotește pe expirație."
+    ],
+    "cues": [
+      "Spatele rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "half-lotus-on-wall",
+    "name": {
+      "ro": "Half Lotus On Wall",
+      "en": "Half Lotus On Wall"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu tălpile pe perete, genunchii la 90°.",
+      "Pune glezna unui picior peste genunchiul celuilalt.",
+      "Apropie-te de perete până simți întinderea în fesier."
+    ],
+    "cues": [
+      "Capul și umerii rămân relaxați."
+    ],
+    "video": null
+  },
+  {
+    "id": "pigeon-on-box",
+    "name": {
+      "ro": "Pigeon On Box",
+      "en": "Pigeon On Box"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "glutes"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [
+      "bench"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Așază gamba unui picior pe bancă, perpendicular pe corp.",
+      "Cu spatele drept, apleacă-te ușor înainte peste gambă.",
+      "Ține poziția și respiră lent."
+    ],
+    "cues": [
+      "Genunchiul de pe bancă e sprijinit, nu atârnă."
+    ],
+    "video": null
+  },
+  {
+    "id": "twisted-hip-opener",
+    "name": {
+      "ro": "Twisted Hip Opener",
+      "en": "Twisted Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Culcat pe o parte, îndoaie genunchiul de sus și prinde glezna.",
+      "Rotește ușor pieptul spre tavan.",
+      "Trage călcâiul spre fesier și ține."
+    ],
+    "cues": [
+      "Genunchii rămân apropiați."
+    ],
+    "video": null
+  },
+  {
+    "id": "wide-hip-opener",
+    "name": {
+      "ro": "Wide Hip Opener",
+      "en": "Wide Hip Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, depărtează genunchii cât de larg e confortabil.",
+      "Coboară pe antebrațe și lasă șoldurile înapoi.",
+      "Ține poziția și respiră lent."
+    ],
+    "cues": [
+      "Nu forța depărtarea genunchilor."
+    ],
+    "video": null
+  },
+  {
+    "id": "adductor-thread-the-needle",
+    "name": {
+      "ro": "Adductor Thread The Needle",
+      "en": "Adductor Thread The Needle"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "În patru labe, întinde un picior lateral, cu talpa pe sol.",
+      "Strecoară brațul opus pe sub corp, coborând umărul spre sol.",
+      "Ține poziția, simțind întinderea în interiorul coapsei și spate."
+    ],
+    "cues": [
+      "Piciorul întins rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "v-sit",
+    "name": {
+      "ro": "V Sit",
+      "en": "V Sit"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, depărtează picioarele întinse în V.",
+      "Cu spatele drept, apleacă-te înainte din șold.",
+      "Sprijină mâinile pe sol în față și ține."
+    ],
+    "cues": [
+      "Genunchii și vârfurile privesc în sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-v-sit",
+    "name": {
+      "ro": "Active V-Sit",
+      "en": "Active V-Sit"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat cu picioarele în V, spatele drept.",
+      "Apleacă-te înainte din șold și revino, ritmic.",
+      "Mărește treptat amplitudinea."
+    ],
+    "cues": [
+      "Nu rotunji spatele."
+    ],
+    "video": null
+  },
+  {
+    "id": "v-stretch-rotation",
+    "name": {
+      "ro": "V Stretch Rotation",
+      "en": "V Stretch Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat cu picioarele în V.",
+      "Rotește trunchiul spre un picior și apleacă-te peste el.",
+      "Revino la centru și treci pe celălalt picior."
+    ],
+    "cues": [
+      "Mișcare lentă, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-v-stretch",
+    "name": {
+      "ro": "Active V Stretch",
+      "en": "Active V Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele mult depărtate, genunchii întinși.",
+      "Apleacă-te din șold și coboară mâinile spre sol, apoi ridică-te pe jumătate.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Spatele rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "standing-v-stretch",
+    "name": {
+      "ro": "Standing V Stretch",
+      "en": "Standing V Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele mult depărtate.",
+      "Apleacă-te din șold și sprijină mâinile pe sol sau pe tibii.",
+      "Ține poziția, lăsând capul relaxat."
+    ],
+    "cues": [
+      "Ridică-te încet la final."
+    ],
+    "video": null
+  },
+  {
+    "id": "straddle-swipes",
+    "name": {
+      "ro": "Straddle Swipes",
+      "en": "Straddle Swipes"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat cu picioarele în V, brațele întinse în față.",
+      "Mătură cu mâinile pe sol dintr-o parte în alta, aplecându-te peste picioare.",
+      "Mișcare continuă și relaxată."
+    ],
+    "cues": [
+      "Spatele rămâne cât mai drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "side-kick-through",
+    "name": {
+      "ro": "Side Kick Through",
+      "en": "Side Kick Through"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția de urs (mâini și tălpi pe sol, genunchii ridicați).",
+      "Rotește-te și împinge un picior pe sub corp, în lateral.",
+      "Revino și schimbă partea."
+    ],
+    "cues": [
+      "Mâinile sunt sub umeri."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-ballerina",
+    "name": {
+      "ro": "The Ballerina",
+      "en": "The Ballerina"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele mult depărtate.",
+      "Mută greutatea pe un picior, cu celălalt întins lateral.",
+      "Ține poziția, cu bazinul jos."
+    ],
+    "cues": [
+      "Genunchiul îndoit merge pe direcția degetelor."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-ballerina-on-box",
+    "name": {
+      "ro": "The Ballerina On Box",
+      "en": "The Ballerina On Box"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [],
+    "equipment": [
+      "bench"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Pune un picior întins lateral pe bancă.",
+      "Coboară ușor genunchiul piciorului de sprijin.",
+      "Ține poziția, cu trunchiul drept."
+    ],
+    "cues": [
+      "Vârful piciorului de pe bancă e în sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-wall-butterfly",
+    "name": {
+      "ro": "The Wall Butterfly",
+      "en": "The Wall Butterfly"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "knee",
+      "hip"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu fesierii lângă perete, picioarele în sus pe perete.",
+      "Îndoaie genunchii și lipește tălpile.",
+      "Lasă genunchii să coboare spre perete și ține."
+    ],
+    "cues": [
+      "Zona lombară rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-wall-v-stretch",
+    "name": {
+      "ro": "The Wall V Stretch",
+      "en": "The Wall V Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 60,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu fesierii lângă perete, picioarele întinse în sus.",
+      "Lasă picioarele să alunece lateral, în V.",
+      "Ține poziția și respiră lent."
+    ],
+    "cues": [
+      "Relaxează complet picioarele."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-knight-stretch",
+    "name": {
+      "ro": "The Knight Stretch",
+      "en": "The Knight Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare, cu genunchiul din spate pe sol.",
+      "Împinge șoldurile înainte și strânge fesierul piciorului din spate.",
+      "Ține poziția, cu trunchiul drept."
+    ],
+    "cues": [
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-knight-stretch",
+    "name": {
+      "ro": "Alternating Knight Stretch",
+      "en": "Alternating Knight Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Împinge șoldurile înainte, ține o secundă, revino.",
+      "Schimbă piciorul la fiecare câteva repetări."
+    ],
+    "cues": [
+      "Trunchiul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-knight-stretch",
+    "name": {
+      "ro": "Banded Knight Stretch",
+      "en": "Banded Knight Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și trece-o în jurul coapsei piciorului din spate, sus.",
+      "Intră în fandare cu genunchiul din spate pe sol.",
+      "Împinge șoldurile înainte, lăsând banda să tragă."
+    ],
+    "cues": [
+      "Strânge fesierul piciorului din spate."
+    ],
+    "video": null
+  },
+  {
+    "id": "knight-stretch-on-box",
+    "name": {
+      "ro": "Knight Stretch On Box",
+      "en": "Knight Stretch On Box"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "bench"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Pune genunchiul piciorului din spate pe bancă, cu celălalt picior în față pe sol.",
+      "Împinge șoldurile înainte.",
+      "Ține poziția, cu trunchiul drept."
+    ],
+    "cues": [
+      "Pune ceva moale sub genunchi."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-knight-to-hamstring-stretch",
+    "name": {
+      "ro": "The Knight To Hamstring Stretch",
+      "en": "The Knight To Hamstring Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Împinge șoldurile înainte, apoi trage-le înapoi întinzând piciorul din față.",
+      "Alternează ritmic între cele două poziții."
+    ],
+    "cues": [
+      "În spate, vârful piciorului din față e în sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "standing-knight-to-hamstring-stretch",
+    "name": {
+      "ro": "Standing Knight To Hamstring Stretch",
+      "en": "Standing Knight To Hamstring Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, fă un pas în față.",
+      "Îndoaie genunchiul din față și împinge șoldurile înainte.",
+      "Apoi întinde piciorul din față, ridică vârful și apleacă-te din șold."
+    ],
+    "cues": [
+      "Spatele rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "samson-stretch",
+    "name": {
+      "ro": "Samson Stretch",
+      "en": "Samson Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "lats"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Ridică brațele deasupra capului și împinge șoldurile înainte.",
+      "Ține poziția, crescând înălțimea."
+    ],
+    "cues": [
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-samson-stretch",
+    "name": {
+      "ro": "Alternating Samson Stretch",
+      "en": "Alternating Samson Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "lats"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă o fandare în față și ridică brațele deasupra capului.",
+      "Ține o secundă, apoi revino.",
+      "Alternează picioarele."
+    ],
+    "cues": [
+      "Strânge fesierul piciorului din spate."
+    ],
+    "video": null
+  },
+  {
+    "id": "forward-lunges",
+    "name": {
+      "ro": "Forward Lunges",
+      "en": "Forward Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "glutes",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă un pas mare în față și coboară în fandare.",
+      "Împinge din piciorul din față ca să revii.",
+      "Alternează picioarele."
+    ],
+    "cues": [
+      "Genunchiul din față rămâne deasupra gleznei."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-lunge-twist",
+    "name": {
+      "ro": "Alternating Lunge Twist",
+      "en": "Alternating Lunge Twist"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back",
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă o fandare în față.",
+      "Rotește trunchiul spre piciorul din față.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Rotația vine din piept, nu din genunchi."
+    ],
+    "video": null
+  },
+  {
+    "id": "lunges-full-rotations",
+    "name": {
+      "ro": "Lunges Full Rotations",
+      "en": "Lunges Full Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Fă o fandare în față, cu brațele întinse lateral.",
+      "Rotește trunchiul cât de mult poți spre piciorul din față.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Mișcare lentă, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "crossover-walking-lunges",
+    "name": {
+      "ro": "Crossover Walking Lunges",
+      "en": "Crossover Walking Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "lats",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Fă o fandare cu piciorul trecut ușor peste linia mijlocului.",
+      "Ridică brațul opus deasupra capului și apleacă-te ușor lateral.",
+      "Continuă cu celălalt picior."
+    ],
+    "cues": [
+      "Păstrează echilibrul; mergi încet."
+    ],
+    "video": null
+  },
+  {
+    "id": "greeting-reverse-lunges",
+    "name": {
+      "ro": "Greeting Reverse Lunges",
+      "en": "Greeting Reverse Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "lats",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă un pas înapoi în fandare.",
+      "Ridică brațele deasupra capului și apleacă-te ușor spre piciorul din față.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Strânge fesierul piciorului din spate."
+    ],
+    "video": null
+  },
+  {
+    "id": "dynamic-lunge-stretches",
+    "name": {
+      "ro": "Dynamic Lunge Stretches",
+      "en": "Dynamic Lunge Stretches"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "quads",
+        "glutes",
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Fă o fandare lungă și pune mâinile pe sol în interiorul piciorului din față.",
+      "Coboară șoldurile, apoi întinde piciorul din față.",
+      "Ridică-te și treci pe celălalt picior."
+    ],
+    "cues": [
+      "Mișcare continuă, fără grabă."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-side-bend-lunges",
+    "name": {
+      "ro": "Alternating Side Bend Lunges",
+      "en": "Alternating Side Bend Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips",
+        "glutes",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă o fandare în față.",
+      "Ridică brațul de partea piciorului din spate și apleacă-te lateral.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Trunchiul se apleacă lateral, nu în față."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-quad-stretch",
+    "name": {
+      "ro": "Active Quad Stretch",
+      "en": "Active Quad Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, prinde glezna unui picior și trage călcâiul spre fesier.",
+      "Ține două secunde și schimbă piciorul.",
+      "Alternează; ține-te de un sprijin dacă ai nevoie."
+    ],
+    "cues": [
+      "Genunchii rămân apropiați."
+    ],
+    "video": null
+  },
+  {
+    "id": "half-kneeling-quad-stretch",
+    "name": {
+      "ro": "Half Kneeling Quad Stretch",
+      "en": "Half Kneeling Quad Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Prinde glezna piciorului din spate și trage-o spre fesier.",
+      "Împinge ușor șoldurile înainte și ține."
+    ],
+    "cues": [
+      "Pune ceva moale sub genunchi."
+    ],
+    "video": null
+  },
+  {
+    "id": "kneeling-quads-stretch",
+    "name": {
+      "ro": "Kneeling Quads Stretch",
+      "en": "Kneeling Quads Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îngenunchează și așază-te pe călcâie.",
+      "Sprijină mâinile în spate și ridică ușor bazinul.",
+      "Ține poziția, simțind întinderea pe fața coapselor."
+    ],
+    "cues": [
+      "Nu forța dacă simți presiune în genunchi."
+    ],
+    "video": null
+  },
+  {
+    "id": "quad-stretch-side-bend",
+    "name": {
+      "ro": "Quad Stretch Side Bend",
+      "en": "Quad Stretch Side Bend"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, prinde glezna unui picior spre fesier.",
+      "Ridică brațul liber deasupra capului și apleacă-te în partea opusă.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Ține-te de un sprijin dacă ai nevoie."
+    ],
+    "video": null
+  },
+  {
+    "id": "knee-circles",
+    "name": {
+      "ro": "Knee Circles",
+      "en": "Knee Circles"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele lipite și mâinile pe genunchi.",
+      "Desenează cercuri mici cu genunchii.",
+      "Schimbă direcția la jumătatea timpului."
+    ],
+    "cues": [
+      "Cercuri mici, fără presiune."
+    ],
+    "video": null
+  },
+  {
+    "id": "controlled-step-down",
+    "name": {
+      "ro": "Controlled Step Down",
+      "en": "Controlled Step Down"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "bench"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai pe bancă pe un picior.",
+      "Coboară lent călcâiul celuilalt picior spre sol, îndoind genunchiul de sprijin.",
+      "Atinge ușor solul și revino."
+    ],
+    "cues": [
+      "Genunchiul de sprijin merge pe direcția degetelor."
+    ],
+    "video": null
+  },
+  {
+    "id": "pistol-activation",
+    "name": {
+      "ro": "Pistol Activation",
+      "en": "Pistol Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "hips",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 3,
+    "steps": [
+      "Stai pe un picior, ținându-te de un sprijin.",
+      "Coboară cât de jos poți pe piciorul de sprijin, cu celălalt întins în față.",
+      "Ridică-te controlat și repetă."
+    ],
+    "cues": [
+      "Coboară doar cât poți fără durere."
+    ],
+    "video": null
+  },
+  {
+    "id": "single-leg-balance",
+    "name": {
+      "ro": "Single Leg Balance",
+      "en": "Single Leg Balance"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads",
+        "hips"
+      ]
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai pe un picior, cu genunchiul ușor relaxat.",
+      "Ține echilibrul; mișcă ușor celălalt picior înainte, lateral și înapoi.",
+      "Ține-te aproape de un sprijin."
+    ],
+    "cues": [
+      "Privirea fixă într-un punct ajută."
+    ],
+    "video": null
+  },
+  {
+    "id": "standing-forward-bend",
+    "name": {
+      "ro": "Standing Forward Bend",
+      "en": "Standing Forward Bend"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din picioare, cu genunchii ușor îndoiți, apleacă-te în față.",
+      "Lasă capul și brațele să atârne relaxat.",
+      "Ține poziția și respiră lent."
+    ],
+    "cues": [
+      "Ridică-te încet, vertebră cu vertebră."
+    ],
+    "video": null
+  },
+  {
+    "id": "kneeling-hamstring-stretch",
+    "name": {
+      "ro": "Kneeling Hamstring Stretch",
+      "en": "Kneeling Hamstring Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol, întinde piciorul din față.",
+      "Ridică vârful și împinge șoldurile înapoi.",
+      "Apleacă-te din șold cu spatele drept."
+    ],
+    "cues": [
+      "Nu rotunji spatele."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-dynamic-hamstring-stretch",
+    "name": {
+      "ro": "Alternating Dynamic Hamstring Stretch",
+      "en": "Alternating Dynamic Hamstring Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "calves"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Pune un călcâi în față, cu vârful în sus.",
+      "Apleacă-te din șold și mătură cu mâinile spre vârf.",
+      "Fă un pas și repetă cu celălalt picior."
+    ],
+    "cues": [
+      "Spatele rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "hamstrings-activation",
+    "name": {
+      "ro": "Hamstrings Activation",
+      "en": "Hamstrings Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate, cu un picior îndoit și celălalt întins în sus.",
+      "Coboară piciorul întins aproape de sol, apoi ridică-l înapoi.",
+      "Repetă controlat."
+    ],
+    "cues": [
+      "Zona lombară rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-hamstring-curls",
+    "name": {
+      "ro": "Banded Hamstring Curls",
+      "en": "Banded Hamstring Curls"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": []
+    },
+    "stresses": [],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda de un punct fix jos și trece-o pe după gleznă.",
+      "Culcat pe burtă, trage călcâiul spre fesier.",
+      "Revino lent și repetă."
+    ],
+    "cues": [
+      "Bazinul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "good-morning-with-band",
+    "name": {
+      "ro": "Good Morning With Band",
+      "en": "Good Morning With Band"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back",
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Calcă pe bandă și trece-o pe după ceafă.",
+      "Apleacă-te din șold cu spatele drept.",
+      "Revino în picioare strângând fesierii."
+    ],
+    "cues": [
+      "Genunchii ușor relaxați."
+    ],
+    "video": null
+  },
+  {
+    "id": "walking-good-mornings",
+    "name": {
+      "ro": "Walking Good Mornings",
+      "en": "Walking Good Mornings"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Fă un pas în față cu piciorul întins, vârful în sus.",
+      "Apleacă-te din șold cu spatele drept.",
+      "Ridică-te, fă un pas și repetă cu celălalt picior."
+    ],
+    "cues": [
+      "Mergi încet, controlat."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-deadlift",
+    "name": {
+      "ro": "Banded Deadlift",
+      "en": "Banded Deadlift"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back",
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Calcă pe bandă și ține capetele în mâini.",
+      "Apleacă-te din șold cu spatele drept, coborând mâinile pe lângă picioare.",
+      "Ridică-te strângând fesierii."
+    ],
+    "cues": [
+      "Spatele rămâne drept tot timpul."
+    ],
+    "video": null
+  },
+  {
+    "id": "seated-leg-raises",
+    "name": {
+      "ro": "Seated Leg Raises",
+      "en": "Seated Leg Raises"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "hips"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Așezat cu picioarele întinse, sprijinit în mâini în spate.",
+      "Ridică un picior întins câțiva centimetri de pe sol.",
+      "Coboară controlat și repetă."
+    ],
+    "cues": [
+      "Trunchiul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "roll-over-hamstring-kick",
+    "name": {
+      "ro": "Roll Over Hamstring Kick",
+      "en": "Roll Over Hamstring Kick"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "neck",
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Culcat pe spate, rostogolește-te ducând picioarele peste cap.",
+      "Întinde un picior în sus, apoi revino rostogolindu-te.",
+      "Alternează picioarele."
+    ],
+    "cues": [
+      "Greutatea pe umeri, nu pe gât."
+    ],
+    "video": null
+  },
+  {
+    "id": "roll-over-side-to-side",
+    "name": {
+      "ro": "Roll Over Side To Side",
+      "en": "Roll Over Side To Side"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "neck",
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Culcat pe spate, rostogolește-te cu picioarele peste cap.",
+      "Duce picioarele ușor într-o parte, apoi în cealaltă.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Greutatea pe umeri, nu pe gât."
+    ],
+    "video": null
+  },
+  {
+    "id": "roll-over-to-v-sit",
+    "name": {
+      "ro": "Roll Over To V Sit",
+      "en": "Roll Over To V Sit"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "neck",
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Culcat pe spate, rostogolește-te cu picioarele peste cap.",
+      "Revino rostogolindu-te și ajungi așezat cu picioarele în V.",
+      "Apleacă-te înainte și repetă."
+    ],
+    "cues": [
+      "Mișcare fluidă, fără să te arunci."
+    ],
+    "video": null
+  },
+  {
+    "id": "spine-sciatic-nerve",
+    "name": {
+      "ro": "Spine Sciatic Nerve",
+      "en": "Spine Sciatic Nerve"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": true,
+    "position": "chair",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat pe marginea scaunului, rotunjește spatele și coboară bărbia.",
+      "Întinde un genunchi, ridicând vârful.",
+      "Revino și repetă ritmic."
+    ],
+    "cues": [
+      "Mișcare blândă; oprește-te la furnicături."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-ball",
+    "name": {
+      "ro": "The Ball",
+      "en": "The Ball"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "neck"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, îmbrățișează genunchii, cu spatele rotunjit.",
+      "Rostogolește-te pe spate și revino, ca o minge.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Bărbia în piept, ca să protejezi gâtul."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-turtle",
+    "name": {
+      "ro": "The Turtle",
+      "en": "The Turtle"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din genunchi, așază-te pe călcâie.",
+      "Rotunjește spatele și apropie fruntea de genunchi, brațele pe lângă corp.",
+      "Respiră lent în spate."
+    ],
+    "cues": [
+      "Relaxează umerii."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-wall-candle",
+    "name": {
+      "ro": "The Wall Candle",
+      "en": "The Wall Candle"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lower_back",
+        "calves"
+      ]
+    },
+    "stresses": [],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 60,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu fesierii lângă perete.",
+      "Ridică picioarele întinse pe perete.",
+      "Relaxează-te și respiră lent."
+    ],
+    "cues": [
+      "Îndepărtează-te de perete dacă simți prea multă întindere."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-wall-hinge",
+    "name": {
+      "ro": "The Wall Hinge",
+      "en": "The Wall Hinge"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "hamstrings",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Pune palmele pe perete la înălțimea șoldurilor.",
+      "Fă pași înapoi și apleacă-te din șold până când brațele și spatele sunt în linie.",
+      "Împinge pieptul spre sol și ține."
+    ],
+    "cues": [
+      "Genunchii pot fi ușor îndoiți."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-wall-twist",
+    "name": {
+      "ro": "The Wall Twist",
+      "en": "The Wall Twist"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders",
+        "hips",
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu spatele la un pas de perete.",
+      "Rotește trunchiul și sprijină palmele pe perete.",
+      "Ține poziția, cu bazinul orientat în față."
+    ],
+    "cues": [
+      "Rotația vine din piept."
+    ],
+    "video": null
+  },
+  {
+    "id": "calf-stretch-on-wall",
+    "name": {
+      "ro": "Calf Stretch On Wall",
+      "en": "Calf Stretch On Wall"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Sprijină vârful unui picior pe perete, cu călcâiul pe sol.",
+      "Apropie șoldurile de perete, cu piciorul întins.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Genunchiul piciorului întins nu se îndoaie."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-assisted-dynamic-calf-stretch",
+    "name": {
+      "ro": "Wall-Assisted Dynamic Calf Stretch",
+      "en": "Wall-Assisted Dynamic Calf Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Sprijină vârful pe perete, cu călcâiul pe sol.",
+      "Apropie și depărtează ritmic șoldurile de perete.",
+      "Repetă controlat."
+    ],
+    "cues": [
+      "Călcâiul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "calf-stretch-in-downward-facing-dog",
+    "name": {
+      "ro": "Calf Stretch In Downward Facing Dog",
+      "en": "Calf Stretch In Downward Facing Dog"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din câinele cu fața în jos.",
+      "Îndoaie alternativ genunchii, coborând călcâiul celuilalt picior.",
+      "Pedalează lent."
+    ],
+    "cues": [
+      "Spatele rămâne lung."
+    ],
+    "video": null
+  },
+  {
+    "id": "split-stance-calf-raise",
+    "name": {
+      "ro": "Split Stance Calf Raise",
+      "en": "Split Stance Calf Raise"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Fă un pas mic în față; greutatea e pe piciorul din față.",
+      "Ridică-te pe vârful piciorului din față.",
+      "Coboară lent și repetă."
+    ],
+    "cues": [
+      "Ține-te de un sprijin dacă ai nevoie."
+    ],
+    "video": null
+  },
+  {
+    "id": "calf-bent-knee-raises",
+    "name": {
+      "ro": "Calf Bent Knee Raises",
+      "en": "Calf Bent Knee Raises"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu genunchii ușor îndoiți.",
+      "Ridică-te pe vârfuri păstrând genunchii îndoiți.",
+      "Coboară lent și repetă."
+    ],
+    "cues": [
+      "Greutatea rămâne pe degetul mare."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-calf-activation",
+    "name": {
+      "ro": "Alternating Calf Activation",
+      "en": "Alternating Calf Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai drept, ținându-te de un sprijin.",
+      "Ridică-te pe un vârf, cu celălalt călcâi pe sol.",
+      "Alternează picioarele ritmic."
+    ],
+    "cues": [
+      "Mișcare controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-eccentric-calf-activation",
+    "name": {
+      "ro": "Alternating Eccentric Calf Activation",
+      "en": "Alternating Eccentric Calf Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Ridică-te pe ambele vârfuri.",
+      "Ridică un picior și coboară lent pe celălalt, în 3–4 secunde.",
+      "Revino pe ambele și alternează."
+    ],
+    "cues": [
+      "Coborârea e lentă, ridicarea pe ambele picioare."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-ankle-rolls",
+    "name": {
+      "ro": "Alternating Ankle Rolls",
+      "en": "Alternating Ankle Rolls"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai pe un picior; ține-te de un sprijin.",
+      "Rotește glezna celuilalt picior în cercuri mari.",
+      "Schimbă direcția și piciorul."
+    ],
+    "cues": [
+      "Mișcare amplă, lentă."
+    ],
+    "video": null
+  },
+  {
+    "id": "ankle-lunges",
+    "name": {
+      "ro": "Ankle Lunges",
+      "en": "Ankle Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Fă un pas în față, într-o fandare scurtă.",
+      "Împinge genunchiul din față peste vârf, cu călcâiul pe sol.",
+      "Revino și repetă ritmic."
+    ],
+    "cues": [
+      "Călcâiul nu se ridică."
+    ],
+    "video": null
+  },
+  {
+    "id": "ankle-mobilization",
+    "name": {
+      "ro": "Ankle Mobilization",
+      "en": "Ankle Mobilization"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Împinge genunchiul din față peste vârf, cu călcâiul pe sol.",
+      "Revino și repetă ritmic."
+    ],
+    "cues": [
+      "Genunchiul merge pe direcția degetului mijlociu."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-ankle-mobilization",
+    "name": {
+      "ro": "Banded Ankle Mobilization",
+      "en": "Banded Ankle Mobilization"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix jos și trece-o în fața gleznei.",
+      "Din fandare cu genunchiul din spate pe sol, împinge genunchiul din față peste vârf.",
+      "Banda trage glezna înapoi; repetă ritmic."
+    ],
+    "cues": [
+      "Călcâiul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-ankle-extensions",
+    "name": {
+      "ro": "Banded Ankle Extensions",
+      "en": "Banded Ankle Extensions"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat cu un picior întins, trece banda pe sub talpă.",
+      "Împinge vârful în jos contra benzii.",
+      "Revino lent și repetă."
+    ],
+    "cues": [
+      "Mișcare completă, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "reverse-banded-ankle-mob",
+    "name": {
+      "ro": "Reverse Banded Ankle Mob",
+      "en": "Reverse Banded Ankle Mob"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și trece-o în spatele gleznei.",
+      "Din fandare cu genunchiul din spate pe sol, împinge genunchiul din față înainte.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Călcâiul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "plantar-flexion",
+    "name": {
+      "ro": "Plantar Flexion",
+      "en": "Plantar Flexion"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îngenunchează cu fața tălpilor pe sol.",
+      "Așază-te ușor pe călcâie.",
+      "Ține poziția, simțind întinderea pe fața gleznelor."
+    ],
+    "cues": [
+      "Pune o pernă sub genunchi dacă e nevoie."
+    ],
+    "video": null
+  },
+  {
+    "id": "big-toe-stretch",
+    "name": {
+      "ro": "Big Toe Stretch",
+      "en": "Big Toe Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "chair",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, pune un picior peste genunchiul celuilalt.",
+      "Trage ușor degetul mare înapoi, spre gleznă.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Întindere blândă."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-shoemaker",
+    "name": {
+      "ro": "The Shoemaker",
+      "en": "The Shoemaker"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îngenunchează cu degetele de la picioare îndoite pe sol.",
+      "Așază-te ușor pe călcâie.",
+      "Ține poziția, simțind întinderea în tălpi."
+    ],
+    "cues": [
+      "Oprește-te dacă simți durere."
+    ],
+    "video": null
+  },
+  {
+    "id": "tibialis-anterior-roll",
+    "name": {
+      "ro": "Tibialis Anterior Roll",
+      "en": "Tibialis Anterior Roll"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, pune rola sub o tibie, pe partea exterioară.",
+      "Rulează încet de sub genunchi până la gleznă.",
+      "Insistă pe zonele sensibile."
+    ],
+    "cues": [
+      "Nu rula direct pe os."
+    ],
+    "video": null
+  },
+  {
+    "id": "bird-dog",
+    "name": {
+      "ro": "Bird Dog",
+      "en": "Bird Dog"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "core",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, întinde un braț în față și piciorul opus în spate.",
+      "Ține o secundă, apoi revino.",
+      "Alternează partea."
+    ],
+    "cues": [
+      "Bazinul rămâne orizontal."
+    ],
+    "video": null
+  },
+  {
+    "id": "bear-crawl",
+    "name": {
+      "ro": "Bear Crawl",
+      "en": "Bear Crawl"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "shoulders",
+        "upper_back",
+        "core"
+      ]
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "În patru labe, ridică genunchii câțiva centimetri de pe sol.",
+      "Mergi înainte și înapoi cu pași mici.",
+      "Spatele rămâne plat."
+    ],
+    "cues": [
+      "Genunchii rămân aproape de sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "plank-toe-taps",
+    "name": {
+      "ro": "Plank Toe Taps",
+      "en": "Plank Toe Taps"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "În plank pe palme.",
+      "Ridică bazinul și atinge un vârf de picior cu mâna opusă.",
+      "Revino în plank și alternează."
+    ],
+    "cues": [
+      "Mișcare controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "mountain-climbers",
+    "name": {
+      "ro": "Mountain Climbers",
+      "en": "Mountain Climbers"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "shoulders",
+        "quads"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "În plank pe palme.",
+      "Adu alternativ genunchii spre piept, ritmic.",
+      "Păstrează bazinul jos."
+    ],
+    "cues": [
+      "Începe lent și crește ritmul."
+    ],
+    "video": null
+  },
+  {
+    "id": "jumping-jacks",
+    "name": {
+      "ro": "Jumping Jacks",
+      "en": "Jumping Jacks"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "calves"
+      ],
+      "secondary": [
+        "quads",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "ankle",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Sari depărtând picioarele și ridicând brațele.",
+      "Sari înapoi cu picioarele apropiate și brațele jos.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Aterizează moale pe vârfuri."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-cobra",
+    "name": {
+      "ro": "Active Cobra",
+      "en": "Active Cobra"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "lower_back",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, palmele sub umeri.",
+      "Ridică pieptul împingând în palme, apoi coboară.",
+      "Repetă lent."
+    ],
+    "cues": [
+      "Bazinul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "cobra-to-prayer",
+    "name": {
+      "ro": "Cobra To Prayer",
+      "en": "Cobra To Prayer"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "shoulders",
+        "hamstrings",
+        "core"
+      ]
+    },
+    "stresses": [
+      "lower_back",
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din cobra, cu pieptul ridicat.",
+      "Împinge șoldurile înapoi spre călcâie, întinzând brațele.",
+      "Revino în cobra și repetă."
+    ],
+    "cues": [
+      "Mișcare lentă, cu respirația."
+    ],
+    "video": null
+  },
+  {
+    "id": "downward-facing-dog-to-cobra",
+    "name": {
+      "ro": "Downward Facing Dog To Cobra",
+      "en": "Downward Facing Dog To Cobra"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "core",
+        "hamstrings",
+        "calves"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder",
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din câinele cu fața în jos.",
+      "Coboară șoldurile și treci în cobra, cu pieptul sus.",
+      "Împinge înapoi în câine și repetă."
+    ],
+    "cues": [
+      "Mâinile rămân pe loc."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-bridge-reach",
+    "name": {
+      "ro": "Active Bridge Reach",
+      "en": "Active Bridge Reach"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "lower_back",
+        "core"
+      ]
+    },
+    "stresses": [
+      "shoulder",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Așezat, cu mâinile pe sol în spate și genunchii îndoiți.",
+      "Ridică bazinul și întinde un braț peste cap, în partea opusă.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Privirea urmărește mâna."
+    ],
+    "video": null
+  },
+  {
+    "id": "rainbow-stretch",
+    "name": {
+      "ro": "Rainbow Stretch",
+      "en": "Rainbow Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe o parte, cu genunchii îndoiți.",
+      "Întinde brațul de sus peste cap, în arc, spre sol.",
+      "Ține poziția și respiră în coastă."
+    ],
+    "cues": [
+      "Genunchii rămân lipiți de sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-rainbow-stretch",
+    "name": {
+      "ro": "Active Rainbow Stretch",
+      "en": "Active Rainbow Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "core"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe o parte, cu genunchii îndoiți.",
+      "Desenează un arc cu brațul de sus, de la șold peste cap și înapoi.",
+      "Repetă lent."
+    ],
+    "cues": [
+      "Urmărește mâna cu privirea."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-sagittarius",
+    "name": {
+      "ro": "The Sagittarius",
+      "en": "The Sagittarius"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "lower_back",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din fandare cu genunchiul din spate pe sol.",
+      "Rotește trunchiul spre piciorul din față și trage cotul înapoi, ca la arc.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Pieptul rămâne deschis."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-sagittarius",
+    "name": {
+      "ro": "Alternating Sagittarius",
+      "en": "Alternating Sagittarius"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "lower_back",
+        "core"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Fă o fandare în față.",
+      "Rotește trunchiul spre piciorul din față, trăgând un cot înapoi.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Mișcare lentă."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-book",
+    "name": {
+      "ro": "The Book",
+      "en": "The Book"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "chest",
+        "core"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe o parte, genunchii îndoiți, brațele întinse în față.",
+      "Deschide brațul de sus și rotește pieptul spre partea cealaltă.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Genunchii rămân împreună."
+    ],
+    "video": null
+  },
+  {
+    "id": "kneeling-book",
+    "name": {
+      "ro": "Kneeling Book",
+      "en": "Kneeling Book"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, cu o mână la ceafă.",
+      "Rotește cotul în jos, spre brațul de sprijin, apoi în sus spre tavan.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Bazinul rămâne pe loc."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-scorpion",
+    "name": {
+      "ro": "The Scorpion",
+      "en": "The Scorpion"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "chest",
+        "arms"
+      ]
+    },
+    "stresses": [
+      "lower_back",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Întins pe burtă, brațele lateral.",
+      "Ridică un picior și du-l spre mâna opusă, peste corp.",
+      "Revino și alternează."
+    ],
+    "cues": [
+      "Umerii rămân cât mai aproape de sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "around-the-world",
+    "name": {
+      "ro": "Around The World",
+      "en": "Around The World"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "lower_back"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu picioarele depărtate și brațele deasupra capului.",
+      "Desenează cercuri mari cu trunchiul.",
+      "Schimbă direcția la jumătatea timpului."
+    ],
+    "cues": [
+      "Mișcare lentă și controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "bent-over-locked-rotation",
+    "name": {
+      "ro": "Bent Over Locked Rotation",
+      "en": "Bent Over Locked Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "hips",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Apleacă-te din șold cu spatele drept, brațele lateral.",
+      "Rotește trunchiul, ducând o mână spre sol și cealaltă spre tavan.",
+      "Alternează."
+    ],
+    "cues": [
+      "Bazinul rămâne pe loc."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-rotations",
+    "name": {
+      "ro": "Banded Rotations",
+      "en": "Banded Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "lower_back",
+        "core"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda de un punct fix la nivelul pieptului.",
+      "Ține capătul cu ambele mâini și rotește trunchiul în partea opusă.",
+      "Revino controlat și repetă."
+    ],
+    "cues": [
+      "Bazinul rămâne orientat în față."
+    ],
+    "video": null
+  },
+  {
+    "id": "pipe-thorax-rotations",
+    "name": {
+      "ro": "Pipe Thorax Rotations",
+      "en": "Pipe Thorax Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "lower_back"
+      ]
+    },
+    "stresses": [],
+    "equipment": [
+      "stick"
+    ],
+    "bilateral": false,
+    "position": "chair",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Așezat, ține bastonul pe umeri, în spatele gâtului.",
+      "Rotește trunchiul dintr-o parte în alta.",
+      "Mișcare lentă."
+    ],
+    "cues": [
+      "Bazinul rămâne nemișcat."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-hinge",
+    "name": {
+      "ro": "Active Hinge",
+      "en": "Active Hinge"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hamstrings"
+      ],
+      "secondary": [
+        "lats",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu brațele întinse deasupra capului.",
+      "Apleacă-te din șold cu spatele drept, brațele în linie cu trunchiul.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Spatele rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-lat-stretch",
+    "name": {
+      "ro": "Active Lat Stretch",
+      "en": "Active Lat Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține de un sprijin la nivelul șoldului cu o mână.",
+      "Împinge șoldurile înapoi și lateral, întinzând dorsalul.",
+      "Revino și repetă ritmic."
+    ],
+    "cues": [
+      "Brațul rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-pec-stretch",
+    "name": {
+      "ro": "Active Pec Stretch",
+      "en": "Active Pec Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Sprijină antebrațul pe perete, cotul la nivelul umărului.",
+      "Rotește pieptul spre partea opusă, apoi revino.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Umărul nu urcă spre ureche."
+    ],
+    "video": null
+  },
+  {
+    "id": "upper-pec-stretch",
+    "name": {
+      "ro": "Upper Pec Stretch",
+      "en": "Upper Pec Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Sprijină palma pe perete mai jos de umăr, brațul întins în spate.",
+      "Rotește pieptul ușor în partea opusă.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Simți întinderea sus, pe piept."
+    ],
+    "video": null
+  },
+  {
+    "id": "pnf-pec-stretch",
+    "name": {
+      "ro": "PNF Pec Stretch",
+      "en": "PNF Pec Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Sprijină antebrațul pe perete, cotul la nivelul umărului, și rotește pieptul până simți întinderea.",
+      "Apasă 5 secunde cu antebrațul în perete, apoi relaxează.",
+      "Mai rotește puțin și repetă."
+    ],
+    "cues": [
+      "Contracție moderată, nu maximă."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-assisted-active-arm-stretch",
+    "name": {
+      "ro": "Wall-Assisted Active Arm stretch",
+      "en": "Wall-Assisted Active Arm stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "arms",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Pune palma pe perete, brațul întins la nivelul umărului.",
+      "Rotește corpul încet în partea opusă, apoi revino.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Brațul rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-circles",
+    "name": {
+      "ro": "Wall Circles",
+      "en": "Wall Circles"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai lateral lângă perete.",
+      "Desenează cercuri mari cu brațul, cu palma alunecând pe perete.",
+      "Schimbă direcția."
+    ],
+    "cues": [
+      "Mișcare lentă și amplă."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-triceps-stretch",
+    "name": {
+      "ro": "Wall Triceps Stretch",
+      "en": "Wall Triceps Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "shoulders",
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îndoaie un braț și sprijină cotul pe perete, deasupra capului.",
+      "Apleacă-te ușor spre perete.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Capul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "front-rack-fixer",
+    "name": {
+      "ro": "Front Rack Fixer",
+      "en": "Front Rack Fixer"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "lats",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îndoaie brațul și sprijină cotul pe perete, sus, cu mâna spre umăr.",
+      "Coboară pieptul spre perete.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "cross-behind-the-back",
+    "name": {
+      "ro": "Cross Behind The Back",
+      "en": "Cross Behind The Back"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "arms"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Du o mână la spate, la nivelul taliei.",
+      "Cu cealaltă mână, prinde încheietura și trage ușor spre partea opusă.",
+      "Înclină capul ușor în aceeași direcție."
+    ],
+    "cues": [
+      "Umerii rămân jos."
+    ],
+    "video": null
+  },
+  {
+    "id": "self-hug-stretch",
+    "name": {
+      "ro": "Self Hug Stretch",
+      "en": "Self Hug Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Îmbrățișează-te, cu mâinile pe omoplați.",
+      "Rotunjește spatele de sus și împinge omoplații în afară.",
+      "Respiră adânc în spate."
+    ],
+    "cues": [
+      "Bărbia ușor în piept."
+    ],
+    "video": null
+  },
+  {
+    "id": "rhombo-stretch",
+    "name": {
+      "ro": "Rhombo Stretch",
+      "en": "Rhombo Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Împreunează mâinile în fața pieptului, brațele întinse.",
+      "Împinge mâinile înainte și rotunjește spatele de sus.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Simți întinderea între omoplați."
+    ],
+    "video": null
+  },
+  {
+    "id": "crossed-prayer",
+    "name": {
+      "ro": "Crossed Prayer",
+      "en": "Crossed Prayer"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi, întinde un braț pe sol, trecut pe sub celălalt, spre partea opusă.",
+      "Lasă pieptul să coboare spre sol.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Umărul de jos e relaxat."
+    ],
+    "video": null
+  },
+  {
+    "id": "prayer-lat-stretch",
+    "name": {
+      "ro": "Prayer Lat Stretch",
+      "en": "Prayer Lat Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Din poziția copilului, mută ambele mâini spre o parte.",
+      "Împinge șoldurile în partea opusă.",
+      "Ține poziția și respiră în coastă."
+    ],
+    "cues": [
+      "Brațele rămân întinse."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-prayer-lat-stretch",
+    "name": {
+      "ro": "Active Prayer Lat Stretch",
+      "en": "Active Prayer Lat Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Din poziția copilului, cu brațele întinse.",
+      "Mută mâinile dintr-o parte în alta, ritmic.",
+      "Șoldurile rămân pe călcâie."
+    ],
+    "cues": [
+      "Mișcare lentă."
+    ],
+    "video": null
+  },
+  {
+    "id": "armless-prayer",
+    "name": {
+      "ro": "Armless Prayer",
+      "en": "Armless Prayer"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back",
+        "lats",
+        "arms"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția copilului, du mâinile la spate și împreunează-le.",
+      "Ridică mâinile spre tavan, cu brațele întinse.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Mișcare blândă pentru umeri."
+    ],
+    "video": null
+  },
+  {
+    "id": "prayer-on-roller",
+    "name": {
+      "ro": "Prayer On Roller",
+      "en": "Prayer On Roller"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi, pune antebrațele pe rolă în fața ta.",
+      "Rulează rola înainte și coboară pieptul spre sol.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Spatele nu se arcuiește excesiv."
+    ],
+    "video": null
+  },
+  {
+    "id": "back-roll-in-overhead-position",
+    "name": {
+      "ro": "Back Roll In Overhead Position",
+      "en": "Back Roll In Overhead Position"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "stresses": [
+      "neck"
+    ],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu rola sub omoplați.",
+      "Întinde brațele deasupra capului.",
+      "Rulează încet pe spatele de sus."
+    ],
+    "cues": [
+      "Nu rula pe zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "triceps-roll",
+    "name": {
+      "ro": "Triceps Roll",
+      "en": "Triceps Roll"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe o parte, cu brațul întins peste cap pe rolă.",
+      "Rulează încet tricepsul, de la cot spre axilă.",
+      "Insistă pe zonele sensibile."
+    ],
+    "cues": [
+      "Presiune moderată."
+    ],
+    "video": null
+  },
+  {
+    "id": "lat-leg-roll",
+    "name": {
+      "ro": "Lat Leg Roll",
+      "en": "Lat Leg Roll"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [
+      "hip"
+    ],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Culcat pe o parte, cu rola sub coapsa de jos, pe exterior.",
+      "Rulează încet între șold și genunchi.",
+      "Sprijină piciorul de sus în față."
+    ],
+    "cues": [
+      "Presiunea se reglează din piciorul de sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "wiper-on-roller",
+    "name": {
+      "ro": "Wiper On Roller",
+      "en": "Wiper On Roller"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "glutes"
+      ]
+    },
+    "stresses": [],
+    "equipment": [
+      "foam_roller"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate cu rola sub bazin, picioarele îndoite.",
+      "Lasă genunchii să cadă dintr-o parte în alta.",
+      "Mișcare lentă."
+    ],
+    "cues": [
+      "Umerii rămân pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "band-pass",
+    "name": {
+      "ro": "Band Pass",
+      "en": "Band Pass"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține banda în față cu o priză largă.",
+      "Treci banda peste cap și în spate, cu brațele întinse.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Strânge priza dacă mișcarea e prea ușoară."
+    ],
+    "video": null
+  },
+  {
+    "id": "band-pass-in-squat-position",
+    "name": {
+      "ro": "Band Pass In Squat Position",
+      "en": "Band Pass In Squat Position"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest",
+        "hips"
+      ]
+    },
+    "stresses": [
+      "shoulder",
+      "knee"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Coboară în genuflexiune, ținând banda în față.",
+      "Treci banda peste cap și în spate.",
+      "Revino și repetă, păstrând genuflexiunea."
+    ],
+    "cues": [
+      "Pieptul rămâne sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "diagonal-pull-apart",
+    "name": {
+      "ro": "Diagonal Pull Apart",
+      "en": "Diagonal Pull Apart"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține banda în față, cu brațele întinse.",
+      "Trage-o în diagonală: o mână sus-lateral, cealaltă jos-lateral.",
+      "Revino și alternează diagonala."
+    ],
+    "cues": [
+      "Strânge omoplații la final."
+    ],
+    "video": null
+  },
+  {
+    "id": "external-shoulder-band-rotations",
+    "name": {
+      "ro": "External Shoulder Band Rotations",
+      "en": "External Shoulder Band Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda la nivelul cotului, lateral.",
+      "Cu cotul lipit de corp la 90°, rotește antebrațul în afară.",
+      "Revino lent."
+    ],
+    "cues": [
+      "Cotul rămâne lipit."
+    ],
+    "video": null
+  },
+  {
+    "id": "double-external-shoulder-band-rotations",
+    "name": {
+      "ro": "Double External Shoulder Band Rotations",
+      "en": "Double External Shoulder Band Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține banda cu ambele mâini, coatele lipite de corp la 90°.",
+      "Rotește ambele antebrațe în afară, întinzând banda.",
+      "Revino lent."
+    ],
+    "cues": [
+      "Omoplații ușor strânși."
+    ],
+    "video": null
+  },
+  {
+    "id": "external-shoulder-rotations-in-abduction",
+    "name": {
+      "ro": "External Shoulder Rotations In Abduction",
+      "en": "External Shoulder Rotations In Abduction"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică brațele lateral, coatele la nivelul umerilor, îndoite la 90°.",
+      "Rotește antebrațele în sus și apoi în jos.",
+      "Repetă controlat."
+    ],
+    "cues": [
+      "Coatele rămân la nivelul umerilor."
+    ],
+    "video": null
+  },
+  {
+    "id": "internal-shoulder-rotations-in-abduction",
+    "name": {
+      "ro": "Internal Shoulder Rotations In Abduction",
+      "en": "Internal Shoulder Rotations In Abduction"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică brațele lateral, coatele îndoite la 90°.",
+      "Rotește antebrațele în jos, cât de mult e confortabil.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Umerii nu urcă."
+    ],
+    "video": null
+  },
+  {
+    "id": "internal-rotation-lift-off",
+    "name": {
+      "ro": "Internal Rotation Lift Off",
+      "en": "Internal Rotation Lift Off"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Du dosul palmei la spate, pe zona lombară.",
+      "Desprinde mâna de spate, fără să miști cotul.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Mișcare mică, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulder-internal-rotation",
+    "name": {
+      "ro": "Shoulder Internal Rotation",
+      "en": "Shoulder Internal Rotation"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "stick"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține bastonul în spate, vertical, cu o mână sus și una jos.",
+      "Trage ușor cu mâna de sus în sus.",
+      "Ține poziția, simțind umărul de jos."
+    ],
+    "cues": [
+      "Întindere blândă."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulder-external-rotation-with-pipe",
+    "name": {
+      "ro": "Shoulder External Rotation With Pipe",
+      "en": "Shoulder External Rotation With Pipe"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "stick"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține bastonul vertical în fața corpului, cu cotul îndoit la 90°.",
+      "Împinge cu bastonul mâna în afară.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Cotul rămâne lipit de corp."
+    ],
+    "video": null
+  },
+  {
+    "id": "pnf-shoulder-external-rotation",
+    "name": {
+      "ro": "PNF Shoulder External Rotation",
+      "en": "PNF Shoulder External Rotation"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Cotul lipit de corp la 90°, rotește antebrațul în afară până simți întinderea.",
+      "Apasă 5 secunde contra mâinii celeilalte, apoi relaxează.",
+      "Rotește puțin mai mult și repetă."
+    ],
+    "cues": [
+      "Contracție moderată."
+    ],
+    "video": null
+  },
+  {
+    "id": "pnf-shoulder-internal-rotation",
+    "name": {
+      "ro": "PNF Shoulder Internal Rotation",
+      "en": "PNF Shoulder Internal Rotation"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Cotul lipit de corp la 90°, rotește antebrațul spre abdomen până simți întinderea.",
+      "Apasă 5 secunde contra mâinii celeilalte, apoi relaxează.",
+      "Rotește puțin mai mult și repetă."
+    ],
+    "cues": [
+      "Contracție moderată."
+    ],
+    "video": null
+  },
+  {
+    "id": "cuff-stretch",
+    "name": {
+      "ro": "Cuff Stretch",
+      "en": "Cuff Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate, brațul lateral cu cotul îndoit la 90°.",
+      "Lasă antebrațul să coboare spre sol, în față.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Umărul rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "standing-cuff-stretch",
+    "name": {
+      "ro": "Standing Cuff Stretch",
+      "en": "Standing Cuff Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Pune dosul palmei pe șold, cu cotul în afară.",
+      "Cu cealaltă mână, trage ușor cotul în față.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Mișcare blândă."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-shoulder-side-step-ext",
+    "name": {
+      "ro": "Banded Shoulder Side-Step Ext",
+      "en": "Banded Shoulder Side-Step Ext"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și ține-o cu brațul, cotul la 90°.",
+      "Rotește antebrațul în afară și fă un pas lateral, să tensionezi banda.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Cotul rămâne lipit de corp."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-shoulder-side-step-int",
+    "name": {
+      "ro": "Banded Shoulder Side-Step Int",
+      "en": "Banded Shoulder Side-Step Int"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și ține-o cu brațul, cotul la 90°.",
+      "Rotește antebrațul spre abdomen și fă un pas lateral.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Cotul rămâne lipit de corp."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-shoulder-step-back",
+    "name": {
+      "ro": "Banded Shoulder Step-Back",
+      "en": "Banded Shoulder Step-Back"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix în față și ține-o cu brațul întins.",
+      "Fă un pas înapoi, lăsând banda să tragă umărul înainte.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Brațul rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-shoulder-step-forward",
+    "name": {
+      "ro": "Banded Shoulder Step-Forward",
+      "en": "Banded Shoulder Step-Forward"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix în spate și ține-o cu brațul întins.",
+      "Fă un pas înainte, lăsând banda să tragă brațul înapoi.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Pieptul rămâne sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-shoulder-strap",
+    "name": {
+      "ro": "Banded Shoulder Strap",
+      "en": "Banded Shoulder Strap"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda sus și trece mâna prin ea.",
+      "Lasă banda să tragă brațul în sus și ușor înapoi.",
+      "Ține poziția, relaxând umărul."
+    ],
+    "cues": [
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-lat-stretch",
+    "name": {
+      "ro": "Banded Lat Stretch",
+      "en": "Banded Lat Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda sus și trece mâna prin ea.",
+      "Fă un pas înapoi și împinge șoldurile în spate.",
+      "Ține poziția, simțind dorsalul."
+    ],
+    "cues": [
+      "Brațul rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-overhead-fixer",
+    "name": {
+      "ro": "Banded Overhead Fixer",
+      "en": "Banded Overhead Fixer"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "lats"
+      ],
+      "secondary": [
+        "chest",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder",
+      "knee"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix și trece mâna prin ea.",
+      "Din genunchi, întinde brațul deasupra capului și coboară pieptul.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Spatele nu se arcuiește excesiv."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-front-rack-fixer",
+    "name": {
+      "ro": "Banded Front Rack Fixer",
+      "en": "Banded Front Rack Fixer"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda sus și trece-o pe după cot, cu brațul îndoit.",
+      "Lasă banda să tragă cotul în sus.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Mâna rămâne lângă umăr."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-triceps-stretch",
+    "name": {
+      "ro": "Banded Triceps Stretch",
+      "en": "Banded Triceps Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ține banda cu o mână la ceafă și cu cealaltă la spate, jos.",
+      "Trage ușor cu mâna de jos.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Capul rămâne drept."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-wrist-mobilization",
+    "name": {
+      "ro": "Banded Wrist Mobilization",
+      "en": "Banded Wrist Mobilization"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda de un punct fix jos și trece-o pe încheietură.",
+      "Din genunchi, sprijină palma pe sol.",
+      "Împinge umărul peste mână și revino, ritmic."
+    ],
+    "cues": [
+      "Mișcare blândă."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulder-flexion-with-band",
+    "name": {
+      "ro": "Shoulder Flexion With Band",
+      "en": "Shoulder Flexion With Band"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Culcat pe spate, ține banda prinsă de un punct fix în spatele capului.",
+      "Lasă banda să tragă brațul întins deasupra capului.",
+      "Ține poziția."
+    ],
+    "cues": [
+      "Zona lombară rămâne pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulder-distraction",
+    "name": {
+      "ro": "Shoulder Distraction",
+      "en": "Shoulder Distraction"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Prinde banda sus și ține capătul cu brațul întins.",
+      "Lasă-te ușor pe spate, ca banda să tragă brațul.",
+      "Ține poziția, relaxând umărul."
+    ],
+    "cues": [
+      "Mișcare blândă."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulder-flaps",
+    "name": {
+      "ro": "Shoulder Flaps",
+      "en": "Shoulder Flaps"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică brațele lateral, la nivelul umerilor.",
+      "Bate ușor din brațe, ca din aripi, sus-jos.",
+      "Mișcare mică, rapidă."
+    ],
+    "cues": [
+      "Umerii rămân jos."
+    ],
+    "video": null
+  },
+  {
+    "id": "shoulders-global",
+    "name": {
+      "ro": "Shoulders Global",
+      "en": "Shoulders Global"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică umerii, du-i înapoi, coboară-i și adu-i în față.",
+      "Fă cercuri mari cu umerii.",
+      "Schimbă direcția la jumătate."
+    ],
+    "cues": [
+      "Brațele relaxate."
+    ],
+    "video": null
+  },
+  {
+    "id": "scap-mobilization",
+    "name": {
+      "ro": "Scap Mobilization",
+      "en": "Scap Mobilization"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, brațele întinse.",
+      "Lasă pieptul să coboare între omoplați, apoi împinge-l în sus.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Coatele rămân întinse."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-bird",
+    "name": {
+      "ro": "The Bird",
+      "en": "The Bird"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, brațele lângă corp.",
+      "Ridică brațele lateral și peste cap, ca niște aripi.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Fruntea rămâne aproape de sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "blackburn",
+    "name": {
+      "ro": "Blackburn",
+      "en": "Blackburn"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, brațele în Y.",
+      "Ridică brațele și du-le în W, apoi în T, apoi lângă corp.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Mișcare controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-blackburn",
+    "name": {
+      "ro": "Alternating Blackburn",
+      "en": "Alternating Blackburn"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, brațele în Y.",
+      "Ridică un braț și du-l prin W și T până lângă corp.",
+      "Alternează brațele."
+    ],
+    "cues": [
+      "Umerii nu urcă."
+    ],
+    "video": null
+  },
+  {
+    "id": "prone-shoulder-external-rotations",
+    "name": {
+      "ro": "Prone Shoulder External Rotations",
+      "en": "Prone Shoulder External Rotations"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, coatele îndoite la 90°, brațele lateral.",
+      "Ridică antebrațele de pe sol, rotind din umeri.",
+      "Coboară și repetă."
+    ],
+    "cues": [
+      "Coatele rămân pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "prone-shoulder-flexions",
+    "name": {
+      "ro": "Prone Shoulder Flexions",
+      "en": "Prone Shoulder Flexions"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întins pe burtă, brațele întinse deasupra capului.",
+      "Ridică brațele de pe sol, cu degetele mari în sus.",
+      "Coboară și repetă."
+    ],
+    "cues": [
+      "Mișcare mică, controlată."
+    ],
+    "video": null
+  },
+  {
+    "id": "overhead-activation",
+    "name": {
+      "ro": "Overhead Activation",
+      "en": "Overhead Activation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică brațele întinse deasupra capului.",
+      "Împinge spre tavan, ridicând omoplații, apoi coboară-i.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Coatele rămân întinse."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-shoulder-flexion",
+    "name": {
+      "ro": "Alternating Shoulder Flexion",
+      "en": "Alternating Shoulder Flexion"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică alternativ câte un braț întins în față și deasupra capului.",
+      "Coboară controlat.",
+      "Păstrează un ritm constant."
+    ],
+    "cues": [
+      "Zona lombară nu se arcuiește."
+    ],
+    "video": null
+  },
+  {
+    "id": "kneeling-circles",
+    "name": {
+      "ro": "Kneeling Circles",
+      "en": "Kneeling Circles"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi, cu o mână pe sol.",
+      "Desenează cercuri mari cu brațul liber.",
+      "Schimbă direcția la jumătate."
+    ],
+    "cues": [
+      "Privirea urmărește mâna."
+    ],
+    "video": null
+  },
+  {
+    "id": "kneeling-circles-on-wall",
+    "name": {
+      "ro": "Kneeling Circles On Wall",
+      "en": "Kneeling Circles On Wall"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "upper_back",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi lateral lângă perete.",
+      "Desenează cercuri mari cu brațul, palma alunecând pe perete.",
+      "Schimbă direcția."
+    ],
+    "cues": [
+      "Pieptul se deschide la fiecare cerc."
+    ],
+    "video": null
+  },
+  {
+    "id": "seated-wall-slides",
+    "name": {
+      "ro": "Seated Wall Slides",
+      "en": "Seated Wall Slides"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "shoulders"
+      ],
+      "secondary": [
+        "upper_back",
+        "lats"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Așezat cu spatele lipit de perete, brațele în W pe perete.",
+      "Alunecă brațele în sus, păstrând contactul cu peretele.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Zona lombară rămâne lipită."
+    ],
+    "video": null
+  },
+  {
+    "id": "t-extensions",
+    "name": {
+      "ro": "T-Extensions",
+      "en": "T-Extensions"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi, cu antebrațele pe sol în față.",
+      "Lasă pieptul să coboare spre sol, extinzând spatele de sus.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Mișcarea e doar în spatele de sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "t-opener",
+    "name": {
+      "ro": "T-Opener",
+      "en": "T-Opener"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "chest",
+        "lats"
+      ]
+    },
+    "stresses": [],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai cu brațele întinse în față.",
+      "Deschide-le lateral în T, cu pieptul înainte.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Strânge omoplații la deschidere."
+    ],
+    "video": null
+  },
+  {
+    "id": "four-legged-t-opener",
+    "name": {
+      "ro": "Four Legged T-Opener",
+      "en": "Four Legged T-Opener"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "upper_back"
+      ],
+      "secondary": [
+        "chest"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe.",
+      "Ridică un braț lateral spre tavan, rotind pieptul.",
+      "Revino și repetă."
+    ],
+    "cues": [
+      "Bazinul rămâne pe loc."
+    ],
+    "video": null
+  },
+  {
+    "id": "reverse-table",
+    "name": {
+      "ro": "Reverse Table",
+      "en": "Reverse Table"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "arms",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "wrist",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Așezat, cu mâinile pe sol în spate și genunchii îndoiți.",
+      "Ridică bazinul până ajunge în linie cu genunchii.",
+      "Ține poziția, cu pieptul deschis."
+    ],
+    "cues": [
+      "Degetele mâinilor spre picioare."
+    ],
+    "video": null
+  },
+  {
+    "id": "overhead-squat",
+    "name": {
+      "ro": "Overhead Squat",
+      "en": "Overhead Squat"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Ridică brațele întinse deasupra capului.",
+      "Coboară într-o genuflexiune, cu brațele în linie cu trunchiul.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Pieptul rămâne sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "overhead-squat-with-band",
+    "name": {
+      "ro": "Overhead Squat With Band",
+      "en": "Overhead Squat With Band"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "shoulders",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Ține banda întinsă deasupra capului, cu brațele întinse.",
+      "Coboară în genuflexiune păstrând banda întinsă.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Brațele nu cad în față."
+    ],
+    "video": null
+  },
+  {
+    "id": "overhead-squat-with-pipe",
+    "name": {
+      "ro": "Overhead Squat With Pipe",
+      "en": "Overhead Squat With Pipe"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "shoulders",
+        "chest"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [
+      "stick"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Ține bastonul deasupra capului cu o priză largă.",
+      "Coboară în genuflexiune cu bastonul deasupra călcâielor.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Pieptul sus, brațele întinse."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-squat",
+    "name": {
+      "ro": "Wall Squat",
+      "en": "Wall Squat"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai cu fața la perete, la o palmă distanță.",
+      "Coboară într-o genuflexiune fără să atingi peretele.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Pieptul sus, genunchii în afară."
+    ],
+    "video": null
+  },
+  {
+    "id": "pause-wall-squat",
+    "name": {
+      "ro": "Pause Wall Squat",
+      "en": "Pause Wall Squat"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back",
+        "lower_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai cu fața la perete, la o palmă distanță.",
+      "Coboară în genuflexiune cât de jos poți.",
+      "Ține poziția jos, cu pieptul sus."
+    ],
+    "cues": [
+      "Nu atinge peretele."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-squat-with-pipe",
+    "name": {
+      "ro": "Wall Squat With Pipe",
+      "en": "Wall Squat With Pipe"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [
+      "wall",
+      "stick"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Stai cu fața la perete, ținând bastonul deasupra capului.",
+      "Coboară în genuflexiune fără ca bastonul să atingă peretele.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Brațele întinse."
+    ],
+    "video": null
+  },
+  {
+    "id": "pipe-squat-rotation",
+    "name": {
+      "ro": "Pipe Squat Rotation",
+      "en": "Pipe Squat Rotation"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee"
+    ],
+    "equipment": [
+      "stick"
+    ],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Ține bastonul pe umeri și coboară în genuflexiune.",
+      "Rotește trunchiul dintr-o parte în alta.",
+      "Ridică-te și repetă."
+    ],
+    "cues": [
+      "Genunchii rămân stabili."
+    ],
+    "video": null
+  },
+  {
+    "id": "oh-activation-in-squat-position",
+    "name": {
+      "ro": "OH Activation In Squat Position",
+      "en": "OH Activation In Squat Position"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "quads"
+      ],
+      "secondary": [
+        "lower_back",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Coboară în genuflexiune.",
+      "Ridică brațele deasupra capului și coboară-le, păstrând genuflexiunea.",
+      "Repetă controlat."
+    ],
+    "cues": [
+      "Pieptul rămâne sus."
+    ],
+    "video": null
+  },
+  {
+    "id": "overhead-duck-walk",
+    "name": {
+      "ro": "Overhead Duck Walk",
+      "en": "Overhead Duck Walk"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "hamstrings",
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "ankle"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 3,
+    "steps": [
+      "Coboară în genuflexiune, cu brațele deasupra capului.",
+      "Mergi încet câțiva pași păstrând poziția joasă.",
+      "Revino înapoi la fel."
+    ],
+    "cues": [
+      "Oprește-te dacă simți presiune în genunchi."
+    ],
+    "video": null
+  },
+  {
+    "id": "fingers-stretch",
+    "name": {
+      "ro": "Fingers Stretch",
+      "en": "Fingers Stretch"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "chair",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întinde un braț cu palma în sus.",
+      "Cu cealaltă mână, trage ușor degetele în jos, unul câte unul.",
+      "Ține fiecare poziție câteva secunde."
+    ],
+    "cues": [
+      "Cotul rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "active-fingers-stretch",
+    "name": {
+      "ro": "Active Fingers Stretch",
+      "en": "Active Fingers Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "chair",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Întinde brațele în față.",
+      "Deschide larg degetele, apoi strânge-le în pumn.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Mișcare amplă."
+    ],
+    "video": null
+  },
+  {
+    "id": "forearms-active-stretch",
+    "name": {
+      "ro": "Forearms Active Stretch",
+      "en": "Forearms Active Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În genunchi, sprijină palmele pe sol cu degetele spre genunchi.",
+      "Mută ușor greutatea înapoi, apoi revino.",
+      "Repetă ritmic."
+    ],
+    "cues": [
+      "Presiune ușoară."
+    ],
+    "video": null
+  },
+  {
+    "id": "forearms-circle-stretch",
+    "name": {
+      "ro": "Forearms Circle Stretch",
+      "en": "Forearms Circle Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "forearms"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "În patru labe, palmele pe sol.",
+      "Desenează cercuri cu umerii peste mâini.",
+      "Schimbă direcția la jumătate."
+    ],
+    "cues": [
+      "Mișcare blândă."
+    ],
+    "video": null
   }
 ]
