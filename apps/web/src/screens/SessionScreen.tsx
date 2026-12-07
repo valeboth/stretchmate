@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Button, Dialog, ZoneTags } from '../components/ui';
+import { VideoModal } from '../components/VideoModal';
 import { ro } from '../i18n/ro';
 import { playGong, unlockAudio } from '../lib/gong';
 import { exercise, formatClock, formatItemDuration, zoneLabels, type Session, type SessionItem } from '../lib/session';
@@ -9,12 +10,13 @@ import { acquireWakeLock, releaseWakeLock } from '../lib/wakeLock';
 
 type Props = {
   session: Session;
+  brokenVideos: readonly string[];
   onSwap: (position: number) => Promise<boolean>;
   onFinished: (completedPositions: number[]) => void;
   onAbandon: () => void;
 };
 
-export function SessionScreen({ session, onSwap, onFinished, onAbandon }: Props) {
+export function SessionScreen({ session, brokenVideos, onSwap, onFinished, onAbandon }: Props) {
   const [index, setIndex] = useState(0);
   const [completed, setCompleted] = useState<number[]>([]);
   const [confirmAbandon, setConfirmAbandon] = useState(false);
@@ -34,6 +36,7 @@ export function SessionScreen({ session, onSwap, onFinished, onAbandon }: Props)
         item={item}
         index={index}
         total={session.items.length}
+        videoAvailable={!brokenVideos.includes(item.exerciseId)}
         onSwap={onSwap}
         onDone={handleDone}
         onAbandon={() => setConfirmAbandon(true)}
@@ -57,6 +60,7 @@ export function SessionScreen({ session, onSwap, onFinished, onAbandon }: Props)
 
 type CardProps = {
   item: SessionItem;
+  videoAvailable: boolean;
   index: number;
   total: number;
   onSwap: (position: number) => Promise<boolean>;
@@ -64,11 +68,13 @@ type CardProps = {
   onAbandon: () => void;
 };
 
-function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardProps) {
+function ExerciseCard({ item, videoAvailable, index, total, onSwap, onDone, onAbandon }: CardProps) {
   const ex = exercise(item.exerciseId);
   const [side, setSide] = useState<'left' | 'right'>('left');
   const [started, setStarted] = useState(false);
   const [swapState, setSwapState] = useState<'idle' | 'busy' | 'exhausted'>('idle');
+  const [videoOpen, setVideoOpen] = useState(false);
+  const video = videoAvailable && ex.video?.status === 'ok' ? ex.video : null;
 
   const timer = useTimer(item.durationSec, () => {
     playGong();
@@ -83,6 +89,7 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
   });
 
   const start = () => {
+    setVideoOpen(false);
     void unlockAudio();
     acquireWakeLock();
     setStarted(true);
@@ -201,6 +208,11 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
             </section>
           )}
           <div className="mt-auto flex flex-col gap-2 pt-2">
+            {video && (
+              <Button variant="secondary" onClick={() => setVideoOpen(true)}>
+                ▶ {ro.card.video}
+              </Button>
+            )}
             <Button onClick={start}>{ro.card.start}</Button>
             {!started &&
               (swapState === 'exhausted' ? (
@@ -212,6 +224,9 @@ function ExerciseCard({ item, index, total, onSwap, onDone, onAbandon }: CardPro
               ))}
           </div>
         </>
+      )}
+      {videoOpen && video && (
+        <VideoModal video={video} title={ex.name.en} onClose={() => setVideoOpen(false)} onStart={start} />
       )}
     </main>
   );

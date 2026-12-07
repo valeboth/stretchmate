@@ -20,6 +20,7 @@ export type Me = {
   email: string;
   isAdmin: boolean;
   streak: { current: number; max: number };
+  brokenVideos: string[];
   settings: { avoidAreas: string[]; disclaimerAcceptedAt: string | null };
 };
 

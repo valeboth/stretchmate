@@ -99,6 +99,7 @@ describe('login and session', () => {
       email: 'andrei@example.com',
       isAdmin: false,
       streak: { current: 0, max: 0 },
+      brokenVideos: [],
       settings: { avoidAreas: [], disclaimerAcceptedAt: null },
     });
   });

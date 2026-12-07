@@ -466,6 +466,7 @@ Comenzi admin în bot:
 | `/users` | Listează conturile aprobate și data ultimei sesiuni |
 | `/revoke <email>` | Status `revoked` și ștergerea tuturor sesiunilor acelui cont |
 | `/reset <email>` | Generează un link de resetare valabil o oră și îl trimite înapoi în chat |
+| `/checkvideos` | Rulează verificarea video-urilor (ca cron-ul) și răspunde cu rezultatul |
 
 ### Login și sesiune
 
@@ -543,10 +544,13 @@ CREATE TABLE video_status (
 );
 ```
 
-1. Duminică la 04:00 UTC, Worker-ul ia toate exercițiile cu video `ok` din JSON.
+1. Duminică la 04:00 UTC, Worker-ul ia exercițiile cu video `ok` din JSON, cel mult 40 pe rulare (planul Workers Free permite 50 de subrequest-uri), întâi pe cele neverificate sau verificate cel mai demult.
 2. Pentru fiecare apelează `https://www.youtube.com/oembed?url=https://www.youtube.com/watch?v={id}&format=json`, care nu consumă cotă API: 200 înseamnă `ok`, 401 sau 403 înseamnă `not_embeddable`, 404 înseamnă `broken`.
 3. Scrie rezultatul în `video_status`.
 4. Dacă cel puțin un video nu mai e `ok`, botul trimite pe Telegram lista exercițiilor afectate, ca Valerian să ruleze din nou scriptul pentru ele.
+5. Comanda admin `/checkvideos` rulează aceeași verificare la cerere (rularea manuală a cron-ului) și răspunde și când totul e în regulă. Răspunsurile tranzitorii (429, 5xx) nu sunt înregistrate ca erori.
+
+Modalul video are și el butonul Start: apăsarea lui închide modalul și pornește timerul.
 
 `GET /api/me` întoarce și lista `brokenVideos`, iar frontend-ul ascunde butonul Video pentru acele exerciții. Cardul afișează oricum pașii în text, deci exercițiul rămâne utilizabil.
 

@@ -162,6 +162,7 @@ export function App() {
       return session ? (
         <SessionScreen
           session={session}
+          brokenVideos={me?.brokenVideos ?? []}
           onSwap={swap}
           onFinished={(completedPositions) => setView({ name: 'final', completedPositions })}
           onAbandon={abandon}

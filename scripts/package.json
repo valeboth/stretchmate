@@ -5,7 +5,8 @@
   "scripts": {
     "validate": "tsx validate-content.ts",
     "import-gym-db": "tsx import-gym-db.ts",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "curate-videos": "tsx curate-videos.ts"
   },
   "dependencies": {
     "@stretchmate/content": "workspace:*"
