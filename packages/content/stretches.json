@@ -34,7 +34,13 @@
       "Nu duce capul pe spate.",
       "Mișcare lentă, fără smucituri."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "StretchTest",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "arm-circles",
