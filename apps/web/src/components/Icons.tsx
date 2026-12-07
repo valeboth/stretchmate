@@ -141,6 +141,20 @@ export const HomeIcon = () => (
   </Svg>
 );
 
+export const CalendarIcon = () => (
+  <Svg size={24}>
+    <rect x="5" y="7" width="22" height="20" rx="3" />
+    <path d="M5 13h22M11 4v6M21 4v6" />
+  </Svg>
+);
+
+export const BodyIcon = () => (
+  <Svg size={24}>
+    <circle cx="16" cy="6" r="3" />
+    <path d="M10 11h12l-2 8h-8zM12 19l-1 9M20 19l1 9M10 11l-4 8M22 11l4 8" />
+  </Svg>
+);
+
 export const ProfileIcon = () => (
   <Svg size={24}>
     <circle cx="16" cy="11" r="5" />

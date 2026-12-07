@@ -8,6 +8,8 @@ import { preloadGong } from './lib/gong';
 import { localDateAndTz, type NewSession, type Session, type SessionItem } from './lib/session';
 import { AuthScreen } from './screens/AuthScreen';
 import { FinalScreen } from './screens/FinalScreen';
+import { BodyMapScreen } from './screens/BodyMapScreen';
+import { HistoryScreen } from './screens/HistoryScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { ProfileScreen } from './screens/ProfileScreen';
 import { PendingScreen } from './screens/PendingScreen';
@@ -39,7 +41,7 @@ export function App() {
   const [tab, setTab] = useState<Tab>('home');
 
   const loadMe = useCallback(async () => {
-    const res = await api<Me>('/me');
+    const res = await api<Me>(`/me?localDate=${localDateAndTz().localDate}`);
     if (res.ok && res.data) {
       setMe(res.data);
       setView({ name: 'home' });
@@ -54,7 +56,8 @@ export function App() {
 
   const goHome = () => {
     setSession(null);
-    setView({ name: 'home' });
+    setTab('home');
+    setView({ name: 'loading' });
   };
 
   const abandon = () => {
@@ -121,9 +124,10 @@ export function App() {
     case 'home':
       return me ? (
         <TabLayout tab={tab} onTab={setTab}>
-          {tab === 'home' ? (
-            <HomeScreen me={me} onStart={(mode) => setView({ name: 'setup', mode })} />
-          ) : (
+          {tab === 'home' && <HomeScreen me={me} onStart={(mode) => setView({ name: 'setup', mode })} />}
+          {tab === 'history' && <HistoryScreen />}
+          {tab === 'bodyMap' && <BodyMapScreen />}
+          {tab === 'profile' && (
             <ProfileScreen
               me={me}
               onLogout={async () => {

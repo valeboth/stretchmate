@@ -2,6 +2,7 @@ import { Hono } from 'hono';
 import { loadSession } from './auth/sessions';
 import type { AppEnv, Env } from './env';
 import { authRoutes } from './routes/auth';
+import { historyRoutes } from './routes/history';
 import { meRoutes } from './routes/me';
 import { sessionRoutes } from './routes/sessions';
 import { telegramRoutes } from './routes/telegram';
@@ -22,6 +23,7 @@ app.get('/health', (c) => c.json({ ok: true }));
 app.route('/auth', authRoutes);
 app.route('/me', meRoutes);
 app.route('/sessions', sessionRoutes);
+app.route('/', historyRoutes);
 app.route('/telegram', telegramRoutes);
 
 app.notFound((c) => c.json({ error: 'not_found' }, 404));

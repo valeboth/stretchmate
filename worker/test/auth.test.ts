@@ -98,6 +98,7 @@ describe('login and session', () => {
       displayName: 'Andrei',
       email: 'andrei@example.com',
       isAdmin: false,
+      streak: { current: 0, max: 0 },
       settings: { avoidAreas: [], disclaimerAcceptedAt: null },
     });
   });

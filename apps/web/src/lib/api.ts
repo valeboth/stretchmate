@@ -19,6 +19,7 @@ export type Me = {
   displayName: string;
   email: string;
   isAdmin: boolean;
+  streak: { current: number; max: number };
   settings: { avoidAreas: string[]; disclaimerAcceptedAt: string | null };
 };
 

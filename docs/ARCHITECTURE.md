@@ -20,7 +20,7 @@ Deciziile de mai jos sunt fixe și nu se negociază în implementare:
 3. **Timerul pornește doar manual.** Fiecare exercițiu (și fiecare parte, la cele bilaterale) așteaptă ca utilizatorul să apese play.
 4. **Un singur sunet: gongul de final.** Sună la sfârșitul fiecărui timer, inclusiv după prima parte a unui exercițiu bilateral. Pe Android se adaugă vibrație. Fără voce, fără bipuri de numărătoare.
 5. **Doar online.** Fără mod offline, fără sincronizare locală. PWA-ul există doar pentru iconița de pe ecranul principal.
-6. **Interfața e în română.** Exercițiile de stretching au nume în română și engleză; căutarea exercițiilor de sală merge în engleză, ca în dataset-ul sursă.
+6. **Interfața e în română.** Exercițiile de stretching au nume în română și engleză, dar aplicația afișează numele în engleză (ca în Gowod), iar pașii și indicațiile în română; căutarea exercițiilor de sală merge în engleză, ca în dataset-ul sursă.
 7. **Nu e aplicație medicală.** Un disclaimer scurt apare la prima utilizare și în setări: oprește-te dacă simți durere, aplicația nu înlocuiește un fizioterapeut.
 8. **Temă închisă, mereu.** Interfața are fundal închis (inspirată de Gowod), cu verdele StretchMate ca accent; nu urmează tema sistemului.
 
@@ -497,14 +497,14 @@ Toate rutele sunt sub `/api`, primesc și întorc JSON și sunt validate cu Zod.
 | POST | `/api/auth/login` | public | Verifică parola, setează cookie-ul |
 | POST | `/api/auth/logout` | sesiune | Șterge sesiunea curentă |
 | POST | `/api/auth/reset` | public + token | Setează parola nouă, șterge sesiunile |
-| GET | `/api/me` | sesiune | Nume, setări, streak curent și maxim, dacă testul e scadent |
+| GET | `/api/me?localDate=2026-12-07` | sesiune | Nume, setări, streak curent și maxim (față de data locală a clientului), dacă testul e scadent |
 | PUT | `/api/settings` | sesiune | Zone de evitat, acceptarea disclaimer-ului |
 | POST | `/api/sessions` | sesiune | Primește `mode`, `minutes`, `intensity` (obligatoriu la daily), `equipment`, `input`, `localDate`, `tz`; rulează generatorul; salvează și întoarce sesiunea |
 | POST | `/api/sessions/:id/swap` | sesiune | Primește `position`; întoarce item-ul nou sau 409 dacă nu există alternative |
 | POST | `/api/sessions/:id/complete` | sesiune | Primește pozițiile completate; scrie `zone_exposures`; întoarce streak-ul nou |
 | POST | `/api/sessions/:id/abandon` | sesiune | Marchează sesiunea abandonată |
-| GET | `/api/history?month=2026-12` | sesiune | Sesiunile din lună, pentru calendar |
-| GET | `/api/body-map` | sesiune | Zilele de la ultimul stretch pentru fiecare zonă |
+| GET | `/api/history?month=2026-12&localDate=2026-12-07` | sesiune | Sesiunile terminate din lună (exerciții, timp lucrat) și streak-ul, pentru calendar |
+| GET | `/api/body-map?localDate=2026-12-07` | sesiune | Zilele de la ultimul stretch pentru fiecare zonă (`null` = niciodată) |
 | GET | `/api/tests` | sesiune | Istoricul testelor de mobilitate |
 | POST | `/api/tests` | sesiune | Salvează un test nou |
 | POST | `/api/telegram/webhook` | secret Telegram | Approve/Reject și comenzile admin |

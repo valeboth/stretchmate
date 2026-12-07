@@ -55,7 +55,7 @@ export function PresentationScreen({ session, onSwap, onStart, onBack }: Props) 
                 </span>
               </span>
               <div className="flex min-w-0 flex-1 flex-col gap-0.5">
-                <span className="font-semibold leading-snug">{ex.name.ro}</span>
+                <span className="font-semibold leading-snug">{ex.name.en}</span>
                 <ZoneTags names={zoneLabels(item.forZones)} />
                 <span className="text-xs text-muted">{formatItemDuration(item)}</span>
               </div>
