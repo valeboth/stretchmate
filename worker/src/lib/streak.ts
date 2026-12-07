@@ -2,6 +2,17 @@ import { addDays } from '@stretchmate/generator';
 
 export type Streak = { current: number; max: number };
 
+export async function loadStreak(db: D1Database, userId: string, today: string): Promise<Streak> {
+  const { results } = await db
+    .prepare(`SELECT DISTINCT local_date FROM workout_sessions WHERE user_id = ? AND status = 'completed'`)
+    .bind(userId)
+    .all<{ local_date: string }>();
+  return computeStreak(
+    results.map((r) => r.local_date),
+    today,
+  );
+}
+
 export function computeStreak(completedDates: readonly string[], today: string): Streak {
   const days = new Set(completedDates);
 

@@ -25,7 +25,7 @@ import {
 import { Hono } from 'hono';
 import { z } from 'zod';
 import type { AppEnv } from '../env';
-import { computeStreak } from '../lib/streak';
+import { loadStreak } from '../lib/streak';
 import { HOUR_MS, nowIso } from '../lib/time';
 import { parseBody } from '../lib/validate';
 
@@ -98,7 +98,7 @@ async function loadAvoidAreas(db: D1Database, userId: string): Promise<Sensitive
   return row ? (JSON.parse(row.avoid_areas) as SensitiveArea[]) : [];
 }
 
-async function abandonStale(db: D1Database, userId: string): Promise<void> {
+export async function abandonStale(db: D1Database, userId: string): Promise<void> {
   await db
     .prepare(`UPDATE workout_sessions SET status = 'abandoned' WHERE user_id = ? AND status = 'in_progress' AND created_at < ?`)
     .bind(userId, new Date(Date.now() - STALE_MS).toISOString())
@@ -301,11 +301,7 @@ sessionRoutes.post('/:id/complete', async (c) => {
     ),
   ]);
 
-  const { results } = await db
-    .prepare(`SELECT DISTINCT local_date FROM workout_sessions WHERE user_id = ? AND status = 'completed'`)
-    .bind(user.id)
-    .all<{ local_date: string }>();
-  return c.json({ streak: computeStreak(results.map((r) => r.local_date), session.local_date) });
+  return c.json({ streak: await loadStreak(db, user.id, session.local_date) });
 });
 
 sessionRoutes.post('/:id/abandon', async (c) => {

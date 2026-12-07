@@ -42,57 +42,133 @@ const ZONE_SHAPES: Record<Side, Partial<Record<ZoneId, string>>> = {
   },
 };
 
-type Props = {
-  mode: 'select';
-  selected: readonly ZoneId[];
-  onToggle: (zone: ZoneId) => void;
+export type Coverage = 'fresh' | 'recent' | 'stale';
+
+export function coverageOf(days: number | null | undefined): Coverage {
+  if (days === null || days === undefined || days >= 7) return 'stale';
+  return days <= 2 ? 'fresh' : 'recent';
+}
+
+const COVERAGE_CLASS: Record<Coverage, string> = {
+  fresh: 'fill-brand-light/80 stroke-brand-light',
+  recent: 'fill-amber-300/70 stroke-amber-300',
+  stale: 'fill-surface-2 stroke-muted/60',
 };
 
-export function BodyMap({ selected, onToggle }: Props) {
-  const [side, setSide] = useState<Side>('front');
+type Props =
+  | { mode: 'select'; selected: readonly ZoneId[]; onToggle: (zone: ZoneId) => void }
+  | { mode: 'coverage'; days: Partial<Record<ZoneId, number | null>>; onInspect?: (zone: ZoneId) => void }
+  | { mode: 'mini'; highlighted: readonly ZoneId[] };
 
-  const onKey = (zone: ZoneId) => (e: KeyboardEvent) => {
-    if (e.key === 'Enter' || e.key === ' ') {
-      e.preventDefault();
-      onToggle(zone);
-    }
-  };
-
+function Figure({ side, zoneClass, zoneProps, className, label }: {
+  side: Side;
+  zoneClass: (zone: ZoneId) => string;
+  zoneProps?: (zone: ZoneId) => Record<string, unknown>;
+  className: string;
+  label: string;
+}) {
   return (
-    <div className="flex flex-col items-center gap-3">
-      <div className="w-full">
-        <Segmented
-          value={side}
-          onChange={setSide}
-          options={[
-            { value: 'front', label: ro.bodyMap.front },
-            { value: 'back', label: ro.bodyMap.back },
-          ]}
+    <svg viewBox="0 0 200 400" className={className} role="group" aria-label={label}>
+      <path d={NEUTRAL[side]} className="fill-surface stroke-line" strokeWidth={1.5} />
+      {(Object.entries(ZONE_SHAPES[side]) as [ZoneId, string][]).map(([zone, d]) => (
+        <path
+          key={zone}
+          d={d}
+          data-zone={zone}
+          strokeWidth={1.5}
+          className={`outline-none transition-colors ${zoneClass(zone)}`}
+          {...zoneProps?.(zone)}
+        />
+      ))}
+    </svg>
+  );
+}
+
+export function BodyMap(props: Props) {
+  const [side, setSide] = useState<Side>('front');
+  const sideLabel = side === 'front' ? ro.bodyMap.front : ro.bodyMap.back;
+
+  if (props.mode === 'mini') {
+    const zoneClass = (zone: ZoneId) =>
+      props.highlighted.includes(zone) ? 'fill-brand-light/80 stroke-brand-light' : 'fill-surface-2 stroke-muted/40';
+    return (
+      <div className="flex justify-center gap-4" aria-hidden>
+        <Figure side="front" zoneClass={zoneClass} className="h-40 w-auto" label={ro.bodyMap.front} />
+        <Figure side="back" zoneClass={zoneClass} className="h-40 w-auto" label={ro.bodyMap.back} />
+      </div>
+    );
+  }
+
+  const toggle = (
+    <div className="w-full">
+      <Segmented
+        value={side}
+        onChange={setSide}
+        options={[
+          { value: 'front', label: ro.bodyMap.front },
+          { value: 'back', label: ro.bodyMap.back },
+        ]}
+      />
+    </div>
+  );
+  const figureClass = 'h-auto w-full max-w-xs touch-manipulation select-none';
+
+  if (props.mode === 'coverage') {
+    const { days, onInspect } = props;
+    return (
+      <div className="flex flex-col items-center gap-3">
+        {toggle}
+        <Figure
+          side={side}
+          label={sideLabel}
+          className={figureClass}
+          zoneClass={(zone) => `${COVERAGE_CLASS[coverageOf(days[zone])]} ${onInspect ? 'cursor-pointer' : ''}`}
+          zoneProps={(zone) => ({
+            role: onInspect ? 'button' : 'img',
+            tabIndex: onInspect ? 0 : undefined,
+            'aria-label': `${ro.zones[zone]}: ${ro.bodyMap.daysAgo(days[zone] ?? null)}`,
+            onClick: onInspect ? () => onInspect(zone) : undefined,
+            onKeyDown: onInspect
+              ? (e: KeyboardEvent) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    onInspect(zone);
+                  }
+                }
+              : undefined,
+          })}
         />
       </div>
-      <svg viewBox="0 0 200 400" className="h-auto w-full max-w-xs touch-manipulation select-none" role="group" aria-label={side === 'front' ? ro.bodyMap.front : ro.bodyMap.back}>
-        <path d={NEUTRAL[side]} className="fill-surface stroke-line" strokeWidth={1.5} />
-        {(Object.entries(ZONE_SHAPES[side]) as [ZoneId, string][]).map(([zone, d]) => {
-          const isSelected = selected.includes(zone);
-          return (
-            <path
-              key={zone}
-              d={d}
-              data-zone={zone}
-              role="button"
-              tabIndex={0}
-              aria-pressed={isSelected}
-              aria-label={ro.zones[zone]}
-              onClick={() => onToggle(zone)}
-              onKeyDown={onKey(zone)}
-              strokeWidth={1.5}
-              className={`cursor-pointer outline-none transition-colors focus-visible:stroke-text ${
-                isSelected ? 'fill-brand-light/80 stroke-brand-light' : 'fill-surface-2 stroke-muted/60 hover:fill-line'
-              }`}
-            />
-          );
+    );
+  }
+
+  const { selected, onToggle } = props;
+  return (
+    <div className="flex flex-col items-center gap-3">
+      {toggle}
+      <Figure
+        side={side}
+        label={sideLabel}
+        className={figureClass}
+        zoneClass={(zone) =>
+          `cursor-pointer focus-visible:stroke-text ${
+            selected.includes(zone) ? 'fill-brand-light/80 stroke-brand-light' : 'fill-surface-2 stroke-muted/60 hover:fill-line'
+          }`
+        }
+        zoneProps={(zone) => ({
+          role: 'button',
+          tabIndex: 0,
+          'aria-pressed': selected.includes(zone),
+          'aria-label': ro.zones[zone],
+          onClick: () => onToggle(zone),
+          onKeyDown: (e: KeyboardEvent) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+              e.preventDefault();
+              onToggle(zone);
+            }
+          },
         })}
-      </svg>
+      />
     </div>
   );
 }

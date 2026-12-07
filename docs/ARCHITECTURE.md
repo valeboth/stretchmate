@@ -497,14 +497,14 @@ Toate rutele sunt sub `/api`, primesc și întorc JSON și sunt validate cu Zod.
 | POST | `/api/auth/login` | public | Verifică parola, setează cookie-ul |
 | POST | `/api/auth/logout` | sesiune | Șterge sesiunea curentă |
 | POST | `/api/auth/reset` | public + token | Setează parola nouă, șterge sesiunile |
-| GET | `/api/me` | sesiune | Nume, setări, streak curent și maxim, dacă testul e scadent |
+| GET | `/api/me?localDate=2026-12-07` | sesiune | Nume, setări, streak curent și maxim (față de data locală a clientului), dacă testul e scadent |
 | PUT | `/api/settings` | sesiune | Zone de evitat, acceptarea disclaimer-ului |
 | POST | `/api/sessions` | sesiune | Primește `mode`, `minutes`, `intensity` (obligatoriu la daily), `equipment`, `input`, `localDate`, `tz`; rulează generatorul; salvează și întoarce sesiunea |
 | POST | `/api/sessions/:id/swap` | sesiune | Primește `position`; întoarce item-ul nou sau 409 dacă nu există alternative |
 | POST | `/api/sessions/:id/complete` | sesiune | Primește pozițiile completate; scrie `zone_exposures`; întoarce streak-ul nou |
 | POST | `/api/sessions/:id/abandon` | sesiune | Marchează sesiunea abandonată |
-| GET | `/api/history?month=2026-12` | sesiune | Sesiunile din lună, pentru calendar |
-| GET | `/api/body-map` | sesiune | Zilele de la ultimul stretch pentru fiecare zonă |
+| GET | `/api/history?month=2026-12&localDate=2026-12-07` | sesiune | Sesiunile terminate din lună (exerciții, timp lucrat) și streak-ul, pentru calendar |
+| GET | `/api/body-map?localDate=2026-12-07` | sesiune | Zilele de la ultimul stretch pentru fiecare zonă (`null` = niciodată) |
 | GET | `/api/tests` | sesiune | Istoricul testelor de mobilitate |
 | POST | `/api/tests` | sesiune | Salvează un test nou |
 | POST | `/api/telegram/webhook` | secret Telegram | Approve/Reject și comenzile admin |

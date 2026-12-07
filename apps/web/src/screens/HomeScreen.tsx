@@ -28,7 +28,14 @@ export function HomeScreen({ me, onStart }: { me: Me; onStart: (mode: Mode) => v
   return (
     <div className="flex flex-1 flex-col gap-5 pt-4">
       <Logo className="mx-auto h-6 w-auto" />
-      <h1 className="px-5 text-3xl font-semibold">{ro.home.greeting(me.displayName)}</h1>
+      <div className="flex items-center justify-between px-5">
+        <h1 className="text-3xl font-semibold">{ro.home.greeting(me.displayName)}</h1>
+        {me.streak.current > 0 && (
+          <span className="rounded-full bg-surface px-3 py-1 text-sm font-semibold" aria-label={ro.history.currentStreak(me.streak.current)}>
+            🔥 {me.streak.current}
+          </span>
+        )}
+      </div>
       <div
         ref={track}
         onScroll={onScroll}
