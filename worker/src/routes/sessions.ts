@@ -3,6 +3,7 @@ import {
   DESK_EQUIPMENT,
   EQUIPMENT,
   ZONE_IDS,
+  gymExercises,
   stretches,
   type Equipment,
   type Mode,
@@ -30,7 +31,7 @@ const HISTORY_DAYS = 21;
 const RECENT_SESSIONS = 3;
 const STALE_MS = 6 * HOUR_MS;
 
-const catalog: Catalog = { stretches, gymExercises: [] };
+const catalog: Catalog = { stretches, gymExercises };
 const stretchById = new Map(stretches.map((s) => [s.id, s]));
 
 const createSchema = z.object({

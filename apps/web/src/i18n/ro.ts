@@ -1,4 +1,4 @@
-import type { Equipment, SensitiveArea, ZoneId } from '@stretchmate/content';
+import type { ActivityId, Equipment, SensitiveArea, ZoneId } from '@stretchmate/content';
 
 export const ro = {
   appName: 'StretchMate',
@@ -60,6 +60,25 @@ export const ro = {
     avoiding: (areas: string) => `Eviți: ${areas}`,
     generate: 'Generează',
     noExercises: 'Nu am găsit exerciții potrivite pentru selecția asta. Încearcă alt echipament.',
+  },
+  targets: {
+    title: 'Ce ai lucrat sau urmează să lucrezi?',
+    tabs: { body: 'Manechin', gym: 'Exerciții de sală', activity: 'Activitate' },
+    searchLabel: 'Caută exercițiul (în engleză)',
+    searchPlaceholder: 'ex. lat pulldown, rdl, squat',
+    noResults: 'Niciun rezultat.',
+    remove: (name: string) => `Scoate ${name}`,
+    summary: (zones: string) => `Zone vizate: ${zones}`,
+    noTargets: 'Alege cel puțin o zonă, un exercițiu sau o activitate.',
+  },
+  activities: {
+    running: 'Alergare',
+    cycling: 'Bicicletă',
+    swimming: 'Înot',
+  } satisfies Record<ActivityId, string>,
+  bodyMap: {
+    front: 'Față',
+    back: 'Spate',
   },
   presentation: {
     title: 'Sesiunea ta',

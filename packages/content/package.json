@@ -5,6 +5,7 @@
   "exports": {
     ".": "./src/index.ts",
     "./schema": "./src/schema.ts",
+    "./gym": "./src/gym.ts",
     "./stretches.json": "./stretches.json"
   },
   "scripts": {

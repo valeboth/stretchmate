@@ -1,8 +1,9 @@
 import { DESK_EQUIPMENT, EQUIPMENT, MINUTES, type Equipment, type Minutes, type Mode, type SensitiveArea } from '@stretchmate/content';
 import { useState } from 'react';
+import { TargetPicker, targetZones } from '../components/TargetPicker';
 import { Button, Chip, ErrorText } from '../components/ui';
 import { ro } from '../i18n/ro';
-import type { NewSession } from '../lib/session';
+import type { NewSession, Targets } from '../lib/session';
 
 type Props = {
   mode: Mode;
@@ -11,16 +12,21 @@ type Props = {
   onBack: () => void;
 };
 
+const EMPTY_TARGETS: Targets = { zones: [], gymExerciseIds: [], activities: [] };
+
 export function SetupScreen({ mode, avoidAreas, onGenerate, onBack }: Props) {
   const isDesk = mode === 'desk';
+  const needsTargets = mode === 'before' || mode === 'after';
   const [minutes, setMinutes] = useState<Minutes | null>(isDesk ? 3 : null);
   const [equipment, setEquipment] = useState<Equipment[]>([]);
   const [nothing, setNothing] = useState(false);
+  const [targets, setTargets] = useState<Targets>(EMPTY_TARGETS);
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState('');
 
   const options = isDesk ? DESK_EQUIPMENT : EQUIPMENT;
-  const ready = minutes !== null && (nothing || equipment.length > 0);
+  const hasTargets = !needsTargets || targetZones(mode, targets).length > 0;
+  const ready = minutes !== null && (nothing || equipment.length > 0) && hasTargets;
 
   const toggle = (item: Equipment) => {
     setNothing(false);
@@ -31,7 +37,12 @@ export function SetupScreen({ mode, avoidAreas, onGenerate, onBack }: Props) {
     if (minutes === null) return;
     setBusy(true);
     setError('');
-    const failure = await onGenerate({ mode, minutes, equipment: nothing ? [] : equipment });
+    const failure = await onGenerate({
+      mode,
+      minutes,
+      equipment: nothing ? [] : equipment,
+      ...(needsTargets ? { input: targets } : {}),
+    });
     setBusy(false);
     if (failure) setError(failure);
   }
@@ -77,6 +88,8 @@ export function SetupScreen({ mode, avoidAreas, onGenerate, onBack }: Props) {
           ))}
         </div>
       </section>
+
+      {needsTargets && <TargetPicker mode={mode} targets={targets} onChange={setTargets} />}
 
       {avoidAreas.length > 0 && (
         <p className="text-sm opacity-70">{ro.setup.avoiding(avoidAreas.map((a) => ro.sensitiveAreas[a]).join(', '))}</p>

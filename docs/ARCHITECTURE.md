@@ -316,7 +316,7 @@ Pentru **before** și **after**, ponderile vin din ce a selectat utilizatorul, a
 - exercițiu de sală: +2 pentru fiecare zonă principală, +1 pentru fiecare secundară;
 - activitate: ponderile din `activities.ts`.
 
-Zonele cu pondere 0 nu sunt țintite. Exemplu pentru antrenamentul de spate (lat pulldown, row, pullover, seated cable row, reverse fly, două exerciții de bicepși): dorsalii adună cea mai mare pondere, urmați de spate sus, brațe, umeri și antebrațe, deci after-ul începe cu dorsalii.
+Zonele cu pondere 0 nu sunt țintite. Exemplu pentru antrenamentul de spate (lat pulldown, row, pullover, seated cable row, reverse fly, două exerciții de bicepși): cu datele din free-exercise-db, brațele adună cea mai mare pondere (8), pentru că bicepșii sunt mușchi secundar la toate tracțiunile, urmate de umeri (6), dorsali (5), spate sus (5), piept (2) și antebrațe (1), deci after-ul începe cu brațele.
 
 Pentru **daily** și **desk**, ponderea fiecărei zone se calculează din istoric:
 
@@ -591,7 +591,7 @@ Claude Code lucrează fază cu fază, în ordinea de mai jos, cu un commit (sau 
 4. **Sesiunea: daily și desk.** Home, Setup (timp și echipament), Prezentare, Card/Timer, Final, endpoint-urile de sesiune, swap, gong, vibrație, Wake Lock.
    - Gata când: un daily de 7 minute se face cap-coadă pe un Android și un iPhone, cu gong la fiecare final de timer, ecran aprins și pauză corectă la exercițiile bilaterale.
 5. **Before și after.** Componenta `BodyMap` în modul `select`, importul free-exercise-db, căutarea cu Fuse.js și aliasurile, cele trei activități.
-   - Gata când: selectând cele 7 exerciții de spate și bicepși din exemplul din document, after-ul începe cu dorsalii și conține doar exerciții statice.
+   - Gata când: selectând cele 7 exerciții de spate și bicepși din exemplul din document, after-ul începe cu zona cu ponderea cea mai mare și conține doar exerciții statice.
 6. **Istoric, streak și body map.** Ecranul Istoric, streak-ul pe Home, `BodyMap` în modurile `coverage` și `mini`.
    - Gata când: după câteva sesiuni de test, culorile din body map și streak-ul corespund datelor din D1.
 7. **Video.** `curate-videos.ts`, modalul YouTube, tabelul `video_status`, cron-ul săptămânal cu alertă Telegram.

@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "validate": "tsx validate-content.ts",
+    "import-gym-db": "tsx import-gym-db.ts",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
