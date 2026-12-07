@@ -114,7 +114,13 @@
     "cues": [
       "Mișcarea pornește din coloană, nu din brațe."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "_tXe5N6-MgM",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "worlds-greatest-stretch",
@@ -802,7 +808,13 @@
     "cues": [
       "Șoldurile rămân deasupra genunchilor."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "PJRGjHPo0tI",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "seated-thoracic-twist",
@@ -3202,7 +3214,13 @@
     "cues": [
       "Îndoaie genunchii cât ai nevoie."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "TAWjEAbopKs",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "bodyweight-good-mornings",
@@ -3460,7 +3478,13 @@
     "cues": [
       "Trunchiul rămâne drept, sprijină-te în mâini dacă ai nevoie."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "x4B4eGzo4ME",
+      "start": 0,
+      "end": 38,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "90-to-90-hip-external-rotations",
@@ -3611,7 +3635,13 @@
     "cues": [
       "Spatele rămâne neutru."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "1t_LbiqHLEg",
+      "start": 0,
+      "end": 34,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-frog-rotation",
@@ -3650,7 +3680,13 @@
     "cues": [
       "Nu arunca piciorul, mișcarea e controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "iJ8_yq9lmjM",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-deep-squat",
@@ -3689,7 +3725,13 @@
     "cues": [
       "Călcâiele rămân pe sol; sprijină-te de ceva dacă ai nevoie."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "_kTB1ilKMuA",
+      "start": 0,
+      "end": 40,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "squat-to-stand",
@@ -3727,7 +3769,13 @@
     "cues": [
       "Mișcare lentă, controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "bpdav7vOpDw",
+      "start": 0,
+      "end": 27,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "squat-opener",
@@ -3844,7 +3892,13 @@
     "cues": [
       "Coboară doar cât poți cu spatele drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "xXwdKm5uLAM",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "sumo-squat-greetings",
@@ -3921,7 +3975,13 @@
     "cues": [
       "Spatele rămâne drept pe tot parcursul."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "rn05vS47b6k",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "bottom-squat-rotation",
@@ -3997,7 +4057,13 @@
     "cues": [
       "Mișcare lentă, controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "wDs--jm2jho",
+      "start": 0,
+      "end": 46,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "half-squat-locked-rotations",
@@ -4186,7 +4252,13 @@
     "cues": [
       "Genunchiul din față rămâne deasupra gleznei."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "YP411fLqsrQ",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "hip-rotations",
@@ -4224,7 +4296,13 @@
     "cues": [
       "Sprijină-te în mâini în spate."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "OPGkLUq65ag",
+      "start": 0,
+      "end": 40,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "high-shin-pull",
@@ -4301,7 +4379,13 @@
     "cues": [
       "Trunchiul rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "_eQNsI91ACE",
+      "start": 0,
+      "end": 46,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-high-knee",
@@ -4375,7 +4459,13 @@
     "cues": [
       "Trunchiul nu se leagănă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "G8GOwuwzmoA",
+      "start": 0,
+      "end": 34,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "the-clamshell",
@@ -4603,7 +4693,13 @@
     "cues": [
       "Banda trage spre spate, nu lateral."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "JL-A2U7bhhM",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-hip-opener",
@@ -4683,7 +4779,13 @@
     "cues": [
       "Genunchiul din față rămâne deasupra gleznei."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "CKj_0TdVcsQ",
+      "start": 0,
+      "end": 37,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "reverse-t-hip-opener",
@@ -4763,7 +4865,13 @@
     "cues": [
       "Privirea urmărește mâna care urcă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "SfvDxgGU1h8",
+      "start": 0,
+      "end": 29,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-t-hip-opener",
@@ -4843,7 +4951,13 @@
     "cues": [
       "Spatele rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "ncVqs-An014",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "half-lotus-on-wall",
@@ -4884,7 +4998,13 @@
     "cues": [
       "Capul și umerii rămân relaxați."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "5_cOwOuSsxI",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "pigeon-on-box",
@@ -5076,7 +5196,13 @@
     "cues": [
       "Genunchii și vârfurile privesc în sus."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "W2k8DMxK7zI",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-v-sit",
@@ -5113,7 +5239,13 @@
     "cues": [
       "Nu rotunji spatele."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "KfCYr4IaKvM",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "v-stretch-rotation",
@@ -5151,7 +5283,13 @@
     "cues": [
       "Mișcare lentă, controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "EqhQaukwRaM",
+      "start": 0,
+      "end": 32,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-v-stretch",
@@ -5188,7 +5326,13 @@
     "cues": [
       "Spatele rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "qc_3fYjgWGo",
+      "start": 0,
+      "end": 41,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "standing-v-stretch",
@@ -5338,7 +5482,13 @@
     "cues": [
       "Genunchiul îndoit merge pe direcția degetelor."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "wQrI-KPWreI",
+      "start": 0,
+      "end": 33,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "the-ballerina-on-box",
@@ -5488,7 +5638,13 @@
     "cues": [
       "Nu arcui zona lombară."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "hscXjknpoCs",
+      "start": 0,
+      "end": 54,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-knight-stretch",
@@ -5640,7 +5796,13 @@
     "cues": [
       "În spate, vârful piciorului din față e în sus."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "lpBEzFQlpYo",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "standing-knight-to-hamstring-stretch",
@@ -5675,7 +5837,13 @@
     "cues": [
       "Spatele rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "d50TF_8Wvv4",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "samson-stretch",
@@ -5751,7 +5919,13 @@
     "cues": [
       "Strânge fesierul piciorului din spate."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "H8P5yvL7q34",
+      "start": 0,
+      "end": 50,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "forward-lunges",
@@ -5828,7 +6002,13 @@
     "cues": [
       "Rotația vine din piept, nu din genunchi."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "z90_c4D8ILU",
+      "start": 0,
+      "end": 29,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "lunges-full-rotations",
@@ -6060,7 +6240,13 @@
     "cues": [
       "Genunchii rămân apropiați."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "7X5BPoaGY38",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "half-kneeling-quad-stretch",
@@ -6097,7 +6283,13 @@
     "cues": [
       "Pune ceva moale sub genunchi."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "0dfMJ4EyGis",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "kneeling-quads-stretch",
@@ -6290,7 +6482,13 @@
     "cues": [
       "Coboară doar cât poți fără durere."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "WAAkmOXRWBc",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "single-leg-balance",
@@ -6329,7 +6527,13 @@
     "cues": [
       "Privirea fixă într-un punct ajută."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "ItXEH7wOPKI",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "standing-forward-bend",
@@ -6368,7 +6572,13 @@
     "cues": [
       "Ridică-te încet, vertebră cu vertebră."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "xHazy-ZcsKE",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "kneeling-hamstring-stretch",
@@ -6405,7 +6615,13 @@
     "cues": [
       "Nu rotunji spatele."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "yKj1k5SmfE4",
+      "start": 0,
+      "end": 39,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-dynamic-hamstring-stretch",
@@ -6440,7 +6656,13 @@
     "cues": [
       "Spatele rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "RD0M6RtKsVw",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "hamstrings-activation",
@@ -6550,7 +6772,13 @@
     "cues": [
       "Genunchii ușor relaxați."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "UOTmcyLAfA0",
+      "start": 0,
+      "end": 31,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "walking-good-mornings",
@@ -6627,7 +6855,13 @@
     "cues": [
       "Spatele rămâne drept tot timpul."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "6mtrtn7Z3Bo",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "seated-leg-raises",
@@ -6777,7 +7011,13 @@
     "cues": [
       "Mișcare fluidă, fără să te arunci."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "9WbuJeeHdF4",
+      "start": 0,
+      "end": 34,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "spine-sciatic-nerve",
@@ -6850,7 +7090,13 @@
     "cues": [
       "Bărbia în piept, ca să protejezi gâtul."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "fn4mvdFIf8k",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "the-turtle",
@@ -7046,7 +7292,13 @@
     "cues": [
       "Genunchiul piciorului întins nu se îndoaie."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "5C24Pv4ahVg",
+      "start": 0,
+      "end": 37,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "wall-assisted-dynamic-calf-stretch",
@@ -7084,7 +7336,13 @@
     "cues": [
       "Călcâiul rămâne pe sol."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "wEPhH9z-cpY",
+      "start": 0,
+      "end": 43,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "calf-stretch-in-downward-facing-dog",
@@ -7230,7 +7488,13 @@
     "cues": [
       "Mișcare controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "paqfvHciOTs",
+      "start": 0,
+      "end": 43,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-eccentric-calf-activation",
@@ -7266,7 +7530,13 @@
     "cues": [
       "Coborârea e lentă, ridicarea pe ambele picioare."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "2DlMhr-gY60",
+      "start": 0,
+      "end": 43,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-ankle-rolls",
@@ -7302,7 +7572,13 @@
     "cues": [
       "Mișcare amplă, lentă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "zHqfCkjDyXA",
+      "start": 0,
+      "end": 37,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "ankle-lunges",
@@ -7339,7 +7615,13 @@
     "cues": [
       "Călcâiul nu se ridică."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "s9pDxIYlzQk",
+      "start": 0,
+      "end": 44,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "ankle-mobilization",
@@ -7375,7 +7657,13 @@
     "cues": [
       "Genunchiul merge pe direcția degetului mijlociu."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "lwSExRmYENQ",
+      "start": 0,
+      "end": 37,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-ankle-mobilization",
@@ -7412,7 +7700,13 @@
     "cues": [
       "Călcâiul rămâne pe sol."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "OaWo4RYgZG4",
+      "start": 0,
+      "end": 43,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-ankle-extensions",
@@ -7748,7 +8042,13 @@
     "cues": [
       "Mișcare controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "8C_v-rz4t_k",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "mountain-climbers",
@@ -7904,7 +8204,13 @@
     "cues": [
       "Mișcare lentă, cu respirația."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "m4f8oAE41V8",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "downward-facing-dog-to-cobra",
@@ -7945,7 +8251,13 @@
     "cues": [
       "Mâinile rămân pe loc."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "9Y8bRpzNc40",
+      "start": 0,
+      "end": 48,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-bridge-reach",
@@ -8021,7 +8333,13 @@
     "cues": [
       "Genunchii rămân lipiți de sol."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "k_JxmsQQNpQ",
+      "start": 0,
+      "end": 51,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-rainbow-stretch",
@@ -8096,7 +8414,13 @@
     "cues": [
       "Pieptul rămâne deschis."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "aHJKNKNAt48",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-sagittarius",
@@ -8134,7 +8458,13 @@
     "cues": [
       "Mișcare lentă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "n85Zr_quA14",
+      "start": 0,
+      "end": 32,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "the-book",
@@ -8326,7 +8656,13 @@
     "cues": [
       "Bazinul rămâne pe loc."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "4lNJ9Mqeagw",
+      "start": 0,
+      "end": 36,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-rotations",
@@ -8366,7 +8702,13 @@
     "cues": [
       "Bazinul rămâne orientat în față."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "VRmDGjgJtww",
+      "start": 0,
+      "end": 31,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "pipe-thorax-rotations",
@@ -8441,7 +8783,13 @@
     "cues": [
       "Spatele rămâne drept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "lxFJEdmh8tQ",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-lat-stretch",
@@ -8479,7 +8827,13 @@
     "cues": [
       "Brațul rămâne întins."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "44XRvMezRk0",
+      "start": 0,
+      "end": 27,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-pec-stretch",
@@ -8519,7 +8873,13 @@
     "cues": [
       "Umărul nu urcă spre ureche."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "t52pYQzTfo0",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "upper-pec-stretch",
@@ -8640,7 +9000,13 @@
     "cues": [
       "Brațul rămâne întins."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "eaetG6NgJFM",
+      "start": 0,
+      "end": 36,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "wall-circles",
@@ -8762,7 +9128,13 @@
     "cues": [
       "Nu arcui zona lombară."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "bNqGuS23e4Y",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "cross-behind-the-back",
@@ -8836,7 +9208,13 @@
     "cues": [
       "Bărbia ușor în piept."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "SDJWlA78OiE",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "rhombo-stretch",
@@ -8948,7 +9326,13 @@
     "cues": [
       "Brațele rămân întinse."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "NgCMAnKFm8U",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "active-prayer-lat-stretch",
@@ -8986,7 +9370,13 @@
     "cues": [
       "Mișcare lentă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "6RuHrpxrzlY",
+      "start": 0,
+      "end": 37,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "armless-prayer",
@@ -9026,7 +9416,13 @@
     "cues": [
       "Mișcare blândă pentru umeri."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "mj1op_0p7tI",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "prayer-on-roller",
@@ -9105,7 +9501,13 @@
     "cues": [
       "Nu rula pe zona lombară."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "pJ-vGyiymvw",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "triceps-roll",
@@ -9259,7 +9661,13 @@
     "cues": [
       "Strânge priza dacă mișcarea e prea ușoară."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "rkb_lOtTx-U",
+      "start": 0,
+      "end": 27,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "band-pass-in-squat-position",
@@ -9417,7 +9825,13 @@
     "cues": [
       "Omoplații ușor strânși."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "UYHCSXax8Qc",
+      "start": 0,
+      "end": 31,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "external-shoulder-rotations-in-abduction",
@@ -9641,7 +10055,13 @@
     "cues": [
       "Contracție moderată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "gYNO3OYWkpE",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "pnf-shoulder-internal-rotation",
@@ -9677,7 +10097,13 @@
     "cues": [
       "Contracție moderată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "o_zHULzdHEk",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "cuff-stretch",
@@ -9978,7 +10404,13 @@
     "cues": [
       "Brațul rămâne întins."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "D9uqH3aL09w",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-overhead-fixer",
@@ -10019,7 +10451,13 @@
     "cues": [
       "Spatele nu se arcuiește excesiv."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "b4nYWKQ_9ns",
+      "start": 0,
+      "end": 31,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "banded-front-rack-fixer",
@@ -10173,7 +10611,13 @@
     "cues": [
       "Zona lombară rămâne pe sol."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "O76Bubh-84s",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "shoulder-distraction",
@@ -10212,7 +10656,13 @@
     "cues": [
       "Mișcare blândă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "sDo4EIMdWQw",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "shoulder-flaps",
@@ -10250,7 +10700,13 @@
     "cues": [
       "Umerii rămân jos."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "tkxzXE70xMk",
+      "start": 0,
+      "end": 40,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "shoulders-global",
@@ -10288,7 +10744,13 @@
     "cues": [
       "Brațele relaxate."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "hOLQd1-9OwQ",
+      "start": 0,
+      "end": 40,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "scap-mobilization",
@@ -10325,7 +10787,13 @@
     "cues": [
       "Coatele rămân întinse."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "Vd5O44_lrgE",
+      "start": 0,
+      "end": 32,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "the-bird",
@@ -10362,7 +10830,13 @@
     "cues": [
       "Fruntea rămâne aproape de sol."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "a7MZNpTiqxw",
+      "start": 0,
+      "end": 50,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "blackburn",
@@ -10400,7 +10874,13 @@
     "cues": [
       "Mișcare controlată."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "lwX-ko0-wFg",
+      "start": 0,
+      "end": 41,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-blackburn",
@@ -10549,7 +11029,13 @@
     "cues": [
       "Coatele rămân întinse."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "RSJfJ793m0I",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "alternating-shoulder-flexion",
@@ -10587,7 +11073,13 @@
     "cues": [
       "Zona lombară nu se arcuiește."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "YLypUVjZEj0",
+      "start": 0,
+      "end": 50,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "kneeling-circles",
@@ -10741,7 +11233,13 @@
     "cues": [
       "Mișcarea e doar în spatele de sus."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "LhXnteEjnbw",
+      "start": 0,
+      "end": 30,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "t-opener",
@@ -10855,7 +11353,13 @@
     "cues": [
       "Degetele mâinilor spre picioare."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "WnKDbqtXR4s",
+      "start": 0,
+      "end": 42,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "overhead-squat",
@@ -10935,7 +11439,13 @@
     "cues": [
       "Brațele nu cad în față."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "erBGilLxJgU",
+      "start": 0,
+      "end": 47,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "overhead-squat-with-pipe",
@@ -11100,7 +11610,13 @@
     "cues": [
       "Brațele întinse."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "v-zx2KU3tAg",
+      "start": 0,
+      "end": 35,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "pipe-squat-rotation",
@@ -11324,7 +11840,13 @@
     "cues": [
       "Presiune ușoară."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "XzOD_y7uVEU",
+      "start": 0,
+      "end": 34,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   },
   {
     "id": "forearms-circle-stretch",
@@ -11359,6 +11881,12 @@
     "cues": [
       "Mișcare blândă."
     ],
-    "video": null
+    "video": {
+      "youtubeId": "rEgFGhiuPyc",
+      "start": 0,
+      "end": 40,
+      "status": "ok",
+      "checkedAt": "2026-12-07"
+    }
   }
 ]
