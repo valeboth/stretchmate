@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { stretchesSchema, type Stretch } from '@stretchmate/content/schema';
 import { ZONE_IDS } from '@stretchmate/content';
+import { gymAliasesSchema, gymExercisesSchema } from '@stretchmate/content/gym';
 
 const V1_TARGETS = {
   total: 80,
@@ -23,6 +24,24 @@ if (!parsed.success) {
 
 const stretches: Stretch[] = parsed.data;
 console.log(`✓ ${stretches.length} stretches valid`);
+
+const readContent = (file: string): unknown =>
+  JSON.parse(readFileSync(fileURLToPath(new URL(`../packages/content/${file}`, import.meta.url)), 'utf8'));
+
+const gym = gymExercisesSchema.safeParse(readContent('gym-exercises.json'));
+const aliases = gymAliasesSchema.safeParse(readContent('gym-aliases.json'));
+const contentErrors: string[] = [];
+if (!gym.success) gym.error.issues.forEach((i) => contentErrors.push(`gym-exercises.json [${i.path.join('.')}] ${i.message}`));
+if (!aliases.success) aliases.error.issues.forEach((i) => contentErrors.push(`gym-aliases.json [${i.path.join('.')}] ${i.message}`));
+if (gym.success && aliases.success) {
+  const ids = new Set(gym.data.map((g) => g.id));
+  for (const a of aliases.data) if (!ids.has(a.id)) contentErrors.push(`gym-aliases.json: "${a.alias}" → unknown id "${a.id}"`);
+}
+if (contentErrors.length > 0) {
+  for (const e of contentErrors) console.error(`✗ ${e}`);
+  process.exit(1);
+}
+console.log(`✓ ${gym.data!.length} gym exercises and ${aliases.data!.length} aliases valid`);
 
 const gaps: string[] = [];
 if (stretches.length < V1_TARGETS.total) gaps.push(`${stretches.length}/${V1_TARGETS.total} exercises`);

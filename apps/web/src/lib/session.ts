@@ -1,4 +1,4 @@
-import { stretches, type Equipment, type Mode, type Stretch, type ZoneId } from '@stretchmate/content';
+import { stretches, type ActivityId, type Equipment, type Mode, type Stretch, type ZoneId } from '@stretchmate/content';
 import { ro } from '../i18n/ro';
 
 export type SessionItem = {
@@ -18,7 +18,9 @@ export type Session = {
   items: SessionItem[];
 };
 
-export type NewSession = { mode: Mode; minutes: number; equipment: Equipment[] };
+export type Targets = { zones: ZoneId[]; gymExerciseIds: string[]; activities: ActivityId[] };
+
+export type NewSession = { mode: Mode; minutes: number; equipment: Equipment[]; input?: Targets };
 
 const byId = new Map(stretches.map((s) => [s.id, s]));
 

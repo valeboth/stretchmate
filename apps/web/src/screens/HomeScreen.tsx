@@ -3,7 +3,7 @@ import { Button, Logo } from '../components/ui';
 import { ro } from '../i18n/ro';
 import type { Me } from '../lib/api';
 
-const AVAILABLE: Record<Mode, boolean> = { daily: true, before: false, after: false, desk: true };
+const AVAILABLE: Record<Mode, boolean> = { daily: true, before: true, after: true, desk: true };
 const ORDER: Mode[] = ['daily', 'before', 'after', 'desk'];
 
 export function HomeScreen({ me, onStart, onLogout }: { me: Me; onStart: (mode: Mode) => void; onLogout: () => void }) {
