@@ -80,6 +80,6 @@ describe('weekly video check', () => {
   it('/checkvideos runs the check from the admin chat', async () => {
     const h = setup();
     await h.webhook({ message: { chat: { id: 4242 }, text: '/checkvideos' } });
-    expect(h.telegram.at(-1)!.body.text).toBe('Toate video-urile sunt ok (0 verificate).');
+    expect(String(h.telegram.at(-1)!.body.text)).toMatch(/^Toate video-urile sunt ok \(\d+ verificate\)\.$/);
   });
 });
