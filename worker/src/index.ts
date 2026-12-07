@@ -6,6 +6,7 @@ import { historyRoutes } from './routes/history';
 import { meRoutes } from './routes/me';
 import { sessionRoutes } from './routes/sessions';
 import { telegramRoutes } from './routes/telegram';
+import { checkVideos, reportVideos } from './videos';
 
 export const app = new Hono<AppEnv>().basePath('/api');
 
@@ -34,4 +35,7 @@ app.onError((err, c) => {
 
 export default {
   fetch: app.fetch,
+  scheduled(_controller, env, ctx) {
+    ctx.waitUntil(checkVideos(env).then((checks) => reportVideos(env, checks, false)));
+  },
 } satisfies ExportedHandler<Env>;

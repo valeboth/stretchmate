@@ -2,6 +2,7 @@ import type { Env } from '../env';
 import { randomToken, sha256Hex } from '../lib/crypto';
 import { HOUR_MS, isoIn, nowIso } from '../lib/time';
 import { approvalKeyboard, callTelegram, sendAdminMessage } from './api';
+import { checkVideos, reportVideos } from '../videos';
 import { tgText } from './messages';
 
 export type TelegramUpdate = {
@@ -61,6 +62,8 @@ async function handleCommand(env: Env, text: string): Promise<void> {
       return email ? revoke(env, email) : sendAdminMessage(env, tgText.usage('/revoke'));
     case '/reset':
       return email ? createResetLink(env, email) : sendAdminMessage(env, tgText.usage('/reset'));
+    case '/checkvideos':
+      return reportVideos(env, await checkVideos(env), true);
     default:
       return sendAdminMessage(env, tgText.help);
   }

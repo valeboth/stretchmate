@@ -30,6 +30,19 @@ Local, contul cu `ADMIN_EMAIL` e aprobat automat. Pentru alte conturi, fără bo
 cd worker && pnpm exec wrangler d1 execute stretchmate --local --command "UPDATE users SET status='approved'"
 ```
 
+## Video-uri
+
+Video-urile se aleg local, o singură dată pe exercițiu:
+
+```bash
+cp .env.example .env        # pune YOUTUBE_API_KEY (YouTube Data API v3)
+pnpm curate-videos          # toate exercițiile fără video
+pnpm curate-videos cat-cow  # sau doar anumite id-uri
+pnpm validate
+```
+
+Scriptul scrie câmpul `video` în `packages/content/stretches.json`; schimbarea ajunge în aplicație la următorul commit și deploy. Un cron săptămânal (duminică, 04:00 UTC) verifică video-urile prin oEmbed și trimite alertă pe Telegram; `/checkvideos` în bot rulează verificarea la cerere.
+
 ## Deploy
 
 Push pe `main` → GitHub Actions rulează gitleaks, typecheck, teste și build, apoi aplică migrațiile D1 și face `wrangler deploy`.

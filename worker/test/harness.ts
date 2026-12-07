@@ -75,11 +75,18 @@ export function setup(overrides: Partial<Env> = {}) {
 
   const telegram: TelegramCall[] = [];
   let turnstileOk = true;
+  const oembed: Record<string, number> = {};
+  const oembedCalls: string[] = [];
   vi.stubGlobal(
     'fetch',
     vi.fn(async (input: string | URL | Request, init?: RequestInit) => {
       const url = String(input instanceof Request ? input.url : input);
       if (url.includes('turnstile')) return Response.json({ success: turnstileOk });
+      if (url.includes('youtube.com/oembed')) {
+        oembedCalls.push(url);
+        const id = /watch%3Fv%3D([\w-]+)/.exec(url)?.[1] ?? '';
+        return new Response('{}', { status: oembed[id] ?? 200 });
+      }
       const method = url.split('/').pop()!;
       telegram.push({ method, body: JSON.parse(String(init?.body ?? '{}')) });
       return Response.json({ ok: true });
@@ -131,6 +138,9 @@ export function setup(overrides: Partial<Env> = {}) {
     setTurnstile: (ok: boolean) => {
       turnstileOk = ok;
     },
+    oembed,
+    oembedCalls,
+    ctx,
     clearCookie: () => {
       cookie = '';
     },

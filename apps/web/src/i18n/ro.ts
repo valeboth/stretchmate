@@ -151,6 +151,8 @@ export const ro = {
     cues: 'Atenție',
     start: 'Start',
     swap: 'Schimbă',
+    video: 'Video',
+    closeVideo: 'Închide video-ul',
     pause: 'Pauză',
     resume: 'Reia',
     abandon: 'Abandonează',

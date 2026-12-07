@@ -11,5 +11,9 @@ export const tgText = {
   resetLink: (email: string, url: string) => `Link de resetare pentru ${email} (valabil o oră):\n${url}`,
   userNotFound: (email: string) => `Nu există cont cu emailul ${email}.`,
   usage: (command: string) => `Folosire: ${command} <email>`,
-  help: 'Comenzi: /pending, /users, /revoke <email>, /reset <email>',
+  help: 'Comenzi: /pending, /users, /revoke <email>, /reset <email>, /checkvideos',
+  videoProblems: (lines: string[]) => `Video-uri care nu mai merg (rulează din nou curate-videos pentru ele):\n${lines.join('\n')}`,
+  videoProblemLine: (name: string, youtubeId: string, status: string) =>
+    `• ${name} (${youtubeId}): ${status === 'broken' ? 'șters' : 'embed dezactivat'}`,
+  videosOk: (count: number) => `Toate video-urile sunt ok (${count} verificate).`,
 };
