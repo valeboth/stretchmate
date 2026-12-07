@@ -3,6 +3,7 @@ import { loadSession } from './auth/sessions';
 import type { AppEnv, Env } from './env';
 import { authRoutes } from './routes/auth';
 import { meRoutes } from './routes/me';
+import { sessionRoutes } from './routes/sessions';
 import { telegramRoutes } from './routes/telegram';
 
 export const app = new Hono<AppEnv>().basePath('/api');
@@ -20,6 +21,7 @@ app.use('*', async (c, next) => {
 app.get('/health', (c) => c.json({ ok: true }));
 app.route('/auth', authRoutes);
 app.route('/me', meRoutes);
+app.route('/sessions', sessionRoutes);
 app.route('/telegram', telegramRoutes);
 
 app.notFound((c) => c.json({ error: 'not_found' }, 404));
