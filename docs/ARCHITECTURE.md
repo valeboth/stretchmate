@@ -420,6 +420,8 @@ Cardul arată numele exercițiului, chip-urile `forZones`, durata, indicatorul d
 
 Abandonul cere confirmare într-un dialog desenat în aplicație (nu `confirm()`) și marchează sesiunea `abandoned`.
 
+Sub bara de progres, „‹ Anterior” și „Următorul ›” (pe ultimul card „Termină”) mută între carduri în orice mod, fără să marcheze exercițiul ca făcut; un exercițiu făcut arată „✓ Făcut” dacă revii la el. Dacă la final niciun exercițiu nu a fost făcut, sesiunea se marchează `abandoned` și nu se salvează.
+
 ### Detalii de implementare pentru timer
 
 - **Timp corect în fundal:** timerul ține un timestamp `endsAt` și afișează `endsAt − now`, recalculat la fiecare frame și la `visibilitychange`. Nu numără cu `setInterval`, care e încetinit când tab-ul nu e vizibil.
@@ -592,7 +594,7 @@ O singură componentă `BodyMap` (SVG față și spate, câte un element `path` 
 | `coverage` | Ecranul Body map | Culoare după zilele de la ultimul stretch: 0–2 zile verde, 3–6 galben, 7+ sau niciodată gri |
 | `mini` | Ecranul Final | Versiune mică, cu zonele lucrate în sesiunea curentă evidențiate |
 
-Silueta e stilizată, cu forme simple, nu anatomică. Zonele care se văd pe ambele fețe (gât, umeri, brațe) sunt legate: un tap pe față selectează și zona de pe spate. Fiecare zonă are o țintă de tap de minimum 44 × 44 px pe telefon.
+Silueta e un contur continuu de om (line-art pe fundal închis, ca în Gowod), cu grupele mari de mușchi desenate în interior ca forme rotunjite; nu e anatomică la nivel de mușchi individual. Zonele care se văd pe ambele fețe (gât, umeri, brațe) sunt legate: un tap pe față selectează și zona de pe spate. Fiecare zonă are o țintă de tap de minimum 44 × 44 px pe telefon.
 
 ## Faze de implementare pentru Claude Code
 
