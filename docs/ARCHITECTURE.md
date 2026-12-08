@@ -387,7 +387,7 @@ O sesiune trece prin cinci ecrane: Home → Setup → Prezentare → Card/Timer 
 | Istoric | Calendar lunar cu puncte pe zilele cu sesiuni + lista sesiunilor |
 | Body map | Silueta față/spate colorată după cât de recent a fost întinsă fiecare zonă |
 | Teste | Testele de mobilitate și evoluția lor |
-| Setări | Zone de evitat, disclaimer, logout |
+| Setări | Nume și email, zone de evitat (7 comutatoare), disclaimer, logout |
 
 ### Setup
 
@@ -498,8 +498,8 @@ Toate rutele sunt sub `/api`, primesc și întorc JSON și sunt validate cu Zod.
 | POST | `/api/auth/login` | public | Verifică parola, setează cookie-ul |
 | POST | `/api/auth/logout` | sesiune | Șterge sesiunea curentă |
 | POST | `/api/auth/reset` | public + token | Setează parola nouă, șterge sesiunile |
-| GET | `/api/me?localDate=2026-12-07` | sesiune | Nume, setări, streak curent și maxim (față de data locală a clientului), dacă testul e scadent |
-| PUT | `/api/settings` | sesiune | Zone de evitat, acceptarea disclaimer-ului |
+| GET | `/api/me?localDate=2026-12-07` | sesiune | Nume, setări, streak curent și maxim (față de data locală a clientului), `testDue`, `avoidToConfirm` (zona pentru întrebarea de 14 zile), `brokenVideos` |
+| PUT | `/api/settings` | sesiune | `avoidAreas` (zone de evitat), `confirmAvoid` (răspunsul „Da” la întrebarea de 14 zile), `acceptDisclaimer`, `localDate` |
 | POST | `/api/sessions` | sesiune | Primește `mode`, `minutes`, `intensity` (obligatoriu la daily), `equipment`, `input`, `localDate`, `tz`; rulează generatorul; salvează și întoarce sesiunea |
 | POST | `/api/sessions/:id/swap` | sesiune | Primește `position`; întoarce item-ul nou sau 409 dacă nu există alternative |
 | POST | `/api/sessions/:id/complete` | sesiune | Primește pozițiile completate; scrie `zone_exposures`; întoarce streak-ul nou |
@@ -570,13 +570,13 @@ Cinci teste auto-evaluate pe o scară de 1 la 3, fără ruletă sau aparate. Fie
 | Rotație toracică: pe scaun, brațele încrucișate pe piept, rotești trunchiul | Umerii se rotesc puțin, sub un sfert de tură | Aproximativ 45° | Umerii ajung aproape perpendicular pe șolduri | spate sus, abdomen |
 | Flexorii șoldului: pe spate, pe marginea patului, tragi un genunchi la piept | Coapsa celuilalt picior se ridică clar | Se ridică puțin | Rămâne pe pat | șold, coapse față |
 
-Primul test e oferit opțional după prima săptămână de folosire. Apoi, la 28 de zile de la ultimul, pe Home apare un banner discret „E timpul pentru testul de mobilitate”, care poate fi închis. Ecranul Teste arată fiecare test cu evoluția scorurilor în timp.
+Primul test e oferit opțional după prima săptămână de folosire (7 zile de la prima sesiune terminată). Apoi, la 28 de zile de la ultimul, pe Home apare un banner discret „E timpul pentru testul de mobilitate”, care poate fi închis (rămâne ascuns 7 zile, ținut doar în browser). Testul se face pas cu pas, câte un test pe ecran, și se salvează doar complet (toate cele 5 scoruri). Ecranul Teste arată fiecare test cu evoluția scorurilor în timp.
 
 ### Zone de evitat
 
 În Setări sunt șapte comutatoare: genunchi, lombar, umăr, încheietură, gât, șold, gleznă. Ce e bifat exclude din generator toate exercițiile care au acea zonă în `stresses`. În Setup apare un rând mic „Eviți: genunchi”, cu link spre Setări, ca utilizatorul să știe de ce lipsesc unele exerciții.
 
-O zonă bifată de peste 14 zile produce pe Home întrebarea „Încă eviți genunchiul?” cu butoanele Da și Nu. Nu se dezactivează niciodată automat.
+O zonă bifată de peste 14 zile produce pe Home întrebarea „Încă eviți genunchiul?” cu butoanele Da și Nu. „Da” repornește numărătoarea de 14 zile, „Nu” scoate zona. Nu se dezactivează niciodată automat. Data de la care e bifată fiecare zonă stă în `user_settings.avoid_since` (migrația `0004`, JSON zonă → dată).
 
 ### Streak și calendar
 

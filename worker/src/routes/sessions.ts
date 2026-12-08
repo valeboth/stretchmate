@@ -25,6 +25,7 @@ import {
 import { Hono } from 'hono';
 import { z } from 'zod';
 import type { AppEnv } from '../env';
+import { loadSettings } from '../lib/settings';
 import { loadStreak } from '../lib/streak';
 import { HOUR_MS, nowIso } from '../lib/time';
 import { parseBody } from '../lib/validate';
@@ -91,11 +92,7 @@ function toItem(row: ItemRow, targetWeights: ZoneWeights): SessionItem & { posit
 }
 
 async function loadAvoidAreas(db: D1Database, userId: string): Promise<SensitiveArea[]> {
-  const row = await db
-    .prepare('SELECT avoid_areas FROM user_settings WHERE user_id = ?')
-    .bind(userId)
-    .first<{ avoid_areas: string }>();
-  return row ? (JSON.parse(row.avoid_areas) as SensitiveArea[]) : [];
+  return (await loadSettings(db, userId)).avoidAreas;
 }
 
 export async function abandonStale(db: D1Database, userId: string): Promise<void> {
@@ -154,7 +151,7 @@ sessionRoutes.post('/', async (c) => {
       .bind(user.id, RECENT_SESSIONS)
       .all<{ session_id: string; exercise_id: string }>(),
     db
-      .prepare('SELECT results FROM mobility_tests WHERE user_id = ? ORDER BY taken_at DESC LIMIT 1')
+      .prepare('SELECT results FROM mobility_tests WHERE user_id = ? ORDER BY taken_at DESC, rowid DESC LIMIT 1')
       .bind(user.id)
       .first<{ results: string }>(),
     loadAvoidAreas(db, user.id),

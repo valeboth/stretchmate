@@ -54,9 +54,10 @@ type Props = {
   avoidAreas: SensitiveArea[];
   onGenerate: (request: NewSession) => Promise<string | null>;
   onBack: () => void;
+  onOpenSettings: () => void;
 };
 
-export function SetupScreen({ mode, avoidAreas, onGenerate, onBack }: Props) {
+export function SetupScreen({ mode, avoidAreas, onGenerate, onBack, onOpenSettings }: Props) {
   const steps = STEPS[mode];
   const [index, setIndex] = useState(0);
   const [intensity, setIntensity] = useState<Intensity | null>(null);
@@ -192,7 +193,12 @@ export function SetupScreen({ mode, avoidAreas, onGenerate, onBack }: Props) {
       {step === 'targets' && <TargetPicker mode={mode} targets={targets} onChange={setTargets} />}
 
       {avoidAreas.length > 0 && (
-        <p className="text-sm text-muted">{ro.setup.avoiding(avoidAreas.map((a) => ro.sensitiveAreas[a]).join(', '))}</p>
+        <p className="text-sm text-muted">
+          {ro.setup.avoiding(avoidAreas.map((a) => ro.sensitiveAreas[a]).join(', '))} ·{' '}
+          <button onClick={onOpenSettings} className="font-semibold text-brand-light underline-offset-4 hover:underline">
+            {ro.setup.changeAvoid}
+          </button>
+        </p>
       )}
     </Page>
   );

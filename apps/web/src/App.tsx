@@ -11,7 +11,8 @@ import { FinalScreen } from './screens/FinalScreen';
 import { BodyMapScreen } from './screens/BodyMapScreen';
 import { HistoryScreen } from './screens/HistoryScreen';
 import { HomeScreen } from './screens/HomeScreen';
-import { ProfileScreen } from './screens/ProfileScreen';
+import { SettingsScreen } from './screens/SettingsScreen';
+import { TestsScreen } from './screens/TestsScreen';
 import { PendingScreen } from './screens/PendingScreen';
 import { PresentationScreen } from './screens/PresentationScreen';
 import { ResetScreen } from './screens/ResetScreen';
@@ -39,6 +40,7 @@ export function App() {
   const [me, setMe] = useState<Me | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [tab, setTab] = useState<Tab>('home');
+  const [startTest, setStartTest] = useState(false);
 
   const loadMe = useCallback(async () => {
     const res = await api<Me>(`/me?localDate=${localDateAndTz().localDate}`);
@@ -58,6 +60,15 @@ export function App() {
     setSession(null);
     setTab('home');
     setView({ name: 'loading' });
+  };
+
+  const answerAvoid = async (area: SensitiveArea, stillAvoiding: boolean) => {
+    if (!me) return;
+    const { localDate } = localDateAndTz();
+    const avoidAreas = (me.settings.avoidAreas as SensitiveArea[]).filter((a) => stillAvoiding || a !== area);
+    const body = stillAvoiding ? { confirmAvoid: [area], localDate } : { avoidAreas, localDate };
+    const res = await api('/settings', { method: 'PUT', body });
+    if (res.ok) setMe({ ...me, avoidToConfirm: null, settings: { ...me.settings, avoidAreas } });
   };
 
   const abandon = () => {
@@ -123,13 +134,31 @@ export function App() {
       );
     case 'home':
       return me ? (
-        <TabLayout tab={tab} onTab={setTab}>
-          {tab === 'home' && <HomeScreen me={me} onStart={(mode) => setView({ name: 'setup', mode })} />}
+        <TabLayout
+          tab={tab}
+          onTab={(t) => {
+            setStartTest(false);
+            setTab(t);
+          }}
+        >
+          {tab === 'home' && (
+            <HomeScreen
+              me={me}
+              onStart={(mode) => setView({ name: 'setup', mode })}
+              onTakeTest={() => {
+                setStartTest(true);
+                setTab('tests');
+              }}
+              onAvoidAnswer={answerAvoid}
+            />
+          )}
           {tab === 'history' && <HistoryScreen />}
           {tab === 'bodyMap' && <BodyMapScreen />}
-          {tab === 'profile' && (
-            <ProfileScreen
+          {tab === 'tests' && <TestsScreen startImmediately={startTest} onSaved={() => setMe({ ...me, testDue: false })} />}
+          {tab === 'settings' && (
+            <SettingsScreen
               me={me}
+              onChange={(avoidAreas) => setMe({ ...me, settings: { ...me.settings, avoidAreas } })}
               onLogout={async () => {
                 await api('/auth/logout', { method: 'POST' });
                 setMe(null);
@@ -147,6 +176,10 @@ export function App() {
           avoidAreas={(me?.settings.avoidAreas ?? []) as SensitiveArea[]}
           onGenerate={generate}
           onBack={goHome}
+          onOpenSettings={() => {
+            setTab('settings');
+            setView({ name: 'home' });
+          }}
         />
       );
     case 'presentation':
