@@ -23,6 +23,10 @@ export function sendAdminMessage(env: Env, text: string, replyMarkup?: InlineKey
   });
 }
 
+export function resetKeyboard(userId: string): InlineKeyboard {
+  return { inline_keyboard: [[{ text: '🔑 Trimite link', callback_data: `reset:${userId}` }]] };
+}
+
 export function approvalKeyboard(userId: string): InlineKeyboard {
   return {
     inline_keyboard: [

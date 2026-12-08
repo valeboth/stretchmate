@@ -1,6 +1,8 @@
 export const tgText = {
   signupRequest: (name: string, email: string) => `${name} (${email}) vrea cont`,
   approved: (name: string) => `✅ Aprobat: ${name}`,
+  forgotRequest: (name: string, email: string) => `${name} (${email}) a uitat parola`,
+  resetLinkFor: (name: string, url: string) => `🔑 Link de resetare pentru ${name} (valabil o oră, trimite-i-l):\n${url}`,
   rejected: (name: string) => `❌ Respins: ${name}`,
   alreadyHandled: 'Cererea a fost deja procesată.',
   noPending: 'Nu există conturi în așteptare.',

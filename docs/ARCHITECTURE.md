@@ -448,7 +448,7 @@ Oricine are linkul își poate face cont cu email și parolă, dar contul devine
 1. Utilizatorul trimite email, nume afișat, parolă (minimum 10 caractere) și token-ul Turnstile.
 2. Worker-ul verifică Turnstile pe server și limita de 5 înregistrări pe oră per IP.
 3. Parola se hash-uiește cu PBKDF2-SHA256, 100.000 de iterații, salt de 16 octeți, stocată ca `PBKDF2-SHA256$100000$salt$hash`. 100.000 e plafonul impus de runtime-ul Workers; o valoare mai mare dă eroare în producție, deși merge local.
-4. Contul se creează cu `status = 'pending'`. Dacă emailul există deja, răspunsul e identic, ca să nu se poată afla cine are cont.
+4. Contul se creează cu `status = 'pending'`. Dacă emailul există deja (comparat în forma canonică: litere mici, fără „+etichetă”, la Gmail și fără puncte — coloana `users.email_canonical`, migrația `0005`), răspunsul e 409 și aplicația spune clar că există deja un cont, cu trimitere la autentificare și la „Am uitat parola”. Pentru un grup mic de prieteni, claritatea e mai utilă decât ascunderea conturilor existente.
 5. Botul trimite pe chat-ul admin: „Andrei (andrei@…) vrea cont”, cu butoanele inline ✅ Approve și ❌ Reject (`callback_data`: `approve:<userId>`, `reject:<userId>`).
 6. Utilizatorul vede ecranul „În așteptare”.
 
@@ -480,7 +480,7 @@ Comenzi admin în bot:
 
 ### Resetare parolă
 
-Utilizatorul îi scrie lui Valerian, acesta dă `/reset <email>` și trimite linkul (`/reset?token=…`) pe WhatsApp. Pagina de resetare cere parola nouă; după salvare, token-ul e marcat folosit și toate sesiunile contului se șterg.
+Pe ecranul de autentificare, „Am uitat parola” cere emailul și trimite cererea pe Telegram („Andrei (…) a uitat parola”, cu butonul 🔑 Trimite link); la apăsare, botul generează linkul și îl pune în mesaj, iar Valerian îl trimite pe WhatsApp. Răspunsul aplicației e același indiferent dacă emailul există (5 cereri pe oră per IP). Comanda `/reset <email>` rămâne pentru cazurile în care utilizatorul îi scrie direct. Pagina de resetare cere parola nouă; după salvare, token-ul e marcat folosit și toate sesiunile contului se șterg.
 
 ### Secrete (`wrangler secret put`)
 
@@ -499,6 +499,7 @@ Toate rutele sunt sub `/api`, primesc și întorc JSON și sunt validate cu Zod.
 | POST | `/api/auth/signup` | public | Creează cont `pending`, notifică pe Telegram |
 | POST | `/api/auth/login` | public | Verifică parola, setează cookie-ul |
 | POST | `/api/auth/logout` | sesiune | Șterge sesiunea curentă |
+| POST | `/api/auth/forgot` | public | Trimite cererea de resetare pe Telegram (cu buton pentru link) |
 | POST | `/api/auth/reset` | public + token | Setează parola nouă, șterge sesiunile |
 | GET | `/api/me?localDate=2026-12-07` | sesiune | Nume, setări, streak curent și maxim (față de data locală a clientului), `testDue`, `avoidToConfirm` (zona pentru întrebarea de 14 zile), `brokenVideos` |
 | PUT | `/api/settings` | sesiune | `avoidAreas` (zone de evitat), `confirmAvoid` (răspunsul „Da” la întrebarea de 14 zile), `acceptDisclaimer`, `localDate` |
