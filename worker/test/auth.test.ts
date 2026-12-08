@@ -34,13 +34,24 @@ describe('signup', () => {
     expect(JSON.stringify(h.telegram[0]!.body.reply_markup)).toContain(`approve:${row.id}`);
   });
 
-  it('answers identically for an existing email and sends no new notification', async () => {
+  it('refuses a second account for the same email, including Gmail and +tag variants', async () => {
     const h = setup();
-    await h.call('POST', '/api/auth/signup', andrei);
-    const again = await h.call('POST', '/api/auth/signup', { ...andrei, displayName: 'Altcineva' });
-    expect(again.status).toBe(202);
-    expect(again.json).toEqual({ status: 'pending' });
+    await h.call('POST', '/api/auth/signup', { ...andrei, email: 'Ion.Popescu@gmail.com' });
+    for (const variant of ['ion.popescu@gmail.com', 'IONPOPESCU@gmail.com', 'ion.popescu+stretch@googlemail.com']) {
+      const again = await h.call('POST', '/api/auth/signup', { ...andrei, email: variant, displayName: 'Altcineva' });
+      expect(again.status).toBe(409);
+      expect(again.json).toEqual({ error: 'email_taken' });
+    }
+    expect(h.db.prepare('SELECT COUNT(*) AS n FROM users').get()).toEqual({ n: 1 });
     expect(h.telegram).toHaveLength(1);
+  });
+
+  it('logs in with any variant of the same address', async () => {
+    const h = setup({ ADMIN_EMAIL: 'ion.popescu@gmail.com' });
+    await h.call('POST', '/api/auth/signup', { ...andrei, email: 'IonPopescu+x@gmail.com' });
+    const res = await h.call('POST', '/api/auth/login', { email: 'ion.popescu@gmail.com', password: andrei.password });
+    expect(res.status).toBe(200);
+    expect(h.db.prepare('SELECT is_admin FROM users').get()).toEqual({ is_admin: 1 });
   });
 
   it('rejects short passwords and failed captchas', async () => {
@@ -259,6 +270,46 @@ describe('telegram webhook', () => {
     const token = /reset\?token=([\w-]+)/.exec(String(h.telegram.at(-1)!.body.text))![1]!;
     h.db.prepare('UPDATE password_resets SET expires_at = ?').run('2000-01-01T00:00:00.000Z');
     expect((await h.call('POST', '/api/auth/reset', { token, password: 'parola-noua-22' })).status).toBe(400);
+  });
+});
+
+describe('forgot password', () => {
+  it('sends the admin a request with a button that produces a working reset link', async () => {
+    const h = setup();
+    await signupAndApprove(h);
+    h.telegram.length = 0;
+
+    const res = await h.call('POST', '/api/auth/forgot', { email: 'ANDREI@example.com' });
+    expect(res.status).toBe(202);
+    expect(h.telegram).toHaveLength(1);
+    expect(h.telegram[0]!.body.text).toBe('Andrei (andrei@example.com) a uitat parola');
+    const userId = (h.db.prepare('SELECT id FROM users').get() as { id: string }).id;
+    expect(JSON.stringify(h.telegram[0]!.body.reply_markup)).toContain(`reset:${userId}`);
+
+    await h.webhook({ callback_query: { id: 'cb', data: `reset:${userId}`, message: { chat: { id: 4242 }, message_id: 9 } } });
+    const edit = h.telegram.find((t) => t.method === 'editMessageText')!;
+    expect(edit.body).toMatchObject({ chat_id: 4242, message_id: 9 });
+    const token = /reset\?token=([\w-]+)/.exec(String(edit.body.text))![1]!;
+    expect((await h.call('POST', '/api/auth/reset', { token, password: 'parola-noua-22' })).status).toBe(200);
+    expect((await h.call('POST', '/api/auth/login', { email: andrei.email, password: 'parola-noua-22' })).status).toBe(200);
+  });
+
+  it('answers the same for unknown or not-approved accounts without bothering the admin', async () => {
+    const h = setup();
+    await h.call('POST', '/api/auth/signup', andrei);
+    h.telegram.length = 0;
+    for (const email of ['nimeni@example.com', andrei.email]) {
+      const res = await h.call('POST', '/api/auth/forgot', { email });
+      expect(res.status).toBe(202);
+      expect(res.json).toEqual({ ok: true });
+    }
+    expect(h.telegram).toHaveLength(0);
+  });
+
+  it('limits requests to 5 per hour per IP', async () => {
+    const h = setup();
+    for (let i = 0; i < 5; i++) expect((await h.call('POST', '/api/auth/forgot', { email: `a${i}@example.com` })).status).toBe(202);
+    expect((await h.call('POST', '/api/auth/forgot', { email: 'a9@example.com' })).status).toBe(429);
   });
 });
 

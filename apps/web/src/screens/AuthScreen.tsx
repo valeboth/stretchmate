@@ -19,13 +19,16 @@ export function errorMessage(error: string | null): string {
       return ro.auth.invalidInput;
     case 'captcha_failed':
       return ro.auth.captchaFailed;
+    case 'email_taken':
+      return ro.auth.emailTaken;
     default:
       return ro.common.genericError;
   }
 }
 
 export function AuthScreen({ onLoggedIn, onPending }: Props) {
-  const [mode, setMode] = useState<'login' | 'signup'>('login');
+  const [mode, setMode] = useState<'login' | 'signup' | 'forgot'>('login');
+  const [forgotSent, setForgotSent] = useState(false);
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [displayName, setDisplayName] = useState('');
@@ -40,10 +43,49 @@ export function AuthScreen({ onLoggedIn, onPending }: Props) {
     void api<{ turnstileSiteKey: string }>('/auth/config').then((r) => setSiteKey(r.data?.turnstileSiteKey ?? null));
   }, [mode, siteKey]);
 
-  const switchMode = (next: 'login' | 'signup') => {
+  const switchMode = (next: 'login' | 'signup' | 'forgot') => {
     setMode(next);
     setError('');
+    setForgotSent(false);
   };
+
+  async function submitForgot(e: FormEvent) {
+    e.preventDefault();
+    setError('');
+    setBusy(true);
+    const res = await api('/auth/forgot', { method: 'POST', body: { email: email.trim() } });
+    setBusy(false);
+    if (res.ok) setForgotSent(true);
+    else setError(errorMessage(res.error));
+  }
+
+  if (mode === 'forgot') {
+    return (
+      <Screen>
+        <Logo />
+        <div className="flex flex-col gap-2">
+          <h1 className="text-xl font-semibold">{ro.auth.forgotTitle}</h1>
+          <p className="text-sm text-muted">{ro.auth.forgotIntro}</p>
+        </div>
+        {forgotSent ? (
+          <p role="status" className="rounded-2xl bg-brand/25 px-4 py-3 text-sm text-brand-light">
+            {ro.auth.forgotSent}
+          </p>
+        ) : (
+          <form onSubmit={submitForgot} className="flex flex-col gap-4">
+            <Field label={ro.auth.email} type="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" required />
+            <ErrorText>{error}</ErrorText>
+            <Button type="submit" disabled={busy}>
+              {ro.auth.forgotSubmit}
+            </Button>
+          </form>
+        )}
+        <Button variant="ghost" onClick={() => switchMode('login')}>
+          {ro.auth.forgotBack}
+        </Button>
+      </Screen>
+    );
+  }
 
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -80,7 +122,7 @@ export function AuthScreen({ onLoggedIn, onPending }: Props) {
       <h1 className="sr-only">{ro.appName}</h1>
       <Logo />
       <Segmented
-        value={mode}
+        value={mode as 'login' | 'signup'}
         onChange={switchMode}
         options={[
           { value: 'login', label: ro.auth.loginTab },
@@ -121,6 +163,16 @@ export function AuthScreen({ onLoggedIn, onPending }: Props) {
           {mode === 'login' ? ro.auth.loginButton : ro.auth.signupButton}
         </Button>
       </form>
+      {mode === 'login' && (
+        <Button variant="ghost" onClick={() => switchMode('forgot')}>
+          {ro.auth.forgotLink}
+        </Button>
+      )}
+      {mode === 'signup' && error === ro.auth.emailTaken && (
+        <Button variant="secondary" onClick={() => switchMode('login')}>
+          {ro.auth.goToLogin}
+        </Button>
+      )}
     </Screen>
   );
 }

@@ -8,7 +8,8 @@ import type { AppEnv } from '../env';
 import { sha256Hex } from '../lib/crypto';
 import { HOUR_MS, MINUTE_MS, nowIso } from '../lib/time';
 import { parseBody } from '../lib/validate';
-import { approvalKeyboard, sendAdminMessage } from '../telegram/api';
+import { canonicalEmail } from '../lib/email';
+import { approvalKeyboard, resetKeyboard, sendAdminMessage } from '../telegram/api';
 import { tgText } from '../telegram/messages';
 
 const email = z.string().trim().toLowerCase().max(254).pipe(z.email());
@@ -22,9 +23,11 @@ const signupSchema = z.object({
 });
 const loginSchema = z.object({ email, password: z.string().min(1).max(200) });
 const resetSchema = z.object({ token: z.string().min(1).max(200), password });
+const forgotSchema = z.object({ email });
 
 const SIGNUP_LIMIT = { count: 5, windowMs: HOUR_MS };
 const LOGIN_LIMIT = { count: 10, windowMs: 15 * MINUTE_MS };
+const FORGOT_LIMIT = { count: 5, windowMs: HOUR_MS };
 
 export const authRoutes = new Hono<AppEnv>();
 
@@ -46,18 +49,23 @@ authRoutes.post('/signup', async (c) => {
     return c.json({ error: 'captcha_failed' }, 400);
   }
 
+  const canonical = canonicalEmail(email);
+  const taken = await c.env.DB.prepare('SELECT 1 FROM users WHERE email_canonical = ?').bind(canonical).first();
+  if (taken) return c.json({ error: 'email_taken' }, 409);
+
   const passwordHash = await hashPassword(password);
   const now = nowIso();
-  const isAdmin = email === c.env.ADMIN_EMAIL.trim().toLowerCase();
+  const isAdmin = canonical === canonicalEmail(c.env.ADMIN_EMAIL);
   const created = await c.env.DB.prepare(
-    `INSERT INTO users (id, email, display_name, password_hash, status, is_admin, created_at, approved_at)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?)
-     ON CONFLICT(email) DO NOTHING
+    `INSERT INTO users (id, email, email_canonical, display_name, password_hash, status, is_admin, created_at, approved_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+     ON CONFLICT DO NOTHING
      RETURNING id`,
   )
     .bind(
       crypto.randomUUID(),
       email,
+      canonical,
       displayName,
       passwordHash,
       isAdmin ? 'approved' : 'pending',
@@ -67,12 +75,12 @@ authRoutes.post('/signup', async (c) => {
     )
     .first<{ id: string }>();
 
-  if (created && !isAdmin) {
+  if (!created) return c.json({ error: 'email_taken' }, 409);
+  if (!isAdmin) {
     c.executionCtx.waitUntil(
       sendAdminMessage(c.env, tgText.signupRequest(displayName, email), approvalKeyboard(created.id)),
     );
   }
-  // Same response whether or not the email already existed, so accounts cannot be enumerated.
   return c.json({ status: 'pending' }, 202);
 });
 
@@ -85,8 +93,8 @@ authRoutes.post('/login', async (c) => {
     return c.json({ error: 'rate_limited' }, 429);
   }
 
-  const user = await c.env.DB.prepare('SELECT id, password_hash, status FROM users WHERE email = ?')
-    .bind(email)
+  const user = await c.env.DB.prepare('SELECT id, password_hash, status FROM users WHERE email_canonical = ?')
+    .bind(canonicalEmail(email))
     .first<{ id: string; password_hash: string; status: string }>();
   const valid = await verifyPassword(password, user?.password_hash ?? null);
 
@@ -97,6 +105,27 @@ authRoutes.post('/login', async (c) => {
 
   await createSession(c, c.env.DB, user.id);
   return c.json({ ok: true });
+});
+
+// The admin gets the request on Telegram and sends the reset link themselves; the answer never reveals
+// whether the account exists.
+authRoutes.post('/forgot', async (c) => {
+  const body = await parseBody(c, forgotSchema);
+  if (!body.ok) return body.response;
+  if (!(await allowRequest(c.env.DB, `forgot:${clientIp(c)}`, FORGOT_LIMIT.count, FORGOT_LIMIT.windowMs))) {
+    return c.json({ error: 'rate_limited' }, 429);
+  }
+  const user = await c.env.DB.prepare(
+    `SELECT id, email, display_name FROM users WHERE email_canonical = ? AND status = 'approved'`,
+  )
+    .bind(canonicalEmail(body.data.email))
+    .first<{ id: string; email: string; display_name: string }>();
+  if (user) {
+    c.executionCtx.waitUntil(
+      sendAdminMessage(c.env, tgText.forgotRequest(user.display_name, user.email), resetKeyboard(user.id)),
+    );
+  }
+  return c.json({ ok: true }, 202);
 });
 
 authRoutes.post('/logout', async (c) => {
