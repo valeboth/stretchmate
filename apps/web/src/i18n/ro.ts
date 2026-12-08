@@ -1,4 +1,4 @@
-import type { ActivityId, Equipment, Intensity, SensitiveArea, ZoneId } from '@stretchmate/content';
+import type { ActivityId, Equipment, Intensity, MobilityTestId, SensitiveArea, ZoneId } from '@stretchmate/content';
 
 export const ro = {
   appName: 'StretchMate',
@@ -65,10 +65,6 @@ export const ro = {
     standard: { title: 'Standard', description: 'Echilibru între mișcare și întinderi ținute.' },
     dynamic: { title: 'Dinamic', description: 'Doar mobilitate în mișcare, pentru energie.' },
   } satisfies Record<Intensity, { title: string; description: string }>,
-  profile: {
-    title: 'Profil',
-    tabHome: 'Antrenament',
-  },
   setup: {
     noEquipment: 'Fără echipament',
     timeTitle: 'Cât timp ai?',
@@ -76,6 +72,7 @@ export const ro = {
     equipmentTitle: 'Ce echipament ai la îndemână?',
     none: 'Nimic',
     avoiding: (areas: string) => `Eviți: ${areas}`,
+    changeAvoid: 'Schimbă în Setări',
     generate: 'Generează',
     noExercises: 'Nu am găsit exerciții potrivite pentru selecția asta. Încearcă alt echipament.',
   },
@@ -132,7 +129,77 @@ export const ro = {
     home: 'Antrenament',
     history: 'Istoric',
     bodyMap: 'Body map',
-    profile: 'Profil',
+    tests: 'Teste',
+    settings: 'Setări',
+  },
+  tests: {
+    title: 'Teste de mobilitate',
+    intro: 'Cinci teste rapide, fără aparate. Alege descrierea care ți se potrivește; scorurile ajută generatorul să insiste pe zonele mai rigide.',
+    start: 'Fă testul',
+    progress: (n: number, total: number) => `Testul ${n} din ${total}`,
+    next: 'Următorul test',
+    save: 'Salvează rezultatele',
+    saved: 'Rezultatele au fost salvate.',
+    never: 'Niciun test făcut încă.',
+    lastTaken: (date: string) => `Ultimul test: ${date}`,
+    scoreLabels: { 1: 'Slab', 2: 'Mediu', 3: 'Bun' } as Record<1 | 2 | 3, string>,
+    bannerTitle: 'E timpul pentru testul de mobilitate',
+    bannerBody: 'Durează cam 5 minute și ajută la alegerea exercițiilor.',
+    bannerDismiss: 'Ascunde',
+    zones: (zones: string) => `Zone: ${zones}`,
+    defs: {
+      sit_and_reach: {
+        name: 'Sit-and-reach',
+        how: 'Așezat pe sol, cu picioarele întinse, încearcă să atingi vârfurile degetelor.',
+        levels: { 1: 'Nu treci de jumătatea tibiei', 2: 'Atingi gleznele', 3: 'Atingi sau treci de vârfuri' },
+      },
+      shoulder_flexion: {
+        name: 'Flexia umerilor la perete',
+        how: 'Cu spatele lipit de perete, ridică brațele întinse deasupra capului, spre perete.',
+        levels: { 1: 'Mâinile nu ating peretele', 2: 'Ating doar dacă lombarul se desprinde', 3: 'Ating cu spatele lipit' },
+      },
+      deep_squat: {
+        name: 'Deep squat',
+        how: 'Cu tălpile pe sol, la lățimea umerilor, coboară cât de jos poți.',
+        levels: {
+          1: 'Călcâiele se ridică sau cazi în spate',
+          2: 'Cobori, dar cu trunchiul mult aplecat',
+          3: 'Cobori cu trunchiul drept și călcâiele jos',
+        },
+      },
+      thoracic_rotation: {
+        name: 'Rotație toracică',
+        how: 'Pe scaun, cu brațele încrucișate pe piept, rotește trunchiul spre o parte.',
+        levels: {
+          1: 'Umerii se rotesc puțin, sub un sfert de tură',
+          2: 'Aproximativ 45°',
+          3: 'Umerii ajung aproape perpendicular pe șolduri',
+        },
+      },
+      hip_flexors: {
+        name: 'Flexorii șoldului',
+        how: 'Întins pe spate, pe marginea patului, trage un genunchi la piept și lasă celălalt picior liber.',
+        levels: { 1: 'Coapsa celuilalt picior se ridică clar', 2: 'Se ridică puțin', 3: 'Rămâne pe pat' },
+      },
+    } satisfies Record<MobilityTestId, { name: string; how: string; levels: Record<1 | 2 | 3, string> }>,
+  },
+  settings: {
+    title: 'Setări',
+    avoidTitle: 'Zone de evitat',
+    avoidIntro: 'Exercițiile care solicită zonele bifate nu mai apar în sesiuni.',
+    saveFailed: 'Setările n-au putut fi salvate.',
+    avoidQuestion: (area: string) => `Încă eviți ${area}?`,
+    avoidYes: 'Da',
+    avoidNo: 'Nu',
+    avoidAreasArticulated: {
+      knee: 'genunchiul',
+      lower_back: 'zona lombară',
+      shoulder: 'umărul',
+      wrist: 'încheietura',
+      neck: 'gâtul',
+      hip: 'șoldul',
+      ankle: 'glezna',
+    } satisfies Record<SensitiveArea, string>,
   },
   presentation: {
     title: 'Sesiunea ta',

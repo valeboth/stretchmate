@@ -21,6 +21,8 @@ export type Me = {
   isAdmin: boolean;
   streak: { current: number; max: number };
   brokenVideos: string[];
+  testDue: boolean;
+  avoidToConfirm: string | null;
   settings: { avoidAreas: string[]; disclaimerAcceptedAt: string | null };
 };
 

@@ -1,14 +1,46 @@
-import type { Mode } from '@stretchmate/content';
+import type { Mode, SensitiveArea } from '@stretchmate/content';
 import { useRef, useState } from 'react';
 import { ModeArt } from '../components/ModeArt';
-import { Logo } from '../components/ui';
+import { Button, Logo } from '../components/ui';
 import { ro } from '../i18n/ro';
 import type { Me } from '../lib/api';
+import { localDateAndTz } from '../lib/session';
+
+const BANNER_KEY = 'sm.testBannerHiddenUntil';
+const HIDE_DAYS = 7;
+
+function bannerHidden(today: string): boolean {
+  try {
+    const until = localStorage.getItem(BANNER_KEY);
+    return !!until && until > today;
+  } catch {
+    return false;
+  }
+}
+
+function hideBanner(today: string) {
+  try {
+    const d = new Date(Date.parse(`${today}T00:00:00Z`) + HIDE_DAYS * 86_400_000).toISOString().slice(0, 10);
+    localStorage.setItem(BANNER_KEY, d);
+  } catch {
+    // Without storage the banner simply shows again next time.
+  }
+}
 
 const ORDER: Mode[] = ['daily', 'before', 'after', 'desk'];
 
-export function HomeScreen({ me, onStart }: { me: Me; onStart: (mode: Mode) => void }) {
+type Props = {
+  me: Me;
+  onStart: (mode: Mode) => void;
+  onTakeTest: () => void;
+  onAvoidAnswer: (area: SensitiveArea, stillAvoiding: boolean) => void;
+};
+
+export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
   const [active, setActive] = useState(0);
+  const today = localDateAndTz().localDate;
+  const [showTestBanner, setShowTestBanner] = useState(() => me.testDue && !bannerHidden(today));
+  const avoidArea = me.avoidToConfirm as SensitiveArea | null;
   const track = useRef<HTMLDivElement>(null);
 
   const onScroll = () => {
@@ -55,7 +87,7 @@ export function HomeScreen({ me, onStart }: { me: Me; onStart: (mode: Mode) => v
           </button>
         ))}
       </div>
-      <div className="flex justify-center gap-2" role="tablist" aria-label={ro.profile.tabHome}>
+      <div className="flex justify-center gap-2" role="tablist" aria-label={ro.tabs.home}>
         {ORDER.map((mode, i) => (
           <button
             key={mode}
@@ -68,6 +100,42 @@ export function HomeScreen({ me, onStart }: { me: Me; onStart: (mode: Mode) => v
             <span className={`h-1.5 rounded-full transition-all ${active === i ? 'w-5 bg-text' : 'w-1.5 bg-muted/50'}`} />
           </button>
         ))}
+      </div>
+
+      <div className="flex flex-col gap-3 px-4 pb-2">
+        {avoidArea && (
+          <section className="flex flex-col gap-3 rounded-3xl bg-surface p-5" aria-live="polite">
+            <p className="font-semibold">{ro.settings.avoidQuestion(ro.settings.avoidAreasArticulated[avoidArea])}</p>
+            <div className="grid grid-cols-2 gap-2">
+              <Button variant="secondary" onClick={() => onAvoidAnswer(avoidArea, true)}>
+                {ro.settings.avoidYes}
+              </Button>
+              <Button variant="secondary" onClick={() => onAvoidAnswer(avoidArea, false)}>
+                {ro.settings.avoidNo}
+              </Button>
+            </div>
+          </section>
+        )}
+        {showTestBanner && (
+          <section className="flex flex-col gap-3 rounded-3xl border border-brand-light/40 bg-brand/20 p-5">
+            <div className="flex flex-col gap-1">
+              <p className="font-semibold">{ro.tests.bannerTitle}</p>
+              <p className="text-sm text-muted">{ro.tests.bannerBody}</p>
+            </div>
+            <div className="grid grid-cols-2 gap-2">
+              <Button onClick={onTakeTest}>{ro.tests.start}</Button>
+              <Button
+                variant="secondary"
+                onClick={() => {
+                  hideBanner(today);
+                  setShowTestBanner(false);
+                }}
+              >
+                {ro.tests.bannerDismiss}
+              </Button>
+            </div>
+          </section>
+        )}
       </div>
     </div>
   );

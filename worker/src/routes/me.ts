@@ -1,19 +1,21 @@
 import { Hono } from 'hono';
 import type { AppEnv } from '../env';
 import { localDateParam } from '../lib/dates';
+import { avoidAreaToConfirm, loadSettings } from '../lib/settings';
 import { loadStreak } from '../lib/streak';
 import { brokenVideoIds } from '../videos';
+import { isTestDue } from './tests';
 
 export const meRoutes = new Hono<AppEnv>();
 
 meRoutes.get('/', async (c) => {
   const user = c.get('user');
-  const [settings, streak, brokenVideos] = await Promise.all([
-    c.env.DB.prepare('SELECT avoid_areas, disclaimer_accepted_at FROM user_settings WHERE user_id = ?')
-      .bind(user.id)
-      .first<{ avoid_areas: string; disclaimer_accepted_at: string | null }>(),
-    loadStreak(c.env.DB, user.id, localDateParam(c.req.query('localDate'))),
+  const today = localDateParam(c.req.query('localDate'));
+  const [settings, streak, brokenVideos, testDue] = await Promise.all([
+    loadSettings(c.env.DB, user.id),
+    loadStreak(c.env.DB, user.id, today),
     brokenVideoIds(c.env.DB),
+    isTestDue(c.env.DB, user.id, today),
   ]);
   return c.json({
     displayName: user.displayName,
@@ -21,9 +23,11 @@ meRoutes.get('/', async (c) => {
     isAdmin: user.isAdmin,
     streak,
     brokenVideos,
+    testDue,
+    avoidToConfirm: avoidAreaToConfirm(settings, today),
     settings: {
-      avoidAreas: settings ? (JSON.parse(settings.avoid_areas) as string[]) : [],
-      disclaimerAcceptedAt: settings?.disclaimer_accepted_at ?? null,
+      avoidAreas: settings.avoidAreas,
+      disclaimerAcceptedAt: settings.disclaimerAcceptedAt,
     },
   });
 });

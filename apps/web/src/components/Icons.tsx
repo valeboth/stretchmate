@@ -155,10 +155,16 @@ export const BodyIcon = () => (
   </Svg>
 );
 
-export const ProfileIcon = () => (
+export const TestsIcon = () => (
   <Svg size={24}>
-    <circle cx="16" cy="11" r="5" />
-    <path d="M6 28c1-6 5-9 10-9s9 3 10 9" />
+    <path d="M7 26V16M13 26V10M19 26V14M25 26V6" />
+  </Svg>
+);
+
+export const SettingsIcon = () => (
+  <Svg size={24}>
+    <circle cx="16" cy="16" r="4" />
+    <path d="M16 3v4M16 25v4M3 16h4M25 16h4M6.8 6.8l2.8 2.8M22.4 22.4l2.8 2.8M6.8 25.2l2.8-2.8M22.4 9.6l2.8-2.8" />
   </Svg>
 );
 

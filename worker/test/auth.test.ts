@@ -100,6 +100,8 @@ describe('login and session', () => {
       isAdmin: false,
       streak: { current: 0, max: 0 },
       brokenVideos: [],
+      testDue: false,
+      avoidToConfirm: null,
       settings: { avoidAreas: [], disclaimerAcceptedAt: null },
     });
   });

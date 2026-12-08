@@ -5,6 +5,8 @@ import { authRoutes } from './routes/auth';
 import { historyRoutes } from './routes/history';
 import { meRoutes } from './routes/me';
 import { sessionRoutes } from './routes/sessions';
+import { settingsRoutes } from './routes/settings';
+import { testRoutes } from './routes/tests';
 import { telegramRoutes } from './routes/telegram';
 import { checkVideos, reportVideos } from './videos';
 
@@ -24,6 +26,8 @@ app.get('/health', (c) => c.json({ ok: true }));
 app.route('/auth', authRoutes);
 app.route('/me', meRoutes);
 app.route('/sessions', sessionRoutes);
+app.route('/settings', settingsRoutes);
+app.route('/tests', testRoutes);
 app.route('/', historyRoutes);
 app.route('/telegram', telegramRoutes);
 

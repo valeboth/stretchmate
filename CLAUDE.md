@@ -8,7 +8,7 @@ Specificația completă e în `docs/ARCHITECTURE.md`. Citește-o integral înain
 - Implementăm pe faze, exact în ordinea din secțiunea „Faze de implementare” din `docs/ARCHITECTURE.md`.
 - O fază = un branch + un PR (sau commit-uri clare pe `main` dacă îți spun asta). La final îmi arăți criteriul „Gata când” îndeplinit și te oprești.
 - Nu începi faza următoare fără confirmarea mea.
-- Faza curentă: **7 — Video**. Actualizează linia asta când trecem la altă fază.
+- Faza curentă: **8 — Teste de mobilitate și zone de evitat**. Actualizează linia asta când trecem la altă fază.
 - Dacă ceva din specificație e neclar sau pare greșit, întreabă. Nu inventa comportament nou.
 
 ## Decizii fixe (nu se schimbă fără să mă întrebi)
