@@ -192,7 +192,7 @@ export function Dialog({
         </h2>
         <p className="text-muted">{body}</p>
         <div className="flex flex-col gap-2">
-          <button onClick={onConfirm} className="min-h-12 rounded-2xl bg-danger/20 px-4 font-semibold text-danger">
+          <button onClick={onConfirm} className="min-h-12 rounded-2xl bg-danger px-4 font-semibold text-bg">
             {confirmLabel}
           </button>
           <Button variant="secondary" onClick={onCancel} autoFocus>

@@ -77,6 +77,7 @@ export function AuthScreen({ onLoggedIn, onPending }: Props) {
 
   return (
     <Screen>
+      <h1 className="sr-only">{ro.appName}</h1>
       <Logo />
       <Segmented
         value={mode}

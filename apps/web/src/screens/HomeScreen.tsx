@@ -87,7 +87,7 @@ export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
           </button>
         ))}
       </div>
-      <div className="flex justify-center gap-2" role="tablist" aria-label={ro.tabs.home}>
+      <div className="-my-3 flex justify-center" role="tablist" aria-label={ro.tabs.home}>
         {ORDER.map((mode, i) => (
           <button
             key={mode}
@@ -95,7 +95,7 @@ export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
             aria-selected={active === i}
             aria-label={ro.home.modes[mode].title}
             onClick={() => goTo(i)}
-            className="flex size-6 items-center justify-center"
+            className="flex size-11 items-center justify-center"
           >
             <span className={`h-1.5 rounded-full transition-all ${active === i ? 'w-5 bg-text' : 'w-1.5 bg-muted/50'}`} />
           </button>

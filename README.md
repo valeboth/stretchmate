@@ -14,6 +14,13 @@ Specificația completă: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md).
 | `packages/generator` | Generatorul de sesiuni (funcție pură, testată cu Vitest) |
 | `scripts` | Validarea conținutului |
 
+## Instalare pe telefon
+
+Aplicația e o PWA (doar online, fără mod offline):
+
+- **Android (Chrome):** deschide https://stretchmate.valegboth.win → meniul ⋮ → **Instalează aplicația** (sau „Adaugă pe ecranul de pornire”).
+- **iPhone (Safari):** deschide site-ul → butonul de partajare → **Adaugă pe ecranul principal**.
+
 ## Dezvoltare locală
 
 ```bash

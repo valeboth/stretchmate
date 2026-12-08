@@ -65,6 +65,15 @@ export function SettingsScreen({ me, onChange, onLogout }: Props) {
         <ErrorText>{error}</ErrorText>
       </section>
 
+      <section className="flex flex-col gap-2 rounded-2xl bg-surface p-5">
+        <h2 className="font-semibold">{ro.disclaimer.settingsTitle}</h2>
+        {ro.disclaimer.body.map((p) => (
+          <p key={p} className="text-sm leading-relaxed text-muted">
+            {p}
+          </p>
+        ))}
+      </section>
+
       <Button variant="secondary" onClick={onLogout} className="mb-4">
         {ro.home.logout}
       </Button>
