@@ -7,6 +7,7 @@ import { api, type Credentials, type Me } from './lib/api';
 import { preloadGong } from './lib/gong';
 import { localDateAndTz, type NewSession, type Session, type SessionItem } from './lib/session';
 import { AuthScreen } from './screens/AuthScreen';
+import { DisclaimerScreen } from './screens/DisclaimerScreen';
 import { FinalScreen } from './screens/FinalScreen';
 import { BodyMapScreen } from './screens/BodyMapScreen';
 import { HistoryScreen } from './screens/HistoryScreen';
@@ -25,6 +26,7 @@ type View =
   | { name: 'pending'; credentials: Credentials }
   | { name: 'reset'; token: string }
   | { name: 'home' }
+  | { name: 'disclaimer' }
   | { name: 'setup'; mode: Mode }
   | { name: 'presentation' }
   | { name: 'session' }
@@ -46,7 +48,7 @@ export function App() {
     const res = await api<Me>(`/me?localDate=${localDateAndTz().localDate}`);
     if (res.ok && res.data) {
       setMe(res.data);
-      setView({ name: 'home' });
+      setView(res.data.settings.disclaimerAcceptedAt ? { name: 'home' } : { name: 'disclaimer' });
     } else {
       setView({ name: 'auth' });
     }
@@ -132,6 +134,15 @@ export function App() {
           }}
         />
       );
+    case 'disclaimer':
+      return me ? (
+        <DisclaimerScreen
+          onAccepted={(disclaimerAcceptedAt) => {
+            setMe({ ...me, settings: { ...me.settings, disclaimerAcceptedAt } });
+            setView({ name: 'home' });
+          }}
+        />
+      ) : null;
     case 'home':
       return me ? (
         <TabLayout

@@ -110,7 +110,14 @@ function ExerciseCard({ item, videoAvailable, index, total, onSwap, onDone, onAb
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col gap-5 px-4 pb-[max(1.5rem,env(safe-area-inset-bottom))] pt-4">
       <header className="flex items-center justify-between gap-3">
-        <div className="flex flex-1 gap-1" aria-label={ro.card.progress(index + 1, total)}>
+        <div
+          className="flex flex-1 gap-1"
+          role="progressbar"
+          aria-label={ro.card.progress(index + 1, total)}
+          aria-valuemin={1}
+          aria-valuemax={total}
+          aria-valuenow={index + 1}
+        >
           {Array.from({ length: total }, (_, i) => (
             <span key={i} className={`h-1 flex-1 rounded-full ${i < index ? 'bg-brand-light' : i === index ? 'bg-text' : 'bg-surface-2'}`} />
           ))}

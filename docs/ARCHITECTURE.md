@@ -35,7 +35,7 @@ Telefonul vorbește doar cu Worker-ul; singura excepție sunt video-urile, înco
 | Strat | Alegere | De ce |
 | --- | --- | --- |
 | Frontend | React + Vite + TypeScript + Tailwind | SPA ușor de construit de Claude Code, build static servit de Worker |
-| PWA | vite-plugin-pwa, doar manifest + iconițe | Iconiță pe ecranul principal; fără cache offline |
+| PWA | `manifest.webmanifest` static + iconițe (fără service worker) | Iconiță pe ecranul principal; fără cache offline |
 | API | Hono pe Cloudflare Workers | Routing mic și tipizat, făcut pentru Workers |
 | Bază de date | Cloudflare D1, migrații cu `wrangler d1 migrations` | SQL simplu, free tier generos |
 | Exerciții | JSON în `packages/content`, importat la build | Versionat în Git, revizuit prin commit-uri |

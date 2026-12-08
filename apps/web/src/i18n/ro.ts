@@ -183,6 +183,16 @@ export const ro = {
       },
     } satisfies Record<MobilityTestId, { name: string; how: string; levels: Record<1 | 2 | 3, string> }>,
   },
+  disclaimer: {
+    title: 'Înainte să începi',
+    body: [
+      'StretchMate nu e o aplicație medicală și nu înlocuiește un fizioterapeut sau un medic.',
+      'Oprește-te imediat dacă simți durere, amorțeală sau amețeală. Întinderea trebuie să fie confortabilă, nu dureroasă.',
+      'Dacă ai o accidentare, o operație recentă sau o afecțiune, întreabă un specialist înainte să faci exercițiile.',
+    ],
+    accept: 'Am înțeles',
+    settingsTitle: 'Disclaimer',
+  },
   settings: {
     title: 'Setări',
     avoidTitle: 'Zone de evitat',
