@@ -22,11 +22,23 @@ export function SessionScreen({ session, brokenVideos, onSwap, onFinished, onAba
   const [confirmAbandon, setConfirmAbandon] = useState(false);
   const item = session.items[index]!;
 
-  const handleDone = () => {
-    const done = [...completed, item.position];
-    setCompleted(done);
-    if (index + 1 >= session.items.length) onFinished(done);
+  const isLast = index + 1 >= session.items.length;
+
+  const advance = (done: number[]) => {
+    releaseWakeLock();
+    if (isLast) onFinished(done);
     else setIndex(index + 1);
+  };
+
+  const handleDone = () => {
+    const done = completed.includes(item.position) ? completed : [...completed, item.position];
+    setCompleted(done);
+    advance(done);
+  };
+
+  const goBack = () => {
+    releaseWakeLock();
+    setIndex(index - 1);
   };
 
   return (
@@ -37,8 +49,12 @@ export function SessionScreen({ session, brokenVideos, onSwap, onFinished, onAba
         index={index}
         total={session.items.length}
         videoAvailable={!brokenVideos.includes(item.exerciseId)}
+        done={completed.includes(item.position)}
+        isLast={isLast}
         onSwap={onSwap}
         onDone={handleDone}
+        onPrevious={index > 0 ? goBack : undefined}
+        onNext={() => advance(completed)}
         onAbandon={() => setConfirmAbandon(true)}
       />
       {confirmAbandon && (
@@ -61,6 +77,10 @@ export function SessionScreen({ session, brokenVideos, onSwap, onFinished, onAba
 type CardProps = {
   item: SessionItem;
   videoAvailable: boolean;
+  done: boolean;
+  isLast: boolean;
+  onPrevious?: () => void;
+  onNext: () => void;
   index: number;
   total: number;
   onSwap: (position: number) => Promise<boolean>;
@@ -68,7 +88,7 @@ type CardProps = {
   onAbandon: () => void;
 };
 
-function ExerciseCard({ item, videoAvailable, index, total, onSwap, onDone, onAbandon }: CardProps) {
+function ExerciseCard({ item, videoAvailable, done, isLast, onPrevious, onNext, index, total, onSwap, onDone, onAbandon }: CardProps) {
   const ex = exercise(item.exerciseId);
   const [side, setSide] = useState<'left' | 'right'>('left');
   const [started, setStarted] = useState(false);
@@ -127,6 +147,20 @@ function ExerciseCard({ item, videoAvailable, index, total, onSwap, onDone, onAb
           <span aria-hidden>✕</span>
         </button>
       </header>
+
+      <nav className="-mt-2 flex items-center justify-between" aria-label={ro.card.progress(index + 1, total)}>
+        <button
+          onClick={onPrevious}
+          disabled={!onPrevious}
+          className="flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-muted hover:bg-surface disabled:opacity-30"
+        >
+          <span aria-hidden>‹</span> {ro.card.previous}
+        </button>
+        {done && <span className="rounded-full bg-brand/25 px-3 py-1 text-xs font-semibold text-brand-light">✓ {ro.card.done}</span>}
+        <button onClick={onNext} className="flex min-h-11 items-center gap-1 rounded-xl px-2 text-sm font-semibold text-muted hover:bg-surface">
+          {isLast ? ro.card.finish : ro.card.next} <span aria-hidden>›</span>
+        </button>
+      </nav>
 
       <div className="flex flex-col gap-2">
         <h1 className="text-3xl font-semibold leading-tight">{ex.name.en}</h1>

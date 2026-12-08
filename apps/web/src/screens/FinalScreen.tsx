@@ -11,7 +11,7 @@ type Props = {
   onHome: () => void;
 };
 
-type Status = { name: 'saving' } | { name: 'failed' } | { name: 'saved'; streak: number };
+type Status = { name: 'saving' } | { name: 'failed' } | { name: 'saved'; streak: number } | { name: 'empty' };
 
 export function FinalScreen({ session, completedPositions, onHome }: Props) {
   const [status, setStatus] = useState<Status>({ name: 'saving' });
@@ -20,6 +20,11 @@ export function FinalScreen({ session, completedPositions, onHome }: Props) {
   const workedZones = [...new Set(done.flatMap((i) => exercise(i.exerciseId).zones.primary))];
 
   const save = useCallback(async () => {
+    if (completedPositions.length === 0) {
+      setStatus({ name: 'empty' });
+      await api(`/sessions/${session.id}/abandon`, { method: 'POST' });
+      return;
+    }
     setStatus({ name: 'saving' });
     const res = await api<{ streak: { current: number } }>(`/sessions/${session.id}/complete`, {
       method: 'POST',
@@ -37,10 +42,11 @@ export function FinalScreen({ session, completedPositions, onHome }: Props) {
 
   return (
     <Screen>
-      <h1 className="text-center text-2xl font-semibold">{ro.final.title}</h1>
-      <p className="text-center text-muted">{ro.final.summary(done.length, formatMinutes(workedSec))}</p>
-      <BodyMap mode="mini" highlighted={workedZones} />
+      <h1 className="text-center text-2xl font-semibold">{done.length > 0 ? ro.final.title : ro.final.emptyTitle}</h1>
+      {done.length > 0 && <p className="text-center text-muted">{ro.final.summary(done.length, formatMinutes(workedSec))}</p>}
+      {done.length > 0 && <BodyMap mode="mini" highlighted={workedZones} />}
       {status.name === 'saving' && <p className="text-center text-sm text-muted">{ro.final.saving}</p>}
+      {status.name === 'empty' && <p className="text-center text-sm text-muted">{ro.final.empty}</p>}
       {status.name === 'saved' && status.streak > 0 && (
         <p className="text-center text-xl font-semibold">{ro.final.streak(status.streak)}</p>
       )}
