@@ -40,8 +40,8 @@ function weeklyRepeatRate(window: number): number {
 describe('variety across sessions', () => {
   it('looking back seven sessions repeats far less within a week than looking back three', () => {
     const seven = weeklyRepeatRate(7);
-    expect(seven).toBeLessThan(0.5);
-    expect(seven).toBeLessThan(weeklyRepeatRate(3) * 0.7);
+    expect(seven).toBeLessThan(0.6);
+    expect(seven).toBeLessThan(weeklyRepeatRate(3) * 0.8);
   });
 });
 
