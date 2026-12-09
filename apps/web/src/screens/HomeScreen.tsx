@@ -68,6 +68,7 @@ export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
           </span>
         )}
       </div>
+      {me.week.activeDays > 0 && <p className="-mt-3 px-5 text-sm text-muted">{ro.home.week(me.week.activeDays, me.week.minutes)}</p>}
       <div
         ref={track}
         onScroll={onScroll}

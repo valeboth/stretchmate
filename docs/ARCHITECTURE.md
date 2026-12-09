@@ -291,7 +291,7 @@ generateSession({
   equipment,       // ['band', 'wall']
   input,           // { zones, gymExerciseIds, activities } — doar before/after
   avoidAreas,      // ['knee']
-  history,         // zone_exposures din ultimele 21 de zile + ultimele 3 sesiuni
+  history,         // zone_exposures din ultimele 21 de zile + ultimele 7 sesiuni (cea mai recentă prima)
   latestTest,      // ultimul test de mobilitate sau null
   seed,
 }) → { items: [{ exerciseId, durationSec, bilateral, forZones }], totalSec, warnings }
@@ -336,7 +336,7 @@ La `desk`, zonele `quads`, `glutes` și `core` primesc pondere 0, pentru că nu 
 ### Pasul 4: selecția greedy
 
 1. Ia zona cu ponderea rămasă cea mai mare.
-2. Dintre candidații care au acea zonă ca principală și încap în bugetul rămas, alege-l pe cel cu scorul cel mai mare: suma ponderilor zonelor principale + 0.5 × suma celor secundare − 1.0 dacă a apărut în ultimele 3 sesiuni + un jitter mic din seed (±0.15), ca sesiunile să nu fie identice.
+2. Dintre candidații care au acea zonă ca principală și încap în bugetul rămas, alege-l pe cel cu scorul cel mai mare: suma ponderilor zonelor principale + 0.5 × suma celor secundare − 1.5 dacă a apărut în ultimele 2 sesiuni sau − 0.75 dacă a apărut în sesiunile 3–7 + un jitter mic din seed (±0.15), ca sesiunile să nu fie identice.
 3. Scade ponderile zonelor acoperite (× 0.4 principale, × 0.7 secundare), ca următoarea alegere să meargă pe altă zonă.
 4. Repetă până când bugetul rămas e sub cel mai ieftin candidat sau totalul e în toleranță.
 5. Dacă rămân peste 30 s nefolosite și nimic nu încape, scurtează unul dintre exercițiile statice deja alese de la 60 la 45 sau 30 s.
@@ -356,7 +356,7 @@ Fiecare item întoarce și `forZones`, zonele pentru care a fost ales, afișate 
 - **before, after, desk:** înlocuitorul trebuie să aibă cel puțin o zonă principală comună cu exercițiul înlocuit.
 - **daily:** înlocuitorul vine din zonele cu ponderea rămasă cea mai mare, ca acoperirea pe termen lung să nu se strice.
 
-Diferența de cost față de exercițiul înlocuit trebuie să fie de maximum 30 s; altfel durata se ajustează la 30, 45 sau 60 s. Dacă nu există niciun înlocuitor, butonul devine inactiv cu mesajul „nu mai sunt alternative”. Swap-ul e permis doar înainte de a porni timerul pe acel card.
+Diferența de cost față de exercițiul înlocuit trebuie să fie de maximum 30 s; altfel durata se ajustează la 30, 45 sau 60 s. Dacă nu există niciun înlocuitor, butonul devine inactiv cu mesajul „nu mai sunt alternative”. Swap-ul e permis doar înainte de a porni timerul pe acel card. Butonul „Prea greu? Variantă mai ușoară” (doar la exercițiile cu dificultate peste 1) face swap cu un exercițiu de dificultate mai mică, cu o zonă principală comună, în același pool filtrat.
 
 ### Teste obligatorii (Vitest)
 
@@ -379,14 +379,14 @@ O sesiune trece prin cinci ecrane: Home → Setup → Prezentare → Card/Timer 
 | În așteptare | „Contul tău așteaptă aprobare”, cu buton de reîncercare |
 | Resetare parolă | Deschis din linkul trimis de admin; parolă nouă de două ori |
 | Disclaimer | La prima intrare; trebuie acceptat o dată |
-| Home | Streak mic sus (🔥 + număr de zile), patru butoane mari: Daily, Before, After, Desk break; legături către Istoric, Body map, Teste, Setări; banner discret când e timpul pentru test |
+| Home | Streak mic sus (🔥 + număr de zile), rândul „Săptămâna asta: N zile active · M min”, patru butoane mari: Daily, Before, After, Desk break; legături către Istoric, Body map, Teste, Setări; banner discret când e timpul pentru test |
 | Setup | Pașii de selecție, detaliați mai jos |
 | Prezentare | Lista exercițiilor generate, timpul total, swap pe fiecare rând, buton Start |
 | Card / Timer | Exercițiul curent și timerul lui |
 | Final | Rezumat, mini body map cu zonele lucrate, streak actualizat |
 | Istoric | Calendar lunar cu puncte pe zilele cu sesiuni + lista sesiunilor |
 | Body map | Silueta față/spate colorată după cât de recent a fost întinsă fiecare zonă |
-| Teste | Testele de mobilitate și evoluția lor |
+| Teste | Testele de mobilitate, evoluția lor și diferența față de testul anterior (↑ / ↓ / =) |
 | Setări | Nume și email, zone de evitat (7 comutatoare), disclaimer, logout |
 
 ### Setup
@@ -410,7 +410,7 @@ Setup-ul e un flux cu câte un pas pe ecran (ca în Gowod): sus, un banner cu mo
 
 ### Card și timer
 
-Cardul arată numele exercițiului, chip-urile `forZones`, durata, indicatorul de parte la cele bilaterale („partea stângă”), pașii și indicațiile, progresul („2 / 5”) și trei butoane: **Video** (doar dacă există video cu status `ok`), **Schimbă** (doar înainte de start) și **Start**.
+Cardul arată numele exercițiului, chip-urile `forZones`, durata, instrucțiunea explicită („Menține poziția 45 s pe fiecare parte” la statice, „Repetă lent mișcarea 30 s” la dinamice) și, la statice, un rând despre respirație, indicatorul de parte la cele bilaterale („partea stângă”), pașii și indicațiile, progresul („2 / 5”) și trei butoane: **Video** (doar dacă există video cu status `ok`), **Schimbă** (doar înainte de start) și **Start**.
 
 1. La Start, cardul trece în modul timer: numărătoare mare, pauză/reluare, abandon.
 2. La final sună gongul și, pe Android, vibrează telefonul (`navigator.vibrate(300)`).

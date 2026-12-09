@@ -11,7 +11,7 @@ import { acquireWakeLock, releaseWakeLock } from '../lib/wakeLock';
 type Props = {
   session: Session;
   brokenVideos: readonly string[];
-  onSwap: (position: number) => Promise<boolean>;
+  onSwap: (position: number, easier?: boolean) => Promise<boolean>;
   onFinished: (completedPositions: number[]) => void;
   onAbandon: () => void;
 };
@@ -83,7 +83,7 @@ type CardProps = {
   onNext: () => void;
   index: number;
   total: number;
-  onSwap: (position: number) => Promise<boolean>;
+  onSwap: (position: number, easier?: boolean) => Promise<boolean>;
   onDone: () => void;
   onAbandon: () => void;
 };
@@ -120,6 +120,13 @@ function ExerciseCard({ item, videoAvailable, done, isLast, onPrevious, onNext, 
     setSwapState('busy');
     const ok = await onSwap(item.position);
     if (!ok) setSwapState('exhausted');
+  };
+
+  const [easierState, setEasierState] = useState<'idle' | 'busy' | 'none'>('idle');
+  const makeEasier = async () => {
+    setEasierState('busy');
+    const ok = await onSwap(item.position, true);
+    if (!ok) setEasierState('none');
   };
 
   const active = timer.state === 'running' || timer.state === 'paused';
@@ -168,6 +175,10 @@ function ExerciseCard({ item, videoAvailable, done, isLast, onPrevious, onNext, 
           <ZoneTags names={zoneLabels(item.forZones)} />
           <span className="text-sm text-muted">· {formatItemDuration(item)}</span>
         </div>
+        <p className="font-medium text-brand-light">
+          {ex.kind === 'static' ? ro.card.hold(item.durationSec, item.bilateral) : ro.card.move(item.durationSec, item.bilateral)}
+        </p>
+        {ex.kind === 'static' && <p className="text-sm text-muted">{ro.card.breathe}</p>}
       </div>
 
       {sideLabel && (
@@ -261,6 +272,15 @@ function ExerciseCard({ item, videoAvailable, done, isLast, onPrevious, onNext, 
               ) : (
                 <Button variant="ghost" onClick={swap} disabled={swapState === 'busy'}>
                   {ro.card.swap}
+                </Button>
+              ))}
+            {!started &&
+              ex.difficulty > 1 &&
+              (easierState === 'none' ? (
+                <p className="text-center text-sm text-muted">{ro.card.noEasier}</p>
+              ) : (
+                <Button variant="ghost" onClick={makeEasier} disabled={easierState === 'busy'}>
+                  {ro.card.tooHard}
                 </Button>
               ))}
           </div>

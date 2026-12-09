@@ -69,11 +69,25 @@ export function TestsScreen({ startImmediately, onSaved }: { startImmediately?: 
       <ul className="flex flex-col gap-3 pb-4">
         {MOBILITY_TEST_IDS.map((id) => {
           const latest = tests?.[0]?.results[id];
+          const previous = tests?.[1]?.results[id];
+          const trend = latest && previous ? Math.sign(latest - previous) : null;
           return (
             <li key={id} className="flex flex-col gap-2 rounded-2xl bg-surface p-4">
               <div className="flex items-center justify-between gap-3">
                 <span className="font-semibold">{ro.tests.defs[id].name}</span>
-                {latest && <span className="text-sm text-muted">{ro.tests.scoreLabels[latest]}</span>}
+                {latest && (
+                  <span className="flex items-center gap-2 text-sm text-muted">
+                    {trend !== null && (
+                      <span
+                        aria-label={trend > 0 ? ro.tests.better : trend < 0 ? ro.tests.worse : ro.tests.same}
+                        className={trend > 0 ? 'text-brand-light' : trend < 0 ? 'text-danger' : 'text-muted'}
+                      >
+                        {trend > 0 ? '↑' : trend < 0 ? '↓' : '='}
+                      </span>
+                    )}
+                    {ro.tests.scoreLabels[latest]}
+                  </span>
+                )}
               </div>
               <span className="text-xs text-muted">{ro.tests.zones(zoneLabels(MOBILITY_TEST_ZONES[id]).join(' • '))}</span>
               {chronological.length > 0 && (

@@ -1,6 +1,6 @@
 import { DURATIONS, ZONE_NEIGHBORS, type DurationSec, type Position, type Stretch, type ZoneId } from '@stretchmate/content';
 import { createRng } from './random';
-import { cost, decay, filterPool, forZonesOf, pickBest, rankedZones } from './selection';
+import { cost, decay, filterPool, forZonesOf, pickBest, rankedZones, recentPenalties } from './selection';
 import type { GeneratedSession, GenerateParams, GenerationWarning, SessionItem } from './types';
 import { computeTargetWeights } from './weights';
 
@@ -23,7 +23,7 @@ export function generateSession(params: GenerateParams): GeneratedSession {
 
   const remaining = { ...targetWeights };
   const pool = filterPool(params.catalog.stretches, params.mode, params.equipment, params.avoidAreas, params.intensity);
-  const recent = new Set(params.history.recentSessions.flat());
+  const recent = recentPenalties(params.history.recentSessions);
   const rng = createRng(params.seed);
   const picked: Picked[] = [];
 

@@ -16,6 +16,8 @@ export type SwapParams = {
   position: number;
   seed: number;
   catalog: Catalog;
+  // Only replacements with a lower difficulty on a shared primary zone (the "too hard" button).
+  easier?: boolean;
 };
 
 export function swapItem(params: SwapParams): SessionItem | null {
@@ -40,9 +42,18 @@ export function swapItem(params: SwapParams): SessionItem | null {
   let replacement: Stretch | undefined;
   let forZones = current.forZones;
 
-  if (params.mode === 'daily') {
+  if (params.easier) {
+    const easier = pool.filter(
+      (s) => s.difficulty < old.difficulty && s.zones.primary.some((z) => old.zones.primary.includes(z)),
+    );
+    replacement = pickBest(easier, remaining, new Map(), rng);
+    if (replacement) {
+      const targeted = replacement.zones.primary.filter((z) => (params.targetWeights[z] ?? 0) > 0);
+      if (targeted.length > 0) forZones = targeted;
+    }
+  } else if (params.mode === 'daily') {
     for (const zone of rankedZones(remaining)) {
-      replacement = pickBest(pool.filter((s) => s.zones.primary.includes(zone)), remaining, new Set(), rng);
+      replacement = pickBest(pool.filter((s) => s.zones.primary.includes(zone)), remaining, new Map(), rng);
       if (replacement) {
         forZones = forZonesOf(replacement, params.targetWeights, zone);
         break;
@@ -50,7 +61,7 @@ export function swapItem(params: SwapParams): SessionItem | null {
     }
   } else {
     const shared = pool.filter((s) => s.zones.primary.some((z) => old.zones.primary.includes(z)));
-    replacement = pickBest(shared, remaining, new Set(), rng);
+    replacement = pickBest(shared, remaining, new Map(), rng);
     if (replacement) {
       const targeted = replacement.zones.primary.filter((z) => (params.targetWeights[z] ?? 0) > 0);
       if (targeted.length > 0) forZones = targeted;
