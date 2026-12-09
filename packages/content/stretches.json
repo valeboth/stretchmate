@@ -10537,5 +10537,290 @@
       "status": "ok",
       "checkedAt": "2026-12-07"
     }
+  },
+  {
+    "id": "spider-lunges",
+    "name": {
+      "ro": "Spider Lunges",
+      "en": "Spider Lunges"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "hips"
+      ],
+      "secondary": [
+        "core",
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "knee",
+      "wrist"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Din poziția de flotare, adu un picior lângă mâna de aceeași parte, cu talpa pe sol.",
+      "Coboară ușor șoldul și ține o secundă, cu brațele întinse.",
+      "Revino în flotare și schimbă piciorul, alternând ritmic."
+    ],
+    "cues": [
+      "Mâinile rămân pe sol; nu ridici brațele.",
+      "Genunchiul din spate rămâne întins."
+    ],
+    "video": null
+  },
+  {
+    "id": "upper-chops",
+    "name": {
+      "ro": "Upper Chops",
+      "en": "Upper Chops"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "arms"
+      ],
+      "secondary": [
+        "lats",
+        "shoulders"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Ridică un braț drept deasupra capului.",
+      "Cu cealaltă mână prinde-te de lateralul toracelui, sub braț, și trage ușor omoplatul în lateral și în jos.",
+      "Cu brațul de sus împinge repetat spre tavan, în pulsuri mici."
+    ],
+    "cues": [
+      "Brațul de sus rămâne lângă ureche.",
+      "Nu arcui zona lombară."
+    ],
+    "video": null
+  },
+  {
+    "id": "the-puller",
+    "name": {
+      "ro": "The Puller",
+      "en": "The Puller"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "shoulders",
+        "arms"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 45,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix (rack, bară sau ușă), la nivelul umerilor, și trece-o în jurul mâinii.",
+      "Cu spatele la punctul de prindere, fă un pas mare înainte, cu brațul întins în spate.",
+      "Lasă banda să tragă brațul înapoi până simți întinderea în piept și în față la umăr."
+    ],
+    "cues": [
+      "Pieptul rămâne deschis, umărul nu urcă spre ureche.",
+      "Întinderea trebuie să fie confortabilă."
+    ],
+    "video": null
+  },
+  {
+    "id": "alternating-rainbow-stretch",
+    "name": {
+      "ro": "Alternating Rainbow Stretch",
+      "en": "Alternating Rainbow Stretch"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "lats",
+        "hamstrings"
+      ]
+    },
+    "stresses": [
+      "lower_back"
+    ],
+    "equipment": [],
+    "bilateral": false,
+    "position": "floor",
+    "durationSec": 45,
+    "difficulty": 1,
+    "steps": [
+      "Așezat pe sol, cu picioarele întinse și depărtate în V.",
+      "Ridică un braț peste cap și apleacă-te lateral spre piciorul opus, ca un arc.",
+      "Revino prin centru și schimbă partea, alternând lent."
+    ],
+    "cues": [
+      "Pieptul rămâne deschis, nu se rotește spre sol.",
+      "Fesierii rămân pe sol."
+    ],
+    "video": null
+  },
+  {
+    "id": "banded-twist",
+    "name": {
+      "ro": "Banded Twist",
+      "en": "Banded Twist"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core"
+      ],
+      "secondary": [
+        "upper_back"
+      ]
+    },
+    "stresses": [
+      "lower_back",
+      "knee"
+    ],
+    "equipment": [
+      "band"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 2,
+    "steps": [
+      "Prinde banda de un punct fix (rack, bară sau ușă), la nivelul pieptului, și stai lateral față de el.",
+      "Așază-te în fandare și ține banda cu ambele mâini, brațele întinse în față.",
+      "Rotește trunchiul în partea opusă punctului de prindere, trăgând de bandă, apoi revino controlat."
+    ],
+    "cues": [
+      "Șoldurile rămân orientate în față; rotația vine din trunchi.",
+      "Mișcare lentă la revenire."
+    ],
+    "video": null
+  },
+  {
+    "id": "wall-assisted-shoulder-opener",
+    "name": {
+      "ro": "Wall-Assisted Shoulder Opener",
+      "en": "Wall-Assisted Shoulder Opener"
+    },
+    "kind": "static",
+    "modes": [
+      "daily",
+      "after",
+      "desk"
+    ],
+    "zones": {
+      "primary": [
+        "chest"
+      ],
+      "secondary": [
+        "arms",
+        "shoulders",
+        "forearms"
+      ]
+    },
+    "stresses": [
+      "shoulder"
+    ],
+    "equipment": [
+      "wall"
+    ],
+    "bilateral": true,
+    "position": "standing",
+    "durationSec": 30,
+    "difficulty": 1,
+    "steps": [
+      "Stai lateral lângă perete.",
+      "Întinde brațul de lângă perete pe perete, la nivelul umărului, cu palma lipită.",
+      "Fă un pas înainte și rotește ușor pieptul în partea opusă, până simți deschiderea pieptului și a brațului."
+    ],
+    "cues": [
+      "Brațul rămâne întins.",
+      "Nu împinge umărul în față."
+    ],
+    "video": null
+  },
+  {
+    "id": "copenhagen-plank",
+    "name": {
+      "ro": "Copenhagen Plank",
+      "en": "Copenhagen Plank"
+    },
+    "kind": "dynamic",
+    "modes": [
+      "daily",
+      "before"
+    ],
+    "zones": {
+      "primary": [
+        "core",
+        "hips"
+      ],
+      "secondary": []
+    },
+    "stresses": [
+      "shoulder",
+      "hip",
+      "knee"
+    ],
+    "equipment": [
+      "bench"
+    ],
+    "bilateral": true,
+    "position": "floor",
+    "durationSec": 30,
+    "difficulty": 3,
+    "steps": [
+      "Planșă laterală pe antebraț, cu genunchiul piciorului de sus sprijinit pe o bancă și piciorul de jos liber.",
+      "Ridică șoldul până când corpul formează o linie dreaptă.",
+      "Coboară controlat șoldul aproape de sol și ridică-l din nou, ritmic."
+    ],
+    "cues": [
+      "Cotul sub umăr, umărul activ.",
+      "Varianta mai grea: glezna pe bancă în loc de genunchi, doar dacă varianta cu genunchiul e ușoară."
+    ],
+    "video": null
   }
 ]
