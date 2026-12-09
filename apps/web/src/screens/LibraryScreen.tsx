@@ -1,19 +1,20 @@
-import { EQUIPMENT, ZONE_IDS, stretches, type Equipment, type Kind, type Stretch, type ZoneId } from '@stretchmate/content';
+import { EQUIPMENT, stretches, type Equipment, type Kind, type Stretch, type ZoneId } from '@stretchmate/content';
 import { useMemo, useState } from 'react';
+import { BodyMap } from '../components/BodyMap';
 import { DynamicKindIcon, StaticKindIcon } from '../components/Icons';
 import { VideoModal } from '../components/VideoModal';
 import { Button, Chip, TopBar, ZoneTags } from '../components/ui';
 import { ro } from '../i18n/ro';
 import { formatItemDuration, zoneLabels } from '../lib/session';
 
-type Filters = { query: string; zone: ZoneId | null; equipment: Equipment | 'none' | null; kind: Kind | null };
-const EMPTY: Filters = { query: '', zone: null, equipment: null, kind: null };
+type Filters = { query: string; zones: ZoneId[]; equipment: Equipment | 'none' | null; kind: Kind | null };
+const EMPTY: Filters = { query: '', zones: [], equipment: null, kind: null };
 
 const sorted = [...stretches].sort((a, b) => a.name.en.localeCompare(b.name.en));
 
 function matches(s: Stretch, f: Filters): boolean {
   if (f.query && !s.name.en.toLowerCase().includes(f.query.trim().toLowerCase())) return false;
-  if (f.zone && !s.zones.primary.includes(f.zone)) return false;
+  if (f.zones.length > 0 && !s.zones.primary.some((z) => f.zones.includes(z))) return false;
   if (f.kind && s.kind !== f.kind) return false;
   if (f.equipment === 'none' && s.equipment.length > 0) return false;
   if (f.equipment && f.equipment !== 'none' && !s.equipment.includes(f.equipment)) return false;
@@ -43,16 +44,17 @@ export function LibraryScreen({ brokenVideos, onBack }: { brokenVideos: readonly
         />
       </label>
 
-      <FilterRow label={ro.library.zone}>
-        <Chip selected={filters.zone === null} onClick={() => set({ zone: null })}>
-          {ro.library.all}
-        </Chip>
-        {ZONE_IDS.map((z) => (
-          <Chip key={z} selected={filters.zone === z} onClick={() => set({ zone: filters.zone === z ? null : z })}>
-            {zoneLabels([z])[0]}
-          </Chip>
-        ))}
-      </FilterRow>
+      <section className="flex flex-col gap-2">
+        <span className="text-xs font-semibold uppercase tracking-widest text-muted">{ro.library.zone}</span>
+        <BodyMap
+          mode="select"
+          selected={filters.zones}
+          onToggle={(z) => set({ zones: filters.zones.includes(z) ? filters.zones.filter((x) => x !== z) : [...filters.zones, z] })}
+        />
+        <p className="rounded-2xl bg-surface px-4 py-3 text-sm">
+          {filters.zones.length > 0 ? zoneLabels(filters.zones).join(' • ') : <span className="text-muted">{ro.library.zoneHint}</span>}
+        </p>
+      </section>
 
       <FilterRow label={ro.library.equipment}>
         <Chip selected={filters.equipment === null} onClick={() => set({ equipment: null })}>
@@ -83,7 +85,7 @@ export function LibraryScreen({ brokenVideos, onBack }: { brokenVideos: readonly
         <span className="text-sm text-muted" aria-live="polite">
           {ro.library.results(results.length)}
         </span>
-        {filters !== EMPTY && (
+        {(filters.query !== '' || filters.zones.length > 0 || filters.equipment !== null || filters.kind !== null) && (
           <Button variant="ghost" onClick={() => setFilters(EMPTY)}>
             {ro.library.clear}
           </Button>
