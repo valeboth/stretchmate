@@ -93,9 +93,12 @@ export function App() {
     return res.error === 'no_exercises' ? ro.setup.noExercises : ro.common.genericError;
   };
 
-  const swap = async (position: number): Promise<boolean> => {
+  const swap = async (position: number, easier = false): Promise<boolean> => {
     if (!session) return false;
-    const res = await api<{ item: SessionItem }>(`/sessions/${session.id}/swap`, { method: 'POST', body: { position } });
+    const res = await api<{ item: SessionItem }>(`/sessions/${session.id}/swap`, {
+      method: 'POST',
+      body: easier ? { position, easier } : { position },
+    });
     if (!res.ok || !res.data) return false;
     const next = res.data.item;
     setSession((s) => s && { ...s, items: s.items.map((i) => (i.position === position ? next : i)) });

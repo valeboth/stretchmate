@@ -31,7 +31,7 @@ import { HOUR_MS, nowIso } from '../lib/time';
 import { parseBody } from '../lib/validate';
 
 const HISTORY_DAYS = 21;
-const RECENT_SESSIONS = 3;
+const RECENT_SESSIONS = 7;
 const STALE_MS = 6 * HOUR_MS;
 
 const catalog: Catalog = { stretches, gymExercises };
@@ -52,7 +52,7 @@ const createSchema = z.object({
   localDate: z.iso.date(),
   tz: z.string().min(1).max(64),
 });
-const swapSchema = z.object({ position: z.int().min(0).max(100) });
+const swapSchema = z.object({ position: z.int().min(0).max(100), easier: z.boolean().optional() });
 const completeSchema = z.object({ completedPositions: z.array(z.int().min(0).max(100)).min(1).max(100) });
 
 type SessionRow = {
@@ -143,13 +143,15 @@ sessionRoutes.post('/', async (c) => {
       .all<{ local_date: string; zone: ZoneId; kind: Exposure['kind']; amount: number }>(),
     db
       .prepare(
-        `SELECT si.session_id, si.exercise_id FROM session_items si
+        `SELECT si.session_id, si.exercise_id, ws.completed_at FROM session_items si
+         JOIN workout_sessions ws ON ws.id = si.session_id
          WHERE si.session_id IN (
            SELECT id FROM workout_sessions WHERE user_id = ? AND status = 'completed' ORDER BY completed_at DESC LIMIT ?
-         )`,
+         )
+         ORDER BY ws.completed_at DESC, si.position`,
       )
       .bind(user.id, RECENT_SESSIONS)
-      .all<{ session_id: string; exercise_id: string }>(),
+      .all<{ session_id: string; exercise_id: string; completed_at: string }>(),
     db
       .prepare('SELECT results FROM mobility_tests WHERE user_id = ? ORDER BY taken_at DESC, rowid DESC LIMIT 1')
       .bind(user.id)
@@ -157,6 +159,7 @@ sessionRoutes.post('/', async (c) => {
     loadAvoidAreas(db, user.id),
   ]);
 
+  // Rows arrive newest session first, so the map keeps that order for the generator's graded penalty.
   const bySession = new Map<string, string[]>();
   for (const r of recent.results) bySession.set(r.session_id, [...(bySession.get(r.session_id) ?? []), r.exercise_id]);
   const recentSessions = [...bySession.values()];
@@ -245,6 +248,7 @@ sessionRoutes.post('/:id/swap', async (c) => {
     position: items.indexOf(current),
     seed: randomSeed(),
     catalog,
+    easier: body.data.easier,
   });
   if (!next) return c.json({ error: 'no_alternatives' }, 409);
 

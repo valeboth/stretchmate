@@ -51,6 +51,8 @@ export const ro = {
   },
   home: {
     greeting: (name: string) => `Salut, ${name}!`,
+    week: (days: number, minutes: number) =>
+      `Săptămâna asta: ${days} ${days === 1 ? 'zi activă' : 'zile active'} · ${minutes} min`,
     modes: {
       daily: { title: 'Daily', subtitle: 'Acasă, în fiecare zi' },
       before: { title: 'Before', subtitle: 'Înainte de antrenament' },
@@ -155,6 +157,9 @@ export const ro = {
     bannerBody: 'Durează cam 5 minute și ajută la alegerea exercițiilor.',
     bannerDismiss: 'Ascunde',
     zones: (zones: string) => `Zone: ${zones}`,
+    better: 'mai bine decât testul anterior',
+    worse: 'mai slab decât testul anterior',
+    same: 'la fel ca testul anterior',
     defs: {
       sit_and_reach: {
         name: 'Sit-and-reach',
@@ -237,6 +242,11 @@ export const ro = {
     start: 'Start',
     swap: 'Schimbă',
     previous: 'Anterior',
+    hold: (sec: number, bilateral: boolean) => `Menține poziția ${sec} s${bilateral ? ' pe fiecare parte' : ''}`,
+    move: (sec: number, bilateral: boolean) => `Repetă lent mișcarea ${sec} s${bilateral ? ' pe fiecare parte' : ''}`,
+    breathe: 'Respiră lent; la fiecare expirație lasă-te puțin mai adânc în poziție.',
+    tooHard: 'Prea greu? Variantă mai ușoară',
+    noEasier: 'Nu există o variantă mai ușoară pentru zona asta.',
     next: 'Următorul',
     finish: 'Termină',
     done: 'Făcut',

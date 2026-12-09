@@ -110,6 +110,7 @@ describe('login and session', () => {
       email: 'andrei@example.com',
       isAdmin: false,
       streak: { current: 0, max: 0 },
+      week: { activeDays: 0, minutes: 0 },
       brokenVideos: [],
       testDue: false,
       avoidToConfirm: null,

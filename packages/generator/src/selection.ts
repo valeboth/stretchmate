@@ -3,7 +3,10 @@ import type { Rng } from './random';
 import type { ZoneWeights } from './types';
 
 const SECONDARY_SCORE_FACTOR = 0.5;
-const RECENT_PENALTY = 1.0;
+// Exercises from the last two sessions are strongly discouraged; older ones (up to seven back) mildly.
+const PENALTY_LAST_TWO = 1.5;
+const PENALTY_OLDER = 0.75;
+const LAST_TWO = 2;
 const JITTER = 0.15;
 const DECAY_PRIMARY = 0.4;
 const DECAY_SECONDARY = 0.7;
@@ -38,6 +41,16 @@ export function filterPool(
   );
 }
 
+// recentSessions[0] is the most recent session.
+export function recentPenalties(recentSessions: readonly (readonly string[])[]): Map<string, number> {
+  const penalties = new Map<string, number>();
+  recentSessions.forEach((ids, i) => {
+    const penalty = i < LAST_TWO ? PENALTY_LAST_TWO : PENALTY_OLDER;
+    for (const id of ids) penalties.set(id, Math.max(penalties.get(id) ?? 0, penalty));
+  });
+  return penalties;
+}
+
 export function rankedZones(weights: ZoneWeights): ZoneId[] {
   return (Object.entries(weights) as [ZoneId, number][])
     .filter(([, w]) => w > 0)
@@ -48,7 +61,7 @@ export function rankedZones(weights: ZoneWeights): ZoneId[] {
 export function pickBest(
   candidates: readonly Stretch[],
   remaining: ZoneWeights,
-  recent: ReadonlySet<string>,
+  recent: ReadonlyMap<string, number>,
   rng: Rng,
 ): Stretch | undefined {
   let best: Stretch | undefined;
@@ -58,7 +71,7 @@ export function pickBest(
     const score =
       sum(s.zones.primary) +
       SECONDARY_SCORE_FACTOR * sum(s.zones.secondary) -
-      (recent.has(s.id) ? RECENT_PENALTY : 0) +
+      (recent.get(s.id) ?? 0) +
       (rng() * 2 - 1) * JITTER;
     if (score > bestScore) {
       best = s;

@@ -20,6 +20,7 @@ export type Me = {
   email: string;
   isAdmin: boolean;
   streak: { current: number; max: number };
+  week: { activeDays: number; minutes: number };
   brokenVideos: string[];
   testDue: boolean;
   avoidToConfirm: string | null;
