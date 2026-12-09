@@ -129,7 +129,7 @@ export function Chip({
       type="button"
       aria-pressed={selected}
       {...props}
-      className={`min-h-11 rounded-full border px-4 text-sm font-medium transition ${
+      className={`min-h-11 shrink-0 whitespace-nowrap rounded-full border px-4 text-sm font-medium transition ${
         selected ? 'border-brand-light bg-brand/25 text-brand-light' : 'border-line bg-surface text-text'
       }`}
     >
