@@ -127,6 +127,8 @@ Vocabular fix: `wall` (perete), `chair` (scaun), `foam_roller` (rolă), `band` (
 }
 ```
 
+Câmpul `feel` (obligatoriu, max. 120 de caractere) spune într-o propoziție unde trebuie simțită întinderea sau lucrul; apare pe card și în bibliotecă. Numele afișat e `name.en`, iar pentru exercițiile noi trebuie să fie numele din biblioteca Gowod.
+
 Reguli pentru câmpuri:
 
 - `kind`: `dynamic` (mișcare repetată) sau `static` (poziție ținută).
@@ -387,6 +389,7 @@ O sesiune trece prin cinci ecrane: Home → Setup → Prezentare → Card/Timer 
 | Istoric | Calendar lunar cu puncte pe zilele cu sesiuni + lista sesiunilor |
 | Body map | Silueta față/spate colorată după cât de recent a fost întinsă fiecare zonă |
 | Teste | Testele de mobilitate, evoluția lor și diferența față de testul anterior (↑ / ↓ / =) |
+| Bibliotecă | Toate exercițiile: căutare după nume, filtre după zonă, echipament și tip; fiecare exercițiu cu instrucțiunea, „Unde simți”, pașii și clipul (deschisă din cardul „Bibliotecă” de pe Home) |
 | Setări | Nume și email, zone de evitat (7 comutatoare), disclaimer, logout |
 
 ### Setup

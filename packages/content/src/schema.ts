@@ -30,6 +30,7 @@ export const stretchSchema = z
     difficulty: z.union([z.literal(1), z.literal(2), z.literal(3)]),
     steps: z.array(nonEmpty).min(1),
     cues: z.array(nonEmpty),
+    feel: z.string().trim().min(1).max(120),
     video: videoSchema.nullable(),
   })
   .strict()

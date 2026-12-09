@@ -24,7 +24,7 @@ export function VideoModal({
   video: Video;
   title: string;
   onClose: () => void;
-  onStart: () => void;
+  onStart?: () => void;
 }) {
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose();
@@ -51,7 +51,7 @@ export function VideoModal({
             referrerPolicy="strict-origin-when-cross-origin"
           />
         </div>
-        <Button onClick={onStart}>{ro.card.start}</Button>
+        {onStart && <Button onClick={onStart}>{ro.card.start}</Button>}
       </div>
     </div>
   );

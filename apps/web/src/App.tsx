@@ -11,6 +11,7 @@ import { DisclaimerScreen } from './screens/DisclaimerScreen';
 import { FinalScreen } from './screens/FinalScreen';
 import { BodyMapScreen } from './screens/BodyMapScreen';
 import { HistoryScreen } from './screens/HistoryScreen';
+import { LibraryScreen } from './screens/LibraryScreen';
 import { HomeScreen } from './screens/HomeScreen';
 import { SettingsScreen } from './screens/SettingsScreen';
 import { TestsScreen } from './screens/TestsScreen';
@@ -26,6 +27,7 @@ type View =
   | { name: 'pending'; credentials: Credentials }
   | { name: 'reset'; token: string }
   | { name: 'home' }
+  | { name: 'library' }
   | { name: 'disclaimer' }
   | { name: 'setup'; mode: Mode }
   | { name: 'presentation' }
@@ -164,6 +166,7 @@ export function App() {
                 setTab('tests');
               }}
               onAvoidAnswer={answerAvoid}
+              onOpenLibrary={() => setView({ name: 'library' })}
             />
           )}
           {tab === 'history' && <HistoryScreen />}
@@ -183,6 +186,8 @@ export function App() {
           )}
         </TabLayout>
       ) : null;
+    case 'library':
+      return <LibraryScreen brokenVideos={me?.brokenVideos ?? []} onBack={() => setView({ name: 'home' })} />;
     case 'setup':
       return (
         <SetupScreen

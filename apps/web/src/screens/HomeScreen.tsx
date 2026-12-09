@@ -1,4 +1,4 @@
-import type { Mode, SensitiveArea } from '@stretchmate/content';
+import { stretches, type Mode, type SensitiveArea } from '@stretchmate/content';
 import { useRef, useState } from 'react';
 import { ModeArt } from '../components/ModeArt';
 import { Button, Logo } from '../components/ui';
@@ -33,10 +33,11 @@ type Props = {
   me: Me;
   onStart: (mode: Mode) => void;
   onTakeTest: () => void;
+  onOpenLibrary: () => void;
   onAvoidAnswer: (area: SensitiveArea, stillAvoiding: boolean) => void;
 };
 
-export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
+export function HomeScreen({ me, onStart, onTakeTest, onOpenLibrary, onAvoidAnswer }: Props) {
   const [active, setActive] = useState(0);
   const today = localDateAndTz().localDate;
   const [showTestBanner, setShowTestBanner] = useState(() => me.testDue && !bannerHidden(today));
@@ -87,14 +88,24 @@ export function HomeScreen({ me, onStart, onTakeTest, onAvoidAnswer }: Props) {
             </span>
           </button>
         ))}
+        <button
+          onClick={onOpenLibrary}
+          className="relative aspect-[3/4.3] w-[78%] shrink-0 snap-center overflow-hidden rounded-[28px] text-left shadow-lg transition active:scale-[0.99] sm:w-72"
+        >
+          <ModeArt mode="library" className="absolute inset-0 h-full w-full" />
+          <span className="absolute inset-x-0 bottom-8 flex flex-col items-center gap-1 text-center">
+            <span className="text-3xl font-semibold text-white">{ro.library.title}</span>
+            <span className="text-sm text-white/80">{ro.library.subtitle(stretches.length)}</span>
+          </span>
+        </button>
       </div>
       <div className="-my-3 flex justify-center" role="tablist" aria-label={ro.tabs.home}>
-        {ORDER.map((mode, i) => (
+        {[...ORDER, 'library' as const].map((mode, i) => (
           <button
             key={mode}
             role="tab"
             aria-selected={active === i}
-            aria-label={ro.home.modes[mode].title}
+            aria-label={mode === 'library' ? ro.library.title : ro.home.modes[mode].title}
             onClick={() => goTo(i)}
             className="flex size-11 items-center justify-center"
           >

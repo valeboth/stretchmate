@@ -35,6 +35,7 @@ function fixtureStretch(index: number, zone: (typeof ZONE_IDS)[number], kind: Ki
     difficulty: 1,
     steps: ['step'],
     cues: [],
+    feel: "test",
     video: null,
   };
 }

@@ -178,6 +178,9 @@ function ExerciseCard({ item, videoAvailable, done, isLast, onPrevious, onNext, 
         <p className="font-medium text-brand-light">
           {ex.kind === 'static' ? ro.card.hold(item.durationSec, item.bilateral) : ro.card.move(item.durationSec, item.bilateral)}
         </p>
+        <p className="text-sm">
+          <span className="text-muted">{ro.card.feel}</span> {ex.feel}
+        </p>
         {ex.kind === 'static' && <p className="text-sm text-muted">{ro.card.breathe}</p>}
       </div>
 

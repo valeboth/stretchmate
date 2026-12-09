@@ -1,14 +1,17 @@
 import type { Mode } from '@stretchmate/content';
 
-const PALETTE: Record<Mode, [string, string, string]> = {
+export type ArtKind = Mode | 'library';
+
+const PALETTE: Record<ArtKind, [string, string, string]> = {
   daily: ['#d9c7aa', '#7d6a55', '#2a241f'],
   before: ['#3cc4a4', '#0e7c66', '#0b231e'],
   after: ['#7d93b8', '#34445e', '#121822'],
   desk: ['#e0b26b', '#8a5a2b', '#24180e'],
+  library: ['#b9a6e0', '#5b4a8a', '#1a1526'],
 };
 
 // Same pose as the logo mark, enlarged and repeated as a soft motion trail.
-export function ModeArt({ mode, className = '' }: { mode: Mode; className?: string }) {
+export function ModeArt({ mode, className = '' }: { mode: ArtKind; className?: string }) {
   const [light, mid, dark] = PALETTE[mode];
   const id = `art-${mode}`;
   return (
